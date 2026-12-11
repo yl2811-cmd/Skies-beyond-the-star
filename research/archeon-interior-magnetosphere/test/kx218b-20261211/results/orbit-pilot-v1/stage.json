@@ -1,0 +1,140 @@
+{
+  "stage": "orbit-pilot-v1",
+  "scope": "isolated undamped Newtonian trio, first Hill entry by 16 inner periods",
+  "source_sha256": {
+    "field_fork/material.py": "66861ddbb530d0f9d90e9b9dcd5de0b1e8c1a5eb18ff7e3726ef0901c64f0707",
+    "field_fork/passages.py": "30fc36ee0bbac2d71242f2e9c4c0d27498e73de73901f4d607214ce7bd8c87dc",
+    "field_fork/predictor.py": "938ef5099f00883b5631e0d063050ceb0ba753e10f7be5fb3d1851d0618d67db",
+    "field_fork/proposals.py": "5579870f1c328c62bbbf2a4f86513b7889bfb10b71d403b17af4550366a1df97",
+    "field_fork/run.py": "4acfa173667d32581e4a3ccee7dcf6b5961f0df35f4b4a13e991262744399ac5",
+    "field_fork/spock_worker.py": "7be18d6fbe1a8f49e697fb6992dd55412477ebe26110be7caf77cb173892bb97",
+    "field_fork/test_field.py": "ca401156d433922c5b04106e522b038d30a531ad80470c5f0664d06e98940784",
+    "field_fork/test_forecast.py": "cb74db9403f6bf019ed28d3939df14c41c930552045c3da368c017b6f83591d7",
+    "field_fork/test_material.py": "507f7146019638c2c21560432dbbe1c3d443b013552ebc7d2adc4cde90b4c46c",
+    "field_fork/test_passages.py": "6d90a9b46491c974ad40df8ec756dc30027ab03c82d0214450624a3cfa8c3ad4",
+    "ml_fork/checkpoint_archive.py": "306edc74b2c273b0b4aa9dd8e21a8152e8b668ddab2f66372f7dbfcc31ab4ad7",
+    "ml_fork/fast_orbits.py": "fa9e8871ea5e14af04a9c3dce2df083bc4ff8ee4d1d2b6205fcba7450b889606",
+    "ml_fork/fast_worker.py": "72a1e5fa243a7852dae2f6efcd6ca1a671fa9f7b3bf996d93be6e5a65a38f80e",
+    "ml_fork/features.py": "e01db81cc16e76ff96092868cb67355572a4e2cd0bb6bf1a12fb5e8d2ca2885b",
+    "ml_fork/hill_transfer.py": "5541b11a9447cc873fecf2249db226f3640beecd5482e59afc5ddfdb4946661e",
+    "ml_fork/labels.py": "d25fcf219033200c29108a3d1e3be921037211dca2efc7a33c514f9b49890ad6",
+    "ml_fork/network.py": "b0523fabd766ada8c8da7b63ee5bd0a66197f46073cc96e936e400c24d5ae141",
+    "ml_fork/predict_hill.py": "6b1c936f6c27cfad93dce8e2c14fb849e2602160482a182120df5e1cc33b3136",
+    "ml_fork/train.py": "9c3495f57f43943ce6b3011777566d33ed7cd780b8c78dc39e10f7cf52cce656",
+    "qualification/baseline.py": "145047406d16b150860758d81d9b6ce10273224c7b1ca2c2f8593c9d941a362d",
+    "qualification/coverage.py": "243c50577ecdc781f51185418c3a8b914ba22873180c9527337d733f41dcb943",
+    "qualification/orbit_pilot.py": "26a94c9da3e251f3017b7f7c0a5b325d3a271b4fc6254bf724dcfcef1e2b4d4c",
+    "qualification/passages.py": "72c96458d95e837e9af26e503ad33bdaf1e2138452f15c0d95f949eea40aeb43",
+    "qualification/test_pilot.py": "177ae2e64a374029523e7b4bffc5f3f6d2ccbb9b59ad6457feb078bf5c935447",
+    "scripts/compare.py": "1ffc17958f9832870b74f02a57180c2716deb5ab952a4374492ab1ba69766768",
+    "scripts/emu_run.py": "6810f36a6e2b6ee99f6dca7cb2379c0a2bef3be267b4d54d7a0fef44d152d96a",
+    "scripts/kx218b_ic.py": "3677e37f343e94e94e6938d97cb3da0d8d3bf2173fbf54730a372275d69cf17e",
+    "scripts/nbody_ref.py": "3d59d19a04be556c08f623f0f6f862307efff5840a3a1db8befedf4036dae8e3",
+    "scripts/smoke.py": "daca3ecc982c2d4e3afd660c29077a9b43265d79f40802ccce98e21b22dbdf02"
+  },
+  "environment": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.11.16 (main, Sep 24 2026, 17:46:15) [Clang 22.1.3 ]",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "rebound": "4.6.0"
+  },
+  "checkpoint": {
+    "sha256": "5b3c79d14e3e1cbaa6b229dd9c63b1f32eaab5e446a93246794123e126ec2ad4",
+    "local_archive": "weight-archive/5b3c79d14e3e1cbaa6b229dd9c63b1f32eaab5e446a93246794123e126ec2ad4.pt"
+  },
+  "artifact_sha256": {
+    "extension.jsonl": "bf33c6206bcd5d22304a885b6f49e962f3106a696ba6265a3d6276f10565e63b",
+    "hill-holdout.json": "29ed1b9a06079b33b66fa9a958e0663d3fb1940ef103ff8157a26acc0506a586",
+    "hill-training.json": "291f238e4a8463b62bb63fec760edb845f41dde2853e44cfb8df6d92d6ea410e",
+    "hill.pt": "5b3c79d14e3e1cbaa6b229dd9c63b1f32eaab5e446a93246794123e126ec2ad4",
+    "long-check.jsonl": "a61ef75dcc0005810f220ce187687f901e4a729d6ebccba9a9e6f05ff44b0430",
+    "long-tight.jsonl": "859f73b3f1ab794e020f68aaddf4f8883a62386ef802757ab76f47fb555852df",
+    "orbits.jsonl": "8d723928f00c4d4f559f68ac0beb0c622f6499378e471cfa66a1d1ae7aab8673",
+    "passages.json": "d960548094d2f12fedebf414eb14bb84c281d3c7b3742b7e763323231e3b0184",
+    "psjad2178t2_mrt.txt": "9e058accb36180b1157cc5c490c8477d8bc069c65e87f769d4f8a6c799ce0511",
+    "upstream.json": "16cdb317d1628948345eb513068db847d93091d8ceb7d829372f6304854c1e8a"
+  },
+  "coverage": {
+    "original": {
+      "n": 100,
+      "accepted": 100,
+      "encounters": 5,
+      "censored": 95,
+      "already_inside": 0,
+      "max_ref_state_error": 6.012621356354941e-08,
+      "max_tracer_delta": null,
+      "median_case_wall_s": 0.10237887501716614
+    },
+    "atlas": {
+      "n": 25,
+      "accepted": 25,
+      "encounters": 3,
+      "censored": 22,
+      "already_inside": 0,
+      "max_ref_state_error": 2.0312778348241523e-08,
+      "max_tracer_delta": null,
+      "median_case_wall_s": 0.10292908397968858
+    },
+    "pivot_below": {
+      "n": 25,
+      "accepted": 25,
+      "encounters": 3,
+      "censored": 22,
+      "already_inside": 0,
+      "max_ref_state_error": 2.0312778348241523e-08,
+      "max_tracer_delta": null,
+      "median_case_wall_s": 0.10292908397968858
+    },
+    "pivot_above": {
+      "n": 25,
+      "accepted": 25,
+      "encounters": 5,
+      "censored": 20,
+      "already_inside": 0,
+      "max_ref_state_error": 2.1498250762919113e-08,
+      "max_tracer_delta": null,
+      "median_case_wall_s": 0.09516395803075284
+    },
+    "q_1e-20": {
+      "n": 25,
+      "accepted": 25,
+      "encounters": 1,
+      "censored": 24,
+      "already_inside": 0,
+      "max_ref_state_error": 3.8472865226957254e-08,
+      "max_tracer_delta": 3.9834802123550617e-13,
+      "median_case_wall_s": 0.10788583394605666
+    },
+    "q_1e-2": {
+      "n": 25,
+      "accepted": 25,
+      "encounters": 24,
+      "censored": 1,
+      "already_inside": 0,
+      "max_ref_state_error": 4.81045381639511e-07,
+      "max_tracer_delta": null,
+      "median_case_wall_s": 0.015413832967169583
+    }
+  },
+  "long_check": {
+    "n": 64,
+    "accepted": 54,
+    "encounters": 31,
+    "censored": 23,
+    "already_inside": 1,
+    "max_ref_state_error": 4.366638730601835e-07,
+    "max_tracer_delta": 0.008475850510729632,
+    "median_case_wall_s": 2.62100033351453,
+    "late_entries": 16
+  },
+  "deep_regressor_auc": 0.96875,
+  "excluded_from_weights": [
+    "root09",
+    "long-check",
+    "long-tight",
+    "passages",
+    "SPH material outcomes"
+  ]
+}
