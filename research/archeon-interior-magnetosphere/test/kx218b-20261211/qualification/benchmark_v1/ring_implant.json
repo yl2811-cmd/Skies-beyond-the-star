@@ -1,0 +1,79 @@
+{
+  "schema": "solar-formation-birth-1",
+  "id": "ring_implant",
+  "reference": "https://arxiv.org/abs/1709.04242",
+  "description": "Gas-free narrow-disk inspired by Raymond & Izidoro; externally supplied post-gas population is a declared sensitivity scenario",
+  "star_msun": 1,
+  "star_radius_au": 0.00465047,
+  "sigma_law": "inner surface density a^-1, outer source surface density a^-1",
+  "groups": [
+    {
+      "name": "ring_embryo",
+      "count": 50,
+      "mass_each_earth": 0.04,
+      "limits_au": [
+        0.7,
+        1
+      ],
+      "profile": "a^-1"
+    },
+    {
+      "name": "ring_planetesimal",
+      "count": 2000,
+      "mass_each_earth": 0.00025,
+      "limits_au": [
+        0.7,
+        1
+      ],
+      "profile": "a^-1"
+    },
+    {
+      "name": "outer_source",
+      "count": 200,
+      "mass_each_earth": 0.0001,
+      "limits_au": [
+        2.1,
+        3.3
+      ],
+      "profile": "a^-1",
+      "origin": "outer implanted prior at dispersal; 0.02 Earth masses is a scenario choice"
+    }
+  ],
+  "giants": [
+    {
+      "name": "Jupiter",
+      "mass_earth": 317.83,
+      "a_au": 5.45,
+      "e": 0,
+      "i_deg": 0,
+      "radius_km": 69911
+    },
+    {
+      "name": "Saturn",
+      "mass_earth": 95.16,
+      "a_au": 8.18,
+      "e": 0,
+      "i_deg": 0.5,
+      "radius_km": 58232
+    }
+  ],
+  "e_uniform": [
+    0,
+    0.01
+  ],
+  "i_deg_uniform": [
+    0,
+    0.5
+  ],
+  "density_kg_m3": 3000,
+  "all_unspecified_angles": "uniform 0..2pi",
+  "force_policy": "star + embryos + giants fully interacting; planetesimals react on massive bodies, no planetesimal mutual gravity; perfect-merger numerical control, separate calibrated material branch",
+  "gas": false,
+  "migration": false,
+  "age_zero": "gas dispersal; no absolute CAI age supplied",
+  "seed_start": 641000,
+  "seed_count": 128,
+  "paired_main_first_n": 16,
+  "paired_long_first_n": 2,
+  "compositions": "independent conserved inner/outer source tags; no presumed element distribution"
+}

@@ -30,6 +30,9 @@ def evaluate(bundle,request):
     if action=="incoming_hill_pair":
         from sample_flyby import sample
         return sample(request["event"],weight(bundle,"flyby"),weight(bundle,"rubble_calibration"))
+    if action=="whole_system_first_event":
+        from system_forecast import forecast as system_forecast
+        return system_forecast(weight(bundle,"system_clock"),request["system"])
     raise ValueError("unknown KX218B evaluation action")
 
 

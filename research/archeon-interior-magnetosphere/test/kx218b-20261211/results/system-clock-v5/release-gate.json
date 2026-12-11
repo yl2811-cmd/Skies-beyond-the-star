@@ -1,0 +1,523 @@
+{
+  "version": "0.5.0",
+  "bundle_sha256": "753b99345587eb2a1ac335567f841a833b7033505e24e7be453a4494fd543479",
+  "previous_sha256": "3b198991c4ca43c57f3899c2c62417ba0bd97aec61b9fbabbae1b612cd9cb360",
+  "exam_seal_sha256": "7e2260bb87c29ebcd8ff77583a0d575adba1dd9a8fd1807b5cbb1b170dacec19",
+  "gate_spec_sha256": "2be976eabc7885a790881c10129addecb807a06153e71cc22357ebb51a13222d",
+  "exam_role": "test",
+  "tests": {
+    "solar_ephemeris": {
+      "passed": false,
+      "scored_planets": 0,
+      "required_planets": 8,
+      "status": "candidate has no whole-system orbital state output; direct reference is excluded"
+    },
+    "siblings": {
+      "passed": false,
+      "status": "scored",
+      "role": "test",
+      "rows": 384,
+      "birth_families": 128,
+      "after_context": 383,
+      "statuses": {
+        "outside_whole_system_support": 383
+      },
+      "scores": {
+        "16": {
+          "known": 380,
+          "served": 0,
+          "positive_families": 0,
+          "negative_families": 0,
+          "fraction": 0.0,
+          "reference_type_disagreement": 0.0,
+          "issues": [
+            "coverage",
+            "positive families",
+            "negative families",
+            "independent training-frequency baseline pending",
+            "coverage/wide_control",
+            "coverage/near_resonance",
+            "coverage/crossing"
+          ],
+          "variant_coverage": {
+            "wide_control": 0.0,
+            "near_resonance": 0.0,
+            "crossing": 0.0
+          }
+        },
+        "256": {
+          "known": 378,
+          "served": 0,
+          "positive_families": 0,
+          "negative_families": 0,
+          "fraction": 0.0,
+          "reference_type_disagreement": 0.0,
+          "issues": [
+            "coverage",
+            "positive families",
+            "negative families",
+            "independent training-frequency baseline pending",
+            "coverage/wide_control",
+            "coverage/near_resonance",
+            "coverage/crossing"
+          ],
+          "variant_coverage": {
+            "wide_control": 0.0,
+            "near_resonance": 0.0,
+            "crossing": 0.0
+          }
+        },
+        "1024": {
+          "known": 381,
+          "served": 0,
+          "positive_families": 0,
+          "negative_families": 0,
+          "fraction": 0.0,
+          "reference_type_disagreement": 0.0,
+          "issues": [
+            "coverage",
+            "positive families",
+            "negative families",
+            "independent training-frequency baseline pending",
+            "coverage/wide_control",
+            "coverage/near_resonance",
+            "coverage/crossing"
+          ],
+          "variant_coverage": {
+            "wide_control": 0.0,
+            "near_resonance": 0.0,
+            "crossing": 0.0
+          }
+        }
+      },
+      "failures": [
+        "coverage",
+        "coverage/crossing",
+        "coverage/near_resonance",
+        "coverage/wide_control",
+        "independent training-frequency baseline pending",
+        "negative families",
+        "positive families"
+      ]
+    },
+    "secular": {
+      "passed": false,
+      "scored_families": 0,
+      "status": "no learned orbital propagator"
+    },
+    "formation_30M": {
+      "passed": false,
+      "status": "candidate-specific scored evidence missing"
+    },
+    "formation_long": {
+      "passed": false,
+      "status": "candidate-specific scored evidence missing"
+    },
+    "mass_domain": {
+      "passed": false,
+      "status": "candidate-specific scored evidence missing"
+    },
+    "field": {
+      "passed": false,
+      "status": "candidate-specific scored evidence missing"
+    },
+    "spin_material": {
+      "passed": false,
+      "status": "candidate-specific scored evidence missing"
+    },
+    "flyby": {
+      "passed": false,
+      "status": "candidate-specific scored evidence missing"
+    },
+    "belt": {
+      "passed": false,
+      "status": "candidate-specific scored evidence missing"
+    },
+    "dust": {
+      "passed": false,
+      "status": "candidate-specific scored evidence missing"
+    },
+    "mass_scaling": {
+      "passed": false,
+      "point_mass_numeric_pass": true,
+      "max_state_error": 5.272449143944868e-13,
+      "max_period_relative_error": 7.771561172376096e-16,
+      "model_served": 0,
+      "total": 33,
+      "max_probability_delta": null,
+      "details": {
+        "point_mass": [
+          {
+            "seed": "modern_solar",
+            "dimensionless_max_abs": 2.0544677070688522e-13,
+            "period_ratio": 1.0482848367219186,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561000,
+            "dimensionless_max_abs": 2.450817326860033e-13,
+            "period_ratio": 1.0482848367219186,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561001,
+            "dimensionless_max_abs": 1.7030821197749901e-13,
+            "period_ratio": 1.0482848367219177,
+            "predicted_period_scale_relative_error": 5.551115123125783e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561002,
+            "dimensionless_max_abs": 2.160771561676711e-13,
+            "period_ratio": 1.0482848367219182,
+            "predicted_period_scale_relative_error": 1.1102230246251565e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561003,
+            "dimensionless_max_abs": 5.019318294330333e-13,
+            "period_ratio": 1.048284836721919,
+            "predicted_period_scale_relative_error": 6.661338147750939e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561004,
+            "dimensionless_max_abs": 2.3886448374810243e-13,
+            "period_ratio": 1.048284836721919,
+            "predicted_period_scale_relative_error": 6.661338147750939e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561005,
+            "dimensionless_max_abs": 2.353672812205332e-13,
+            "period_ratio": 1.0482848367219186,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561006,
+            "dimensionless_max_abs": 1.3778388152640986e-13,
+            "period_ratio": 1.0482848367219189,
+            "predicted_period_scale_relative_error": 4.440892098500626e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561007,
+            "dimensionless_max_abs": 1.7974510768681284e-13,
+            "period_ratio": 1.048284836721919,
+            "predicted_period_scale_relative_error": 6.661338147750939e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561008,
+            "dimensionless_max_abs": 1.4432899320127035e-14,
+            "period_ratio": 1.0482848367219184,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561009,
+            "dimensionless_max_abs": 1.645350522494482e-13,
+            "period_ratio": 1.0482848367219177,
+            "predicted_period_scale_relative_error": 5.551115123125783e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561010,
+            "dimensionless_max_abs": 1.1668443988810395e-13,
+            "period_ratio": 1.0482848367219182,
+            "predicted_period_scale_relative_error": 1.1102230246251565e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561011,
+            "dimensionless_max_abs": 4.657385588302532e-14,
+            "period_ratio": 1.048284836721918,
+            "predicted_period_scale_relative_error": 3.3306690738754696e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561012,
+            "dimensionless_max_abs": 5.492828414332962e-14,
+            "period_ratio": 1.0482848367219177,
+            "predicted_period_scale_relative_error": 5.551115123125783e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561013,
+            "dimensionless_max_abs": 9.636735853746359e-14,
+            "period_ratio": 1.0482848367219182,
+            "predicted_period_scale_relative_error": 1.1102230246251565e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561014,
+            "dimensionless_max_abs": 2.5368596112684827e-13,
+            "period_ratio": 1.048284836721919,
+            "predicted_period_scale_relative_error": 6.661338147750939e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561015,
+            "dimensionless_max_abs": 1.8107737531636303e-13,
+            "period_ratio": 1.0482848367219184,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561016,
+            "dimensionless_max_abs": 1.1751710715657282e-13,
+            "period_ratio": 1.0482848367219186,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561017,
+            "dimensionless_max_abs": 1.986188991054405e-13,
+            "period_ratio": 1.048284836721918,
+            "predicted_period_scale_relative_error": 3.3306690738754696e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561018,
+            "dimensionless_max_abs": 1.197930643570544e-13,
+            "period_ratio": 1.0482848367219182,
+            "predicted_period_scale_relative_error": 1.1102230246251565e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561019,
+            "dimensionless_max_abs": 1.1124434706744069e-13,
+            "period_ratio": 1.0482848367219186,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561020,
+            "dimensionless_max_abs": 2.5268676040468563e-13,
+            "period_ratio": 1.0482848367219182,
+            "predicted_period_scale_relative_error": 1.1102230246251565e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561021,
+            "dimensionless_max_abs": 1.5587531265737198e-13,
+            "period_ratio": 1.048284836721918,
+            "predicted_period_scale_relative_error": 3.3306690738754696e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561022,
+            "dimensionless_max_abs": 2.4868995751603507e-14,
+            "period_ratio": 1.048284836721918,
+            "predicted_period_scale_relative_error": 3.3306690738754696e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561023,
+            "dimensionless_max_abs": 1.2290168882600483e-13,
+            "period_ratio": 1.0482848367219184,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561024,
+            "dimensionless_max_abs": 1.7152945730458669e-13,
+            "period_ratio": 1.0482848367219175,
+            "predicted_period_scale_relative_error": 7.771561172376096e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561025,
+            "dimensionless_max_abs": 2.923217223838037e-13,
+            "period_ratio": 1.0482848367219184,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561026,
+            "dimensionless_max_abs": 2.8743674107545303e-13,
+            "period_ratio": 1.0482848367219177,
+            "predicted_period_scale_relative_error": 5.551115123125783e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561027,
+            "dimensionless_max_abs": 4.375388940047742e-13,
+            "period_ratio": 1.048284836721919,
+            "predicted_period_scale_relative_error": 6.661338147750939e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561028,
+            "dimensionless_max_abs": 1.236510893676268e-13,
+            "period_ratio": 1.0482848367219177,
+            "predicted_period_scale_relative_error": 5.551115123125783e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561029,
+            "dimensionless_max_abs": 5.272449143944868e-13,
+            "period_ratio": 1.048284836721918,
+            "predicted_period_scale_relative_error": 3.3306690738754696e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561030,
+            "dimensionless_max_abs": 5.240252676230739e-14,
+            "period_ratio": 1.0482848367219184,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          },
+          {
+            "seed": 561031,
+            "dimensionless_max_abs": 1.382366443536398e-13,
+            "period_ratio": 1.0482848367219184,
+            "predicted_period_scale_relative_error": 2.220446049250313e-16,
+            "statuses": [
+              "outside_whole_system_support",
+              "outside_whole_system_support"
+            ],
+            "model_probability_error": null
+          }
+        ],
+        "constant_density_radius_ratio": 0.9690521083433501,
+        "geometric_contact_cross_section_ratio": 0.9390619886846919,
+        "fixed_luminosity_same_grain_beta_ratio": 1.0989010989010988,
+        "equal_l_over_m_same_grain_beta_ratio": 1.0,
+        "dust_assumption": "fixed grain optical efficiency, two specified luminosity controls"
+      }
+    }
+  },
+  "promoted": false
+}

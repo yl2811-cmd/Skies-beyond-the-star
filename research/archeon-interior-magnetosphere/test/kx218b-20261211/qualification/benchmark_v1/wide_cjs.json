@@ -1,0 +1,69 @@
+{
+  "schema": "solar-formation-birth-1",
+  "id": "wide_cjs",
+  "reference": "https://doi.org/10.1016/j.icarus.2006.04.005",
+  "description": "O'Brien CJS-inspired post-gas benchmark; auditable reconstructed draws",
+  "star_msun": 1,
+  "star_radius_au": 0.00465047,
+  "sigma_law": "a^-1.5 beyond 0.7 AU; linear surface density from zero at 0.3 AU to Sigma(0.7)",
+  "paper_sigma1_g_cm2": 8,
+  "groups": [
+    {
+      "name": "wide_embryo",
+      "count": 25,
+      "mass_each_earth": 0.0933,
+      "limits_au": [
+        0.3,
+        4
+      ],
+      "profile": "wide"
+    },
+    {
+      "name": "wide_planetesimal",
+      "count": 1000,
+      "mass_each_earth": 0.0023325,
+      "limits_au": [
+        0.3,
+        4
+      ],
+      "profile": "wide"
+    }
+  ],
+  "giants": [
+    {
+      "name": "Jupiter",
+      "mass_earth": 317.83,
+      "a_au": 5.45,
+      "e": 0,
+      "i_deg": 0,
+      "radius_km": 69911
+    },
+    {
+      "name": "Saturn",
+      "mass_earth": 95.16,
+      "a_au": 8.18,
+      "e": 0,
+      "i_deg": 0.5,
+      "radius_km": 58232
+    }
+  ],
+  "e_uniform": [
+    0,
+    0.01
+  ],
+  "i_deg_uniform": [
+    0,
+    0.5
+  ],
+  "density_kg_m3": 3000,
+  "all_unspecified_angles": "uniform 0..2pi",
+  "force_policy": "star + embryos + giants fully interacting; planetesimals react on massive bodies, no planetesimal mutual gravity; perfect-merger numerical control, separate calibrated material branch",
+  "gas": false,
+  "migration": false,
+  "age_zero": "gas dispersal; no absolute CAI age supplied",
+  "seed_start": 631000,
+  "seed_count": 128,
+  "paired_main_first_n": 16,
+  "paired_long_first_n": 2,
+  "compositions": "radial-source provenance only; no imposed element abundance observations"
+}

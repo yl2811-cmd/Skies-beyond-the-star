@@ -1,0 +1,218 @@
+{
+  "schema": "kx218b-release-exam-1",
+  "status": "prospective for fresh families; old visible results are development only",
+  "baseline": "previous qualified component on identical IDs; use frozen/null control if no prior whole-system model",
+  "confidence": 0.95,
+  "bootstrap_resamples": 5000,
+  "bootstrap_seed": 21812019,
+  "max_incomplete_fraction": 0.05,
+  "observed_solar_training_allowed": false,
+  "grade_independent_unit": "birth seed; paired architecture variants and force controls count once",
+  "policy": "All required groups and horizons must pass. Missing, inconclusive, reference-dominated or insufficient support blocks promotion. Experimental archives are always recoverable.",
+  "tests": {
+    "solar_ephemeris": {
+      "kind": "deterministic",
+      "unit": "per body, Sun-relative ECLIPJ2000",
+      "required_planets": 8,
+      "years": [
+        -25,
+        -10,
+        -5,
+        -1,
+        1,
+        5,
+        10,
+        25
+      ],
+      "required_inference_fraction": 1,
+      "maximum_scaled_position_error": 0.0001,
+      "maximum_eccentricity_vector_error": 0.0005,
+      "maximum_pole_error_arcsec": 30,
+      "maximum_regression_in_scaled_position": 0.00002,
+      "reference_solver_difference_fraction_of_epsilon": 0.1,
+      "scaled_distance": "position error divided by birth semimajor axis; controls include GR, Moon; phase-resolved segment tested only for declared hybrid, direct-only cannot certify learned propagation"
+    },
+    "siblings": {
+      "kind": "paired_family",
+      "times_P": [
+        16,
+        256,
+        1024
+      ],
+      "required_test_families": 128,
+      "minimum_positive_families": 20,
+      "minimum_negative_families": 30,
+      "minimum_supported_fraction": 0.9,
+      "absolute_probability_bias": 0.08,
+      "maximum_brier": 0.16,
+      "maximum_brier_regression": 0.01,
+      "maximum_loss_against_constant_baseline": -0.005,
+      "mean_brier_unit": "same horizon + same conditioning; competing physical events retain their own labels",
+      "required_variants": [
+        "wide_control",
+        "near_resonance",
+        "crossing"
+      ],
+      "max_first_event_type_disagreement_fraction": 0.05
+    },
+    "secular": {
+      "kind": "paired_family_and_modern",
+      "times_year": [
+        10000,
+        100000,
+        1000000
+      ],
+      "required_synthetic_families": 32,
+      "required_modern_bodies": 8,
+      "max_frequency_error_arcsec_year": 0.75,
+      "frequency_min_amplitude_e": 0.005,
+      "frequency_resolution_fraction_of_epsilon": 0.5,
+      "max_e_rms_error": 0.025,
+      "max_sini_rms_error": 0.012,
+      "max_normalized_amd_absolute_error": 0.0005,
+      "max_e_rms_regression": 0.003,
+      "max_sini_rms_regression": 0.002,
+      "minimum_vector_rmse_gain_vs_frozen": 0.1,
+      "minimum_model_time_fraction": 0.9
+    },
+    "formation_30M": {
+      "kind": "paired_distribution",
+      "time_myr": 30,
+      "min_independent_pairs_per_recipe": 16,
+      "required_recipes": [
+        "wide_cjs",
+        "ring_implant"
+      ],
+      "max_zone_mass_fraction_bias": 0.12,
+      "max_zone_mass_fraction_regression": 0.03,
+      "max_count_mean_error": 1,
+      "max_amd_absolute_error": 0.001,
+      "max_mass_budget_relative_residual": 1e-8,
+      "zone_edges_au": [
+        0.3,
+        0.6,
+        0.9,
+        1.2,
+        1.8,
+        2.1,
+        3.5,
+        4.2
+      ]
+    },
+    "formation_long": {
+      "kind": "literature_and_paired",
+      "times_myr": [
+        100,
+        200
+      ],
+      "min_reference_pairs_each_recipe_each_time": 2,
+      "minimum_emulated_families_per_recipe": 128,
+      "minimum_independent_published_suite_per_comparable_scenario": 1,
+      "max_zone_mass_fraction_bias": 0.15,
+      "max_median_t50_error_myr": 15,
+      "max_median_t90_error_myr": 30,
+      "max_final_mass_wasserstein_earth": 0.2,
+      "max_mass_wasserstein_regression_earth": 0.04,
+      "require_interval_or_censoring": true,
+      "forbidden_claim": "5 percentage point rare-event accuracy from the sparse long pairs",
+      "status_if_unmatched_published_physics": "unqualified for population-level accuracy"
+    },
+    "mass_domain": {
+      "kind": "paired_family",
+      "log10_q_bins": [
+        -20,
+        -17,
+        -14,
+        -11,
+        -8,
+        -5,
+        -2
+      ],
+      "min_independent_families_per_bin": 32,
+      "max_event_probability_bias": 0.1,
+      "max_brier_regression": 0.015
+    },
+    "field": {
+      "kind": "paired_family",
+      "min_families_per_zone": 64,
+      "min_host_contacts": 30,
+      "maximum_abs_host_e_step_bias": 0.0002,
+      "maximum_abs_host_i_step_bias_rad": 0.0001,
+      "maximum_relative_field_heating_bias": 0.25,
+      "max_feed_mass_fraction_error": 0.08,
+      "max_feed_mass_fraction_regression": 0.02,
+      "max_mass_budget_relative_residual": 1e-8
+    },
+    "spin_material": {
+      "kind": "paired_sph",
+      "min_labeled_per_material": 100,
+      "min_labeled_per_resolved_spin_output": 60,
+      "max_largest_mass_mae_total": 0.04,
+      "max_debris_mass_mae_total": 0.03,
+      "max_mass_mae_regression": 0.01,
+      "max_iron_mae_total": 0.025,
+      "max_spin_median_factor": 1.5,
+      "max_spin_median_log_error_regression": 0.08,
+      "nominal_interval": 0.8,
+      "interval_coverage_bounds": [
+        0.72,
+        0.88
+      ],
+      "max_median_interval_factor": 4,
+      "max_pole_median_error_deg": 15,
+      "max_pole_median_regression_deg": 3,
+      "spin_pole_labels_required": 100,
+      "mass_and_iron_budget_residual": 1e-8
+    },
+    "flyby": {
+      "kind": "paired_family",
+      "min_incoming": 256,
+      "min_contacts": 30,
+      "maximum_abs_probability_bias": 0.05,
+      "max_brier_regression": 0.01,
+      "coverage80_bounds": [
+        0.72,
+        0.88
+      ],
+      "max_relative_mass_loss_mae": 0.08,
+      "min_tidal_labels_per_material": 64
+    },
+    "belt": {
+      "kind": "paired_family",
+      "minimum_independent_initial_phase_families": 64,
+      "minimum_initial_particles_each_resonance_core": 40,
+      "width_core_au": 0.015,
+      "sideband_offsets_au": [
+        0.025,
+        0.055
+      ],
+      "maximum_gap_centre_error_au": 0.015,
+      "maximum_gap_depth_error": 0.2,
+      "maximum_stable_region_survival_bias": 0.1,
+      "maximum_gap_depth_regression": 0.05,
+      "minimum_model_time_fraction": 0.9
+    },
+    "dust": {
+      "kind": "independent_analytic_and_direct",
+      "min_release_phase_trials": 4096,
+      "max_abs_escape_probability_error": 0.025,
+      "max_relative_mass_residual": 1e-8,
+      "max_pr_rate_relative_error": 0.01,
+      "max_abs_escape_regression": 0.005
+    },
+    "mass_scaling": {
+      "kind": "deterministic",
+      "stars_msun": [
+        1,
+        0.91
+      ],
+      "axes_policy": "same a, m and M scale by 0.91; times scale as 1/sqrt(0.91)",
+      "required_families": 32,
+      "maximum_abs_dimensionless_state_difference_16P": 1e-8,
+      "max_probability_difference": 0.00001,
+      "max_period_scale_relative_error": 1e-10,
+      "point_mass_newtonian_only": true,
+      "physical_radius_and_beta_scored_separately": true
+    }
+  }
+}
