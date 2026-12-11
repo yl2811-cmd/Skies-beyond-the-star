@@ -1,0 +1,159 @@
+{
+  "schema": "kx218b-first-contact-sph-v0.3.0",
+  "source_doi": "10.3847/PSJ/ad2178",
+  "source_sha256": "9e058accb36180b1157cc5c490c8477d8bc069c65e87f769d4f8a6c799ce0511",
+  "phase": "first physical encounter",
+  "device": "mps",
+  "seconds": 19.66220383392647,
+  "train": 768,
+  "validation": 197,
+  "external": 245,
+  "heldout_suite": "lhs_250",
+  "best_epoch": 240,
+  "mass_channel_order": [
+    "largest",
+    "second",
+    "debris"
+  ],
+  "all_test": {
+    "samples": 245,
+    "mae_total_mass_fraction": [
+      0.016350477933883667,
+      0.015028901398181915,
+      0.00754630658775568
+    ],
+    "median_absolute_error": [
+      0.0036371350288391113,
+      0.0030681490898132324,
+      0.0011093979701399803
+    ],
+    "p90_error": [
+      0.04040135070681572,
+      0.03290243074297905,
+      0.018017936497926712
+    ],
+    "mass_fraction_bias": [
+      -0.0027156907599419355,
+      0.002888016402721405,
+      -0.00017232380923815072
+    ],
+    "signed_closure_max": 1.1920928955078125e-07,
+    "runner_presence_accuracy": 0.9714285714285714
+  },
+  "in_support": {
+    "samples": 225,
+    "mae_total_mass_fraction": [
+      0.01543601043522358,
+      0.015940850600600243,
+      0.00623417180031538
+    ],
+    "median_absolute_error": [
+      0.0035262107849121094,
+      0.0032208303455263376,
+      0.0010683592408895493
+    ],
+    "p90_error": [
+      0.03499032184481621,
+      0.03618483245372772,
+      0.015974268317222595
+    ],
+    "mass_fraction_bias": [
+      -0.003904700046405196,
+      0.003130950964987278,
+      0.0007737504201941192
+    ],
+    "signed_closure_max": 1.1920928955078125e-07,
+    "runner_presence_accuracy": null
+  },
+  "knn": {
+    "samples": 245,
+    "mae_total_mass_fraction": [
+      0.06519017860794436,
+      0.0584126202372985,
+      0.03453246571754858
+    ],
+    "median_absolute_error": [
+      0.0365841091339294,
+      0.03528000404478043,
+      0.00588361181060787
+    ],
+    "p90_error": [
+      0.14685285288357783,
+      0.14494594698693303,
+      0.08739700498699933
+    ],
+    "mass_fraction_bias": [
+      0.004374458865395136,
+      0.014605392263054243,
+      -0.018979851348401407
+    ],
+    "signed_closure_max": 1.8129042933523465e-08,
+    "runner_presence_accuracy": null
+  },
+  "perfect_merger": {
+    "samples": 245,
+    "mae_total_mass_fraction": [
+      0.31299192459993946,
+      0.22068438842002902,
+      0.09230753505358288
+    ],
+    "median_absolute_error": [
+      0.3370060324668884,
+      0.2166353464126587,
+      0.01001033466309309
+    ],
+    "p90_error": [
+      0.5253089547157287,
+      0.4508829593658447,
+      0.31550799608230584
+    ],
+    "mass_fraction_bias": [
+      0.31299192459993946,
+      -0.22068438842002902,
+      -0.09230753505358288
+    ],
+    "signed_closure_max": 0.0,
+    "runner_presence_accuracy": null
+  },
+  "auxiliary_channels": {
+    "largest_core_fraction": {
+      "n": 193,
+      "mae": 0.024316145107150078,
+      "p90": 0.05629263073205948
+    },
+    "runner_core_fraction": {
+      "n": 193,
+      "mae": 0.039102185517549515,
+      "p90": 0.07948482036590576
+    },
+    "runner_scaled_energy": {
+      "n": 193,
+      "mae": 1.0799846649169922,
+      "p90": 2.4018540382385254
+    },
+    "runner_impact_parameter": {
+      "n": 193,
+      "mae": 0.03615046665072441,
+      "p90": 0.06180625036358833
+    },
+    "runner_peri_cos": {
+      "n": 193,
+      "mae": 0.06912127882242203,
+      "p90": 0.15127184987068176
+    },
+    "runner_peri_sin": {
+      "n": 193,
+      "mae": 0.0720098540186882,
+      "p90": 0.12743014097213745
+    },
+    "debris_rms_over_vesc": {
+      "n": 231,
+      "mae": 0.18485110998153687,
+      "p90": 0.3971903324127197
+    }
+  },
+  "physical_scope": "nonrotating differentiated iron/silicate; no gas envelope",
+  "support_radius": 1.891554297280718,
+  "fragment_size_labels": false,
+  "weights_sha256": "6e1859a6d8185324c502cd97f1388fa598f3b18c14853b510d4c33c0f0c1f28f"
+}

@@ -52,3 +52,5 @@ N 体参照 `scripts/nbody_ref.py`：REBOUND TRACE（head-09 的 r_crit_hill 3�
 按作者约定，每次得到阶段性成果后由一个 Sol agent 将源码、复现摘要及对应模型权重上传到 Skies Beyond the Star 的 GitHub 备份分支，发布递增的版本标签，重新下载核对 SHA-256。v0.0.0 保存实际使用的 SPOCK 2.1.1 原版及其作者署名与许可，v0.1.0 保存第一次微调。原始训练数据按来源在本地管理。每版权重也按内容散列在本地独立归档，[阶段清单](results/orbit-pilot-v1/stage.json) 指向可恢复的权重版本。[GitHub 版本索引](https://github.com/yl2811-cmd/Skies-beyond-the-star/blob/backup/kx218b/research/archeon-interior-magnetosphere/test/kx218b-20261211/versions/README.md)
 
 第二次微调的扩域时钟、作者数据重放、独立外测与恢复入口见 [v0.2.0 长期近遇时钟](LONG-CLOCK.md)。
+
+第三版保留第二版时钟，增加用 SPH 原始表训练的 [岩质碰撞材料模型](CONTACT-MATERIAL.md)，含按阈值分配质量的统一入口。

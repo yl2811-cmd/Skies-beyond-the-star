@@ -1,0 +1,14 @@
+{
+  "version": "0.3.0",
+  "parent": "0.2.0",
+  "components": {
+    "clock": {
+      "file": "../long-clock-v2/deep-clock.pt",
+      "sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d"
+    },
+    "material": {
+      "file": "material.pt",
+      "sha256": "6e1859a6d8185324c502cd97f1388fa598f3b18c14853b510d4c33c0f0c1f28f"
+    }
+  }
+}

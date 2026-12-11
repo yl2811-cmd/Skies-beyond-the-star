@@ -1,0 +1,36 @@
+{
+  "action": "physical_contact",
+  "event": {
+    "bodies": [
+      {
+        "id": "target",
+        "mass_earth": 0.0336622,
+        "core_fraction": 0.563976,
+        "material": "differentiated_iron_silicate",
+        "spin_rad_s": 0,
+        "radius_km": 2234.8064943598947
+      },
+      {
+        "id": "impactor",
+        "mass_earth": 0.027864357320800004,
+        "core_fraction": 0.542848,
+        "material": "differentiated_iron_silicate",
+        "spin_rad_s": 0,
+        "radius_km": 2098.337955249456
+      }
+    ],
+    "relative_position_km": [
+      4333.144449609351,
+      0.0,
+      0.0
+    ],
+    "relative_velocity_km_s": [
+      -11.443346585936286,
+      6.180943082308527,
+      0.0
+    ],
+    "draw_seed": 21803,
+    "geometry_source": "integrated_relative_state",
+    "explicit_mass_earth": 0.01
+  }
+}

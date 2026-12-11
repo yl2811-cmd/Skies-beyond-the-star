@@ -1,0 +1,33 @@
+{
+  "stage": "kx218b-v0.3.0",
+  "parent": "kx218b-v0.2.0",
+  "scope": "first physical contact in the published iron/silicate suite",
+  "source_sha256": "9e058accb36180b1157cc5c490c8477d8bc069c65e87f769d4f8a6c799ce0511",
+  "weights_sha256": "6e1859a6d8185324c502cd97f1388fa598f3b18c14853b510d4c33c0f0c1f28f",
+  "heldout_suite": "lhs_250",
+  "crosschecked_rows": 245,
+  "replayed_case": [
+    "lhs_250",
+    7
+  ],
+  "ledger": {
+    "bodies": [
+      {
+        "kind": "largest",
+        "mass": 0.021145910781539164
+      },
+      {
+        "kind": "runner",
+        "mass": 0.014930504783285056
+      }
+    ],
+    "field_mass": 0.0,
+    "unresolved_size_distribution_mass": 0.025450141755975788,
+    "material_residual": 0.0
+  },
+  "fragment_promotion_test": true,
+  "unresolved_debris_separate": true,
+  "parent_clock_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+  "bundle_public_paths_verified": true,
+  "model_type": "new SPH material head accompanying SPOCK clock"
+}
