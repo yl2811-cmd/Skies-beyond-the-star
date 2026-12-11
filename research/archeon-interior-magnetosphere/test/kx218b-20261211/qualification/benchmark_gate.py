@@ -138,7 +138,37 @@ def scaling(bundle,exam,rules):
         details=result)
 
 
-def evaluate_release(bundle,previous=None,role="test"):
+def spin_material(bundle,rules,table_root):
+    if not table_root:return dict(passed=False,status="independent SPH tables unspecified")
+    from rotating_impact import RotatingImpact,tables
+    from train_rotating_impact import arrays,scores
+    path=weight(bundle,"rotating_impact")
+    ck=torch.load(path,map_location="cpu",weights_only=True)
+    candidate=RotatingImpact();candidate.load_state_dict(ck["model"]);candidate.eval()
+    rows=[r for r in tables(table_root) if r["suite"] in ("12D_LHS200","12D_LHS500")]
+    db=arrays(rows,"cpu");p,m,f,logq=scores(candidate,db)
+    spec=rules["tests"]["spin_material"];seen=[]
+    for cohort in ("12D_LHS200","12D_LHS500"):
+        selected=np.array([r["suite"]==cohort for r in rows]);coverage=[]
+        for j in (0,1):
+            v=selected&db["spin_ok"][:,j].numpy()
+            lp=np.log(db["period_h"][v,j].numpy());a,b,c=logq[v,j].T;w=float(ck["conformal_delta"][j])
+            hit=float(np.mean((lp>=a-w)&(lp<=c+w)));factor=float(np.exp(np.median(np.abs(lp-b))))
+            interval_width=float(np.median(np.exp(c-a+2*w)))
+            lo,hi=spec["interval_coverage_bounds"]
+            coverage.append(dict(n=int(v.sum()),factor=factor,coverage80=hit,interval_median_factor=interval_width,
+                                 point_estimates_within_thresholds=bool(v.sum()>=spec["min_labeled_per_resolved_spin_output"] and
+                                 lo<=hit<=hi and factor<=spec["max_spin_median_factor"] and interval_width<=spec["max_median_interval_factor"])))
+        v=selected&db["mass_ok"].numpy();mae=np.abs(m[v]-db["m"][v].numpy()).mean(0)
+        u=selected&db["fe_ok"].numpy();iron=np.abs(f[u]-db["fe"][u].numpy()).mean(0)
+        seen.append(dict(suite=cohort,mass_n=int(v.sum()),iron_n=int(u.sum()),mass_mae=mae.tolist(),iron_mae=iron.tolist(),
+                         spin_periods=coverage))
+    return dict(passed=False,status="rotation periods scored; no measured spin poles in source tables",
+                independent_collision_count=len(rows),required_pole_count=spec["spin_pole_labels_required"],
+                pole_count=0,comparison=seen)
+
+
+def evaluate_release(bundle,previous=None,role="test",sph_tables=None):
     rules,recipe=verified_exam()
     definition=json.loads(bundle.read_text())
     for k in definition["components"]:weight(bundle,k)
@@ -146,6 +176,8 @@ def evaluate_release(bundle,previous=None,role="test"):
     tests={k:dict(passed=False,status="candidate-specific scored evidence missing") for k in rules["tests"]}
     tests["siblings"]=siblings(bundle,previous,rules,recipe,role)
     tests["mass_scaling"]=scaling(bundle,exam,rules)
+    if "rotating_impact" in definition["components"]:
+        tests["spin_material"]=spin_material(bundle,rules,sph_tables)
     if "secular_step" not in definition["components"]:
         tests["solar_ephemeris"]=dict(passed=False,scored_planets=0,required_planets=8,
             status="candidate has no whole-system orbital state output; direct reference is excluded")
@@ -157,8 +189,9 @@ def evaluate_release(bundle,previous=None,role="test"):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("bundle",type=Path);p.add_argument("output",type=Path)
-    p.add_argument("--previous",type=Path);p.add_argument("--role",choices=("test","confirm"),default="test");a=p.parse_args()
-    torch.set_num_threads(1);result=evaluate_release(a.bundle,a.previous,a.role)
+    p.add_argument("--previous",type=Path);p.add_argument("--role",choices=("test","confirm"),default="test")
+    p.add_argument("--sph-tables",type=Path);a=p.parse_args()
+    torch.set_num_threads(1);result=evaluate_release(a.bundle,a.previous,a.role,a.sph_tables)
     a.output.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
     print(json.dumps(dict(promoted=result["promoted"],failed=[k for k,v in result["tests"].items() if not v["passed"]])))
     raise SystemExit(0 if result["promoted"] else 2)

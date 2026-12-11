@@ -1,0 +1,15 @@
+{
+  "version": "0.6.0",
+  "sha256": "49ec7415ffd46d42ba3a50e4e921882bb1a10f2c54d3a52c114d8fd9347593d3",
+  "source_sha": "4d50603faa2f560d89a949f75fdc91cce0970129",
+  "independent_test_samples": 697,
+  "restored_events": 16,
+  "mass_iron_residual_earth": 2.220446049250313e-16,
+  "reranked_in_training": 0,
+  "reported_unmeasured": "spin_pole",
+  "reranked": {
+    "12D_LHS200": 92,
+    "12D_LHS500": 0
+  },
+  "released_for_production": false
+}

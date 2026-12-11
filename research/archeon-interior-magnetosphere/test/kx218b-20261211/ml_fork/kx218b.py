@@ -33,6 +33,9 @@ def evaluate(bundle,request):
     if action=="whole_system_first_event":
         from system_forecast import forecast as system_forecast
         return system_forecast(weight(bundle,"system_clock"),request["system"])
+    if action=="rotating_impact":
+        from rotating_impact import predict as rotating_impact
+        return rotating_impact(request["event"],weight(bundle,"rotating_impact"))
     raise ValueError("unknown KX218B evaluation action")
 
 

@@ -1,0 +1,26 @@
+{
+  "action": "rotating_impact",
+  "event": {
+    "material": "differentiated_iron_granite",
+    "angle_frame": "timpe_encounter_plane",
+    "bodies": [
+      {
+        "mass_earth": 0.6151313839096593,
+        "core_fraction": 0.3231726884841919,
+        "spin_rad_s": 7.999922666284773e-05,
+        "spin_polar_deg": 133.8875753037805,
+        "spin_azimuth_deg": 147.4319291245513
+      },
+      {
+        "mass_earth": 0.31646791295807924,
+        "core_fraction": 0.8188268542289734,
+        "spin_rad_s": 0.000440578560034434,
+        "spin_polar_deg": 84.80562696185065,
+        "spin_azimuth_deg": -87.38858900013935
+      }
+    ],
+    "b_infinity_over_nonrotating_radius_sum": 0.12382964044809341,
+    "v_infinity_over_mutual_escape": 7.348596475915083,
+    "draw_seed": 21806
+  }
+}

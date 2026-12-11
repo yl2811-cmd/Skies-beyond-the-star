@@ -1,0 +1,124 @@
+{
+  "12D_LHS200": {
+    "n": 198,
+    "count_accuracy": 0.9545454545454546,
+    "count_confusion": [
+      [
+        48,
+        0,
+        0
+      ],
+      [
+        2,
+        52,
+        4
+      ],
+      [
+        1,
+        2,
+        89
+      ]
+    ],
+    "closed_mass_n": 189,
+    "mass_mae_input_fraction": [
+      0.1496811542679778,
+      0.14036890061552693,
+      0.016739575396699628
+    ],
+    "scored_iron_n": 75,
+    "iron_mae_input_fraction": [
+      0.10707537401149916,
+      0.09785268128758032,
+      0.01168289456581789
+    ],
+    "unfiltered_iron_closure_quantiles": [
+      0.01351099267470457,
+      0.04355804727187078,
+      0.4696959276248691
+    ],
+    "spin": {
+      "largest": {
+        "n": 140,
+        "median_absolute_log_error": 0.3006298555930724,
+        "median_factor_error": 1.350709291508727,
+        "coverage80": 0.4357142857142857,
+        "median_interval_factor": 1.6179678440093994,
+        "knn_n": 140,
+        "knn_median_factor_error": 1.7613305130536039,
+        "model_factor_on_same_knn_cases": 1.350709291508727,
+        "perfect_merger_median_factor_error": 29.53189021161008
+      },
+      "second": {
+        "n": 89,
+        "median_absolute_log_error": 0.7107518940171547,
+        "median_factor_error": 2.035521179602201,
+        "coverage80": 0.2808988764044944,
+        "median_interval_factor": 1.8608784675598145,
+        "knn_n": 88,
+        "knn_median_factor_error": 1.9032144321655735,
+        "model_factor_on_same_knn_cases": 2.006483886755049
+      }
+    }
+  },
+  "12D_LHS500": {
+    "n": 499,
+    "count_accuracy": 0.9559118236472945,
+    "count_confusion": [
+      [
+        128,
+        2,
+        1
+      ],
+      [
+        4,
+        115,
+        6
+      ],
+      [
+        1,
+        8,
+        234
+      ]
+    ],
+    "closed_mass_n": 477,
+    "mass_mae_input_fraction": [
+      0.013974984985145399,
+      0.011745640232708692,
+      0.016546300631679195
+    ],
+    "scored_iron_n": 163,
+    "iron_mae_input_fraction": [
+      0.013574119871721095,
+      0.00863956700774736,
+      0.010844984363164957
+    ],
+    "unfiltered_iron_closure_quantiles": [
+      0.015474321427384252,
+      0.04414020999483037,
+      0.07222892650217065
+    ],
+    "spin": {
+      "largest": {
+        "n": 368,
+        "median_absolute_log_error": 0.10731306560835363,
+        "median_factor_error": 1.1132827304638386,
+        "coverage80": 0.8233695652173914,
+        "median_interval_factor": 1.5975550413131714,
+        "knn_n": 368,
+        "knn_median_factor_error": 1.3656089590647864,
+        "model_factor_on_same_knn_cases": 1.1132827304638386,
+        "perfect_merger_median_factor_error": 21.843232687844612
+      },
+      "second": {
+        "n": 240,
+        "median_absolute_log_error": 0.17809537784766705,
+        "median_factor_error": 1.1949392865370745,
+        "coverage80": 0.7791666666666667,
+        "median_interval_factor": 1.9560835361480713,
+        "knn_n": 240,
+        "knn_median_factor_error": 1.4033001914815462,
+        "model_factor_on_same_knn_cases": 1.1949392865370745
+      }
+    }
+  }
+}

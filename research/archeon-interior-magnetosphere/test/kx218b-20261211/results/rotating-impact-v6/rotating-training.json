@@ -1,0 +1,154 @@
+{
+  "schema": "kx218b-timpe-rotating-impact-v1",
+  "sha256": "49ec7415ffd46d42ba3a50e4e921882bb1a10f2c54d3a52c114d8fd9347593d3",
+  "parent_sha256": "6e1859a6d8185324c502cd97f1388fa598f3b18c14853b510d4c33c0f0c1f28f",
+  "repository_commit": "4d50603faa2f560d89a949f75fdc91cce0970129",
+  "tables": {
+    "12D_LHS10K.csv": "231bf3db085310da58a161dccf05b45df489d72dc7ea52a7649c892d0509785b",
+    "12D_LHS500.csv": "490637455ea07239aa6284c8081fc65c7e5c92b1a8c052913984dbd4670369cb",
+    "12D_LHS200.csv": "750c5bb90b388d847d08364ec3afac9dc2806222b7c57f297585dd8cbdfdae7e"
+  },
+  "DOI": "10.1186/s40668-020-00034-6",
+  "raw_data_DOI": "10.5061/dryad.j6q573n94",
+  "rows": 10671,
+  "train": 7917,
+  "val": 1042,
+  "calibration": 1015,
+  "metrics": {
+    "12D_LHS200": {
+      "n": 198,
+      "reranked_by_measured_mass": 92,
+      "count_accuracy": 0.9545454545454546,
+      "count_confusion": [
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          2,
+          52,
+          4
+        ],
+        [
+          1,
+          2,
+          89
+        ]
+      ],
+      "closed_mass_n": 189,
+      "mass_mae_input_fraction": [
+        0.014138902735193078,
+        0.013957877688896078,
+        0.016739575396699628
+      ],
+      "scored_iron_n": 75,
+      "iron_mae_input_fraction": [
+        0.01500325298472498,
+        0.009072577352267241,
+        0.01168289456581789
+      ],
+      "unfiltered_iron_closure_quantiles": [
+        0.01351099267470457,
+        0.04355804727187078,
+        0.4696959276248691
+      ],
+      "spin": {
+        "largest": {
+          "n": 147,
+          "median_absolute_log_error": 0.10264301416876354,
+          "median_factor_error": 1.1080957639729694,
+          "coverage80": 0.8503401360544217,
+          "median_interval_factor": 1.6104038953781128,
+          "knn_n": 147,
+          "knn_median_factor_error": 1.3764039949928666,
+          "model_factor_on_same_knn_cases": 1.1080957639729694,
+          "perfect_merger_median_factor_error": 21.906552799186354
+        },
+        "second": {
+          "n": 82,
+          "median_absolute_log_error": 0.13091476336128394,
+          "median_factor_error": 1.139870618431044,
+          "coverage80": 0.8414634146341463,
+          "median_interval_factor": 1.8276946544647217,
+          "knn_n": 81,
+          "knn_median_factor_error": 1.6015159159818826,
+          "model_factor_on_same_knn_cases": 1.1399404431588314
+        }
+      }
+    },
+    "12D_LHS500": {
+      "n": 499,
+      "reranked_by_measured_mass": 0,
+      "count_accuracy": 0.9559118236472945,
+      "count_confusion": [
+        [
+          128,
+          2,
+          1
+        ],
+        [
+          4,
+          115,
+          6
+        ],
+        [
+          1,
+          8,
+          234
+        ]
+      ],
+      "closed_mass_n": 477,
+      "mass_mae_input_fraction": [
+        0.013974984985145399,
+        0.011745640232708692,
+        0.016546300631679195
+      ],
+      "scored_iron_n": 163,
+      "iron_mae_input_fraction": [
+        0.013574119871721095,
+        0.00863956700774736,
+        0.010844984363164957
+      ],
+      "unfiltered_iron_closure_quantiles": [
+        0.015474321427384252,
+        0.04414020999483037,
+        0.07222892650217065
+      ],
+      "spin": {
+        "largest": {
+          "n": 368,
+          "median_absolute_log_error": 0.10731306560835363,
+          "median_factor_error": 1.1132827304638386,
+          "coverage80": 0.8233695652173914,
+          "median_interval_factor": 1.5975550413131714,
+          "knn_n": 368,
+          "knn_median_factor_error": 1.3656089590647864,
+          "model_factor_on_same_knn_cases": 1.1132827304638386,
+          "perfect_merger_median_factor_error": 21.843232687844612
+        },
+        "second": {
+          "n": 240,
+          "median_absolute_log_error": 0.17809537784766705,
+          "median_factor_error": 1.1949392865370745,
+          "coverage80": 0.7791666666666667,
+          "median_interval_factor": 1.9560835361480713,
+          "knn_n": 240,
+          "knn_median_factor_error": 1.4033001914815462,
+          "model_factor_on_same_knn_cases": 1.1949392865370745
+        }
+      }
+    }
+  },
+  "spin_label_min_particles": 1000,
+  "iron_closure_label_budget": 0.01,
+  "conformal_log_expansion": [
+    0.015365839004516602,
+    0.03318071365356445
+  ],
+  "device": "mps",
+  "epoch": 53,
+  "seconds": 83.26209508290049,
+  "spin_pole_label": "unavailable in all three author CSV files",
+  "label_rank": "rank the two clumps by measured mass, carrying all clump properties together"
+}
