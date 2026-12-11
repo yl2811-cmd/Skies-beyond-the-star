@@ -1,0 +1,8 @@
+{
+  "star_mass_msun": 0.8,
+  "bodies": [
+    {"id": "inner", "mass_msun": 5.6e-8, "a_au": 1.2, "e": 0.053, "inc_rad": 0.014, "omega_rad": 0.9, "node_rad": 1.7, "M_rad": 0.3},
+    {"id": "middle", "mass_msun": 1.6e-7, "a_au": 1.46, "e": 0.025, "inc_rad": 0.021, "omega_rad": 2.2, "node_rad": 0.6, "M_rad": 1.8},
+    {"id": "outer", "mass_msun": 2.52e-4, "a_au": 1.82, "e": 0.057, "inc_rad": 0.011, "omega_rad": 1.5, "node_rad": 2.1, "M_rad": 4.0}
+  ]
+}

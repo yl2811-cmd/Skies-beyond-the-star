@@ -1,0 +1,54 @@
+# KX218B source backup
+
+This backup contains the source, reproduction plan, synthetic example and aggregate validation records for the 2026-12-11 stage. The complete training checkpoint and raw data are stored with the local SKBS project. Relative references to those artifacts are retained in [ORBIT-PILOT.md](ORBIT-PILOT.md).
+
+The local checkpoint at `results/orbit-pilot-v1/hill.pt` has SHA-256 `5b3c79d14e3e1cbaa6b229dd9c63b1f32eaab5e446a93246794123e126ec2ad4`.
+
+To recover the source into a separate directory, substitute the desired GitHub backup commit for `<commit>` and run:
+
+```sh
+git -C /path/to/Skies-beyond-the-star archive <commit> research/archeon-interior-magnetosphere/test/kx218b-20261211 | tar -x -C /path/to/recovery-directory
+```
+
+Copy the recovered files into the corresponding SKBS experiment directory after comparing against any local work. Keep local training outputs and source inputs in place. Use `KX218_HEAD09` if the local reference input is outside its default location.
+
+## SHA-256
+
+```text
+cee011616f857acc991b1b258a0ffb35af5ff67fcf4082a5a0df979d70c01092  ORBIT-PILOT.md
+907b6ab32bdbda308c6d03a4a0e29f62d50077e93c979cd414d5e5c472b952ef  README.md
+6ad6e817cd311a52b9c5ad23dd7d7445f4d192490809ae35454794c4497f066e  SPOCK-TRAINING-PLAN.md
+07ee891d4816005a27b48a07c99b57a3b6291298cc7ab09ae406188e3e41be63  field_fork/PATCH.md
+66861ddbb530d0f9d90e9b9dcd5de0b1e8c1a5eb18ff7e3726ef0901c64f0707  field_fork/material.py
+30fc36ee0bbac2d71242f2e9c4c0d27498e73de73901f4d607214ce7bd8c87dc  field_fork/passages.py
+938ef5099f00883b5631e0d063050ceb0ba753e10f7be5fb3d1851d0618d67db  field_fork/predictor.py
+5579870f1c328c62bbbf2a4f86513b7889bfb10b71d403b17af4550366a1df97  field_fork/proposals.py
+4acfa173667d32581e4a3ccee7dcf6b5961f0df35f4b4a13e991262744399ac5  field_fork/run.py
+7be18d6fbe1a8f49e697fb6992dd55412477ebe26110be7caf77cb173892bb97  field_fork/spock_worker.py
+ca401156d433922c5b04106e522b038d30a531ad80470c5f0664d06e98940784  field_fork/test_field.py
+cb74db9403f6bf019ed28d3939df14c41c930552045c3da368c017b6f83591d7  field_fork/test_forecast.py
+507f7146019638c2c21560432dbbe1c3d443b013552ebc7d2adc4cde90b4c46c  field_fork/test_material.py
+6d90a9b46491c974ad40df8ec756dc30027ab03c82d0214450624a3cfa8c3ad4  field_fork/test_passages.py
+306edc74b2c273b0b4aa9dd8e21a8152e8b668ddab2f66372f7dbfcc31ab4ad7  ml_fork/checkpoint_archive.py
+fa9e8871ea5e14af04a9c3dce2df083bc4ff8ee4d1d2b6205fcba7450b889606  ml_fork/fast_orbits.py
+72a1e5fa243a7852dae2f6efcd6ca1a671fa9f7b3bf996d93be6e5a65a38f80e  ml_fork/fast_worker.py
+e01db81cc16e76ff96092868cb67355572a4e2cd0bb6bf1a12fb5e8d2ca2885b  ml_fork/features.py
+5541b11a9447cc873fecf2249db226f3640beecd5482e59afc5ddfdb4946661e  ml_fork/hill_transfer.py
+d25fcf219033200c29108a3d1e3be921037211dca2efc7a33c514f9b49890ad6  ml_fork/labels.py
+b0523fabd766ada8c8da7b63ee5bd0a66197f46073cc96e936e400c24d5ae141  ml_fork/network.py
+6b1c936f6c27cfad93dce8e2c14fb849e2602160482a182120df5e1cc33b3136  ml_fork/predict_hill.py
+9c3495f57f43943ce6b3011777566d33ed7cd780b8c78dc39e10f7cf52cce656  ml_fork/train.py
+145047406d16b150860758d81d9b6ce10273224c7b1ca2c2f8593c9d941a362d  qualification/baseline.py
+243c50577ecdc781f51185418c3a8b914ba22873180c9527337d733f41dcb943  qualification/coverage.py
+43ab586e4ecf0275a5c6a254761cb3b2b2a3f8d246f09a7fadfee8e493af9088  qualification/example-trio.json
+26a94c9da3e251f3017b7f7c0a5b325d3a271b4fc6254bf724dcfcef1e2b4d4c  qualification/orbit_pilot.py
+72c96458d95e837e9af26e503ad33bdaf1e2138452f15c0d95f949eea40aeb43  qualification/passages.py
+177ae2e64a374029523e7b4bffc5f3f6d2ccbb9b59ad6457feb078bf5c935447  qualification/test_pilot.py
+291f238e4a8463b62bb63fec760edb845f41dde2853e44cfb8df6d92d6ea410e  results/orbit-pilot-v1/hill-training.json
+8fe7a7de425429388aa5817b9bc52118f33a2f1cca972b252af8aa1ce1e46a59  results/orbit-pilot-v1/stage.json
+1ffc17958f9832870b74f02a57180c2716deb5ab952a4374492ab1ba69766768  scripts/compare.py
+6810f36a6e2b6ee99f6dca7cb2379c0a2bef3be267b4d54d7a0fef44d152d96a  scripts/emu_run.py
+3677e37f343e94e94e6938d97cb3da0d8d3bf2173fbf54730a372275d69cf17e  scripts/kx218b_ic.py
+3d59d19a04be556c08f623f0f6f862307efff5840a3a1db8befedf4036dae8e3  scripts/nbody_ref.py
+daca3ecc982c2d4e3afd660c29077a9b43265d79f40802ccce98e21b22dbdf02  scripts/smoke.py
+```
