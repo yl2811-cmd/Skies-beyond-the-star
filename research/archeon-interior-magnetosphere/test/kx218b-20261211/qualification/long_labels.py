@@ -15,7 +15,7 @@ import rebound
 from orbit_pilot import FAMILIES, PAIRS, distances, new_sim, opening
 
 
-EDGES = (1,4,16,64,256,1024,4096,16384,65536)
+EDGES = (1,4,16,64,256,1024,4096,16384,65536,262144,1048576)
 LAB_SCHEMA = "kx218b-dual-integrator-hill-intervals-v2"
 
 

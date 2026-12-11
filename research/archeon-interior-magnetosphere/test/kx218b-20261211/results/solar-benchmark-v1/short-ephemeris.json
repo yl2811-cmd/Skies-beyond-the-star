@@ -1,0 +1,5035 @@
+{
+  "scope": "independent numerical references versus DE440s; Sun-relative state of eight systems",
+  "exam_sha256": "9cbbc4bc922b41d0e4a8735d140e455a6c69de882cc78cd7078f67e3da0f3413",
+  "runs": {
+    "ias15-emb-newton": {
+      "samples": {
+        "-1": {
+          "Mercury": {
+            "position_error_km": 65.83239109121759,
+            "velocity_error_m_s": 0.06176765542909951,
+            "da_au": 6.069283076115539e-09,
+            "eccentricity_vector_error": 4.603303180779646e-07,
+            "pole_separation_arcsec": 1.7838451497618634e-05,
+            "position_residual_km": [
+              -6.971897888158415,
+              65.19003042656843,
+              5.96290949178329
+            ]
+          },
+          "Venus": {
+            "position_error_km": 97.27041651584165,
+            "velocity_error_m_s": 0.030334916314879584,
+            "da_au": -1.52906021178012e-09,
+            "eccentricity_vector_error": 7.392839178521073e-08,
+            "pole_separation_arcsec": 4.15127224342883e-06,
+            "position_residual_km": [
+              -71.93067562633885,
+              -65.39785828745137,
+              3.2606693359136365
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 56.15914097569254,
+            "velocity_error_m_s": 0.011347085903631477,
+            "da_au": 1.3437106427538481e-08,
+            "eccentricity_vector_error": 1.2795309102663314e-08,
+            "pole_separation_arcsec": 0.006500472247155029,
+            "position_residual_km": [
+              -55.117642934733944,
+              -10.075603957598952,
+              -3.7916694656178502
+            ]
+          },
+          "Mars": {
+            "position_error_km": 37.97366692177808,
+            "velocity_error_m_s": 0.0036314884050100186,
+            "da_au": -2.4669180254122125e-08,
+            "eccentricity_vector_error": 3.8294402589163164e-08,
+            "pole_separation_arcsec": 6.7879579617744925e-06,
+            "position_residual_km": [
+              22.44680842442335,
+              30.628964721423216,
+              0.08179937158760271
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.7746768515477164,
+            "velocity_error_m_s": 4.7859975017990455e-05,
+            "da_au": -1.1299255753272064e-08,
+            "eccentricity_vector_error": 3.6820146403185553e-09,
+            "pole_separation_arcsec": 7.209946218717334e-06,
+            "position_residual_km": [
+              -0.7628154040091033,
+              -0.1330057875770532,
+              0.023374006958989203
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.2926578816647769,
+            "velocity_error_m_s": 1.6174768147636547e-05,
+            "da_au": -3.337089538035798e-08,
+            "eccentricity_vector_error": 3.3119048472968685e-09,
+            "pole_separation_arcsec": 1.8628390140477308e-07,
+            "position_residual_km": [
+              -0.2752444262502754,
+              0.09906943422431684,
+              0.00862488963088988
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.2825016119618169,
+            "velocity_error_m_s": 1.6885836758995008e-05,
+            "da_au": -9.481272655875728e-09,
+            "eccentricity_vector_error": 2.5125434756981784e-09,
+            "pole_separation_arcsec": 7.679443356769334e-06,
+            "position_residual_km": [
+              -0.22126163352590014,
+              0.1756347442307776,
+              0.00169909077584722
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.3053578204121172,
+            "velocity_error_m_s": 1.8487364453243847e-05,
+            "da_au": 7.709129334898535e-09,
+            "eccentricity_vector_error": 3.4032982876254743e-09,
+            "pole_separation_arcsec": 3.3817114630353974e-06,
+            "position_residual_km": [
+              -0.23030872461637555,
+              0.20048003080748486,
+              0.0030078397309771434
+            ]
+          }
+        },
+        "-5": {
+          "Mercury": {
+            "position_error_km": 438.6667086171782,
+            "velocity_error_m_s": 0.36908080138434124,
+            "da_au": 1.2035222485273778e-08,
+            "eccentricity_vector_error": 2.091864714816816e-06,
+            "pole_separation_arcsec": 8.818152370701025e-05,
+            "position_residual_km": [
+              -119.14468301384265,
+              -421.5237836415801,
+              -23.46754318299341
+            ]
+          },
+          "Venus": {
+            "position_error_km": 459.0542326459045,
+            "velocity_error_m_s": 0.15013608498288067,
+            "da_au": 4.279182563848849e-10,
+            "eccentricity_vector_error": 2.1344626385264674e-08,
+            "pole_separation_arcsec": 1.9371997791709104e-05,
+            "position_residual_km": [
+              318.8747818357722,
+              329.9335752702799,
+              -13.91035329096439
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 279.9721243051053,
+            "velocity_error_m_s": 0.05775900516070689,
+            "da_au": 1.2762952472655797e-08,
+            "eccentricity_vector_error": 3.266710193077157e-08,
+            "pole_separation_arcsec": 0.03001631905700948,
+            "position_residual_km": [
+              -275.310132742364,
+              -50.52410204109845,
+              -6.003025090394962
+            ]
+          },
+          "Mars": {
+            "position_error_km": 184.55836056155974,
+            "velocity_error_m_s": 0.018343231941156533,
+            "da_au": -2.5405619608065422e-08,
+            "eccentricity_vector_error": 4.4937325672411164e-08,
+            "pole_separation_arcsec": 0.00012064775392098743,
+            "position_residual_km": [
+              164.5370599555839,
+              83.56723507069799,
+              -2.4210693880954746
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 19.33373640825276,
+            "velocity_error_m_s": 0.00033992855145325977,
+            "da_au": -1.337649013777309e-08,
+            "eccentricity_vector_error": 9.008381277747868e-09,
+            "pole_separation_arcsec": 2.1138266743263785e-05,
+            "position_residual_km": [
+              -10.807293079890467,
+              16.029719037604576,
+              0.20949311350852323
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 1.880818204310712,
+            "velocity_error_m_s": 3.736674756192015e-05,
+            "da_au": -1.3947385468782159e-09,
+            "eccentricity_vector_error": 3.964507632737122e-09,
+            "pole_separation_arcsec": 2.2626705976871275e-05,
+            "position_residual_km": [
+              -1.7733757445544076,
+              0.6263542718869635,
+              0.017202103988290245
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 2.1450394993970963,
+            "velocity_error_m_s": 1.594405979173253e-05,
+            "da_au": -3.12034842409048e-11,
+            "eccentricity_vector_error": 2.6176253538154255e-09,
+            "pole_separation_arcsec": 1.824373125179949e-05,
+            "position_residual_km": [
+              -0.07278277822259155,
+              2.136141376580805,
+              -0.18109980791654556
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.7436610280152802,
+            "velocity_error_m_s": 2.3474485432088246e-05,
+            "da_au": 1.6632142774142267e-08,
+            "eccentricity_vector_error": 4.568216483982042e-09,
+            "pole_separation_arcsec": 3.050782767855852e-05,
+            "position_residual_km": [
+              -0.3065296366186285,
+              2.7236322868760388,
+              -0.12466990178353406
+            ]
+          }
+        },
+        "-10": {
+          "Mercury": {
+            "position_error_km": 1793.9687151322582,
+            "velocity_error_m_s": 1.6848779226878512,
+            "da_au": 6.068908903200665e-08,
+            "eccentricity_vector_error": 4.255581049063345e-06,
+            "pole_separation_arcsec": 0.00016579110807421357,
+            "position_residual_km": [
+              1590.7872026715236,
+              -801.8530564770125,
+              -211.54550930773158
+            ]
+          },
+          "Venus": {
+            "position_error_km": 918.9727728776808,
+            "velocity_error_m_s": 0.2996198037585994,
+            "da_au": -4.0814784885156996e-10,
+            "eccentricity_vector_error": 3.0549968277163304e-08,
+            "pole_separation_arcsec": 5.5297139833282997e-05,
+            "position_residual_km": [
+              917.435741101436,
+              -3.151707197320657,
+              -53.0347525863455
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 559.9271004147245,
+            "velocity_error_m_s": 0.11539033669166092,
+            "da_au": 7.587108941109477e-09,
+            "eccentricity_vector_error": 6.491907050592116e-08,
+            "pole_separation_arcsec": 0.03939712454273763,
+            "position_residual_km": [
+              -550.491814649748,
+              -101.39674647193658,
+              13.993555208533431
+            ]
+          },
+          "Mars": {
+            "position_error_km": 384.3936826604022,
+            "velocity_error_m_s": 0.04074692959021982,
+            "da_au": -1.6508188149799707e-08,
+            "eccentricity_vector_error": 4.215568094073196e-08,
+            "pole_separation_arcsec": 0.00019686500380944073,
+            "position_residual_km": [
+              -322.1104539674059,
+              209.40113411243658,
+              12.430758084808902
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 58.79663766231258,
+            "velocity_error_m_s": 0.0009268520373313358,
+            "da_au": -1.943337846199711e-08,
+            "eccentricity_vector_error": 5.695805543700629e-09,
+            "pole_separation_arcsec": 1.8892372990095236e-05,
+            "position_residual_km": [
+              58.77447242832894,
+              -0.8340938326160926,
+              -1.3821283020280937
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 10.769156174249492,
+            "velocity_error_m_s": 9.72325766733755e-05,
+            "da_au": -8.653726624174851e-09,
+            "eccentricity_vector_error": 5.731448281566017e-09,
+            "pole_separation_arcsec": 1.5770583989072534e-05,
+            "position_residual_km": [
+              -9.624358548673127,
+              4.8229177622225885,
+              0.29310662018503486
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 5.733978816557006,
+            "velocity_error_m_s": 3.123297188899224e-05,
+            "da_au": -4.782471663133947e-08,
+            "eccentricity_vector_error": 4.663837766526921e-09,
+            "pole_separation_arcsec": 8.796048133333845e-05,
+            "position_residual_km": [
+              -0.3131139232310967,
+              5.700822289566089,
+              -0.5301867242677512
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 7.909963002056574,
+            "velocity_error_m_s": 4.421333677147043e-05,
+            "da_au": -4.7606974362679466e-08,
+            "eccentricity_vector_error": 8.13882663870551e-09,
+            "pole_separation_arcsec": 5.401874042963299e-05,
+            "position_residual_km": [
+              -1.3835524142352285,
+              7.786173995659063,
+              -0.16968182074195695
+            ]
+          }
+        },
+        "-25": {
+          "Mercury": {
+            "position_error_km": 1829.8398461722238,
+            "velocity_error_m_s": 1.6207182402601106,
+            "da_au": 7.740672158806916e-09,
+            "eccentricity_vector_error": 1.0677495065925083e-05,
+            "pole_separation_arcsec": 0.00039856414472383027,
+            "position_residual_km": [
+              -824.8281662164545,
+              -1632.383594840487,
+              -57.4121777259599
+            ]
+          },
+          "Venus": {
+            "position_error_km": 2273.0666140866206,
+            "velocity_error_m_s": 0.7320940482827967,
+            "da_au": -1.5791484786475962e-09,
+            "eccentricity_vector_error": 7.48429591199908e-08,
+            "pole_separation_arcsec": 0.0001054297440838154,
+            "position_residual_km": [
+              -1678.0288161709836,
+              -1531.4228913443649,
+              76.12523918836249
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 1399.4169922637927,
+            "velocity_error_m_s": 0.28924073216438934,
+            "da_au": 5.412905790258549e-09,
+            "eccentricity_vector_error": 1.948364212432416e-07,
+            "pole_separation_arcsec": 0.035526187292067,
+            "position_residual_km": [
+              -1375.8735081433551,
+              -255.61151597262204,
+              -1.6615438951504746
+            ]
+          },
+          "Mars": {
+            "position_error_km": 1006.7186499741243,
+            "velocity_error_m_s": 0.10684116317822677,
+            "da_au": -1.3457116532222813e-08,
+            "eccentricity_vector_error": 1.2364761254450448e-07,
+            "pole_separation_arcsec": 0.00045232369918484395,
+            "position_residual_km": [
+              -922.9448668270984,
+              400.8342560601029,
+              31.418341330771664
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 134.01992407545757,
+            "velocity_error_m_s": 0.0023589618724783592,
+            "da_au": -2.0526858435232498e-08,
+            "eccentricity_vector_error": 2.646043453549127e-09,
+            "pole_separation_arcsec": 0.000118631678357625,
+            "position_residual_km": [
+              -12.987140582823175,
+              -133.38523840880063,
+              1.025867097053623
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 70.74255284922978,
+            "velocity_error_m_s": 0.00045313583721893965,
+            "da_au": -4.872177328252292e-09,
+            "eccentricity_vector_error": 6.685530343941956e-09,
+            "pole_separation_arcsec": 0.00010887372634669966,
+            "position_residual_km": [
+              69.59330511675228,
+              12.152638176185885,
+              -3.6870112437310403
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 37.04812425104802,
+            "velocity_error_m_s": 0.00014574370145043017,
+            "da_au": -1.9866760680997686e-07,
+            "eccentricity_vector_error": 1.261555187956226e-08,
+            "pole_separation_arcsec": 0.0005847566115325841,
+            "position_residual_km": [
+              15.196509319309472,
+              33.49096983501439,
+              -4.470408766476406
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 41.86775531805446,
+            "velocity_error_m_s": 0.00012198815548265195,
+            "da_au": -6.339351443784835e-08,
+            "eccentricity_vector_error": 1.8225524140183547e-08,
+            "pole_separation_arcsec": 0.00027593323100915453,
+            "position_residual_km": [
+              -4.666234474834471,
+              41.59519405886339,
+              0.9874322274666221
+            ]
+          }
+        },
+        "-100": {
+          "Mercury": {
+            "position_error_km": 8384.818403301695,
+            "velocity_error_m_s": 7.159649063739917,
+            "da_au": 1.0543918238514749e-08,
+            "eccentricity_vector_error": 4.291622983336037e-05,
+            "pole_separation_arcsec": 0.001773883217029994,
+            "position_residual_km": [
+              1079.8462520491657,
+              8294.9270608071,
+              577.3186158199395
+            ]
+          },
+          "Venus": {
+            "position_error_km": 9086.879526350012,
+            "velocity_error_m_s": 2.9319540123212593,
+            "da_au": -9.175354920287759e-10,
+            "eccentricity_vector_error": 2.3358030637981606e-07,
+            "pole_separation_arcsec": 0.0005155007889760483,
+            "position_residual_km": [
+              -2503.645631254155,
+              -8735.121924353252,
+              27.982962390253935
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 5595.773389094132,
+            "velocity_error_m_s": 1.1583384055630832,
+            "da_au": 1.0181869125602816e-08,
+            "eccentricity_vector_error": 8.415616860125402e-07,
+            "pole_separation_arcsec": 0.03766381183045492,
+            "position_residual_km": [
+              -5492.469821624676,
+              -1070.259343885232,
+              -0.1321460592029295
+            ]
+          },
+          "Mars": {
+            "position_error_km": 4502.682336492415,
+            "velocity_error_m_s": 0.501689501508772,
+            "da_au": -1.8111998567604815e-09,
+            "eccentricity_vector_error": 5.966819769458237e-07,
+            "pole_separation_arcsec": 0.002208114881170622,
+            "position_residual_km": [
+              -4161.259940152114,
+              -1718.4978504885714,
+              69.49152259220652
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 474.5800775669556,
+            "velocity_error_m_s": 0.007885965616251954,
+            "da_au": -1.9982859811307208e-08,
+            "eccentricity_vector_error": 1.439890999023847e-08,
+            "pole_separation_arcsec": 0.00041790942924818306,
+            "position_residual_km": [
+              -401.38414497314034,
+              253.05064808256992,
+              9.076766639613329
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 192.0260487108306,
+            "velocity_error_m_s": 0.0013171105758940887,
+            "da_au": -3.5289932753812536e-08,
+            "eccentricity_vector_error": 9.649112937927113e-09,
+            "pole_separation_arcsec": 0.0001058452869926006,
+            "position_residual_km": [
+              -191.02984673291684,
+              17.814649255478397,
+              8.014943081324407
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 516.8172541215197,
+            "velocity_error_m_s": 0.001330745126956718,
+            "da_au": -2.3439837804062336e-07,
+            "eccentricity_vector_error": 2.7570921224971442e-08,
+            "pole_separation_arcsec": 0.0013801534707817656,
+            "position_residual_km": [
+              -487.9642802796333,
+              168.65604802799353,
+              23.36820045416686
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 856.4843681001562,
+            "velocity_error_m_s": 0.0011110600449660366,
+            "da_au": -1.04366969466696e-06,
+            "eccentricity_vector_error": 2.9791637247179738e-08,
+            "pole_separation_arcsec": 0.0009729077277233043,
+            "position_residual_km": [
+              799.0158914265619,
+              -308.3204881702436,
+              8.806510217052976
+            ]
+          }
+        },
+        "1": {
+          "Mercury": {
+            "position_error_km": 57.652362612104916,
+            "velocity_error_m_s": 0.05730724761440627,
+            "da_au": 4.00801397626438e-09,
+            "eccentricity_vector_error": 4.5875097478829353e-07,
+            "pole_separation_arcsec": 1.781905975946616e-05,
+            "position_residual_km": [
+              37.27299874066352,
+              43.982842159497906,
+              0.16755658394026265
+            ]
+          },
+          "Venus": {
+            "position_error_km": 98.80847183240876,
+            "velocity_error_m_s": 0.03097405992230655,
+            "da_au": -5.179080497796917e-10,
+            "eccentricity_vector_error": 7.8999472897507e-08,
+            "pole_separation_arcsec": 5.101295727798798e-06,
+            "position_residual_km": [
+              -77.08518061246515,
+              61.58720979305254,
+              5.2919396922181035
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 55.95234835780134,
+            "velocity_error_m_s": 0.012119609709668753,
+            "da_au": -3.329876818725097e-09,
+            "eccentricity_vector_error": 2.774529871075026e-08,
+            "pole_separation_arcsec": 0.0064225171285366795,
+            "position_residual_km": [
+              54.863789874711316,
+              10.063934087031601,
+              4.398531349002938
+            ]
+          },
+          "Mars": {
+            "position_error_km": 39.72657030762921,
+            "velocity_error_m_s": 0.003866628046923312,
+            "da_au": -2.3610446264754614e-08,
+            "eccentricity_vector_error": 4.2601603047239804e-08,
+            "pole_separation_arcsec": 1.0908200675838542e-05,
+            "position_residual_km": [
+              16.364309072955322,
+              -36.181120884288596,
+              -1.1559708163679148
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.8915453942872874,
+            "velocity_error_m_s": 5.79837966004693e-05,
+            "da_au": 2.099893592344415e-10,
+            "eccentricity_vector_error": 3.983018753248087e-09,
+            "pole_separation_arcsec": 1.762803146256396e-05,
+            "position_residual_km": [
+              -0.6469745709105067,
+              -0.6125514456245709,
+              0.03252416229957247
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.3669494024515179,
+            "velocity_error_m_s": 2.247526286085797e-05,
+            "da_au": 8.971312581707025e-09,
+            "eccentricity_vector_error": 2.353131116637427e-09,
+            "pole_separation_arcsec": 1.8165334645525984e-05,
+            "position_residual_km": [
+              -0.3112082409875199,
+              -0.19264125586294545,
+              0.02628005404345596
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.27961959662360847,
+            "velocity_error_m_s": 1.6156241907527446e-05,
+            "da_au": -8.684951779969197e-08,
+            "eccentricity_vector_error": 4.686757667670331e-09,
+            "pole_separation_arcsec": 3.990133516943942e-05,
+            "position_residual_km": [
+              -0.2587677985844582,
+              -0.10408074407258193,
+              0.01983794205557876
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.2797782677099593,
+            "velocity_error_m_s": 1.574207609135643e-05,
+            "da_au": -1.7329685775280268e-07,
+            "eccentricity_vector_error": 5.782519053688975e-09,
+            "pole_separation_arcsec": 3.6866296775723255e-05,
+            "position_residual_km": [
+              -0.26767643955132847,
+              -0.07872045492476758,
+              0.020695235402075046
+            ]
+          }
+        },
+        "5": {
+          "Mercury": {
+            "position_error_km": 495.55604407621496,
+            "velocity_error_m_s": 0.40960355071002646,
+            "da_au": 1.5973863232154883e-08,
+            "eccentricity_vector_error": 2.0895027291463784e-06,
+            "pole_separation_arcsec": 9.218338702732498e-05,
+            "position_residual_km": [
+              -149.59067011035225,
+              -471.7878053649641,
+              -24.79296160836737
+            ]
+          },
+          "Venus": {
+            "position_error_km": 452.3158054490696,
+            "velocity_error_m_s": 0.14736968867257905,
+            "da_au": -7.054703488051928e-10,
+            "eccentricity_vector_error": 3.1307926750702935e-08,
+            "pole_separation_arcsec": 2.65533817590025e-05,
+            "position_residual_km": [
+              336.7104694976892,
+              -301.09919911611325,
+              -23.556737493158067
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 280.3086532091695,
+            "velocity_error_m_s": 0.05854193955865293,
+            "da_au": 1.454010467583089e-09,
+            "eccentricity_vector_error": 6.311328591453669e-08,
+            "pole_separation_arcsec": 0.028802431933535787,
+            "position_residual_km": [
+              275.1546156473063,
+              50.15750717362365,
+              18.63070116902414
+            ]
+          },
+          "Mars": {
+            "position_error_km": 202.79750941899246,
+            "velocity_error_m_s": 0.02063629632005601,
+            "da_au": -1.8824134029316042e-08,
+            "eccentricity_vector_error": 6.518296265321242e-08,
+            "pole_separation_arcsec": 0.0001946438396681096,
+            "position_residual_km": [
+              160.59424710772208,
+              -123.65883866442088,
+              -6.693970616678272
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 23.522201523625657,
+            "velocity_error_m_s": 0.000402487999450136,
+            "da_au": -2.9707750037744063e-08,
+            "eccentricity_vector_error": 8.481601231204138e-09,
+            "pole_separation_arcsec": 3.224379939648608e-05,
+            "position_residual_km": [
+              12.99744541755093,
+              -19.604181113005083,
+              -0.19094508199004429
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 5.334389267809428,
+            "velocity_error_m_s": 5.7521605094070946e-05,
+            "da_au": -1.8944451340985324e-08,
+            "eccentricity_vector_error": 3.441490733987798e-09,
+            "pole_separation_arcsec": 1.5893253570034465e-05,
+            "position_residual_km": [
+              -1.1617205043844594,
+              -5.200780303984366,
+              0.2408289017153325
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 1.7237976095090342,
+            "velocity_error_m_s": 7.198632905212627e-06,
+            "da_au": -1.750104416942122e-08,
+            "eccentricity_vector_error": 1.7871430407218762e-09,
+            "pole_separation_arcsec": 8.446629748249662e-06,
+            "position_residual_km": [
+              -0.6536684749432957,
+              -1.5911998298964878,
+              0.11080985854947402
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 1.2887364915091644,
+            "velocity_error_m_s": 1.2685476999425703e-05,
+            "da_au": -1.4047380147985677e-08,
+            "eccentricity_vector_error": 2.6520069332203225e-09,
+            "pole_separation_arcsec": 8.974423891946564e-06,
+            "position_residual_km": [
+              -0.8725259659197604,
+              -0.9417318944998846,
+              0.11261093297188218
+            ]
+          }
+        },
+        "10": {
+          "Mercury": {
+            "position_error_km": 1822.5873201500385,
+            "velocity_error_m_s": 1.7277239103423991,
+            "da_au": 6.295418958357502e-08,
+            "eccentricity_vector_error": 4.288557323094643e-06,
+            "pole_separation_arcsec": 0.0001888669793303345,
+            "position_residual_km": [
+              -1785.717539308871,
+              311.7513611909395,
+              189.33699631072147
+            ]
+          },
+          "Venus": {
+            "position_error_km": 899.9459968326971,
+            "velocity_error_m_s": 0.291963797276451,
+            "da_au": -1.2648561087402754e-09,
+            "eccentricity_vector_error": 6.912985750263702e-08,
+            "pole_separation_arcsec": 3.1349112165035934e-05,
+            "position_residual_km": [
+              896.0900256282263,
+              65.89378687103121,
+              -50.827866732698496
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 559.7600558956412,
+            "velocity_error_m_s": 0.11625978753962506,
+            "da_au": 1.1193141191689904e-08,
+            "eccentricity_vector_error": 9.466092763777939e-08,
+            "pole_separation_arcsec": 0.03978591816352956,
+            "position_residual_km": [
+              550.6754216696543,
+              100.08619708389529,
+              8.405551648975155
+            ]
+          },
+          "Mars": {
+            "position_error_km": 343.0000297480754,
+            "velocity_error_m_s": 0.035799326771405716,
+            "da_au": -2.1872198052719227e-08,
+            "eccentricity_vector_error": 7.31270924492136e-08,
+            "pole_separation_arcsec": 0.00024707822360135544,
+            "position_residual_km": [
+              -316.21295635143076,
+              -132.780527432208,
+              5.2648055513453045
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 67.83912230307621,
+            "velocity_error_m_s": 0.0011091875458546533,
+            "da_au": -3.485530086777544e-09,
+            "eccentricity_vector_error": 6.91206704517899e-09,
+            "pole_separation_arcsec": 4.933682098669605e-05,
+            "position_residual_km": [
+              24.427305254934478,
+              63.28117803058727,
+              -0.9725121567889226
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 20.276813318495996,
+            "velocity_error_m_s": 0.00014499856325289406,
+            "da_au": -3.8944421021369635e-08,
+            "eccentricity_vector_error": 3.5267803613502247e-09,
+            "pole_separation_arcsec": 1.9016346572367432e-05,
+            "position_residual_km": [
+              8.706463128308998,
+              -18.312210681881762,
+              0.097969846933249
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 3.4712820953405883,
+            "velocity_error_m_s": 2.092364655895188e-05,
+            "da_au": -1.4339448739519867e-08,
+            "eccentricity_vector_error": 4.023723101410192e-09,
+            "pole_separation_arcsec": 1.1981571683441882e-05,
+            "position_residual_km": [
+              -2.1653604646631117,
+              -2.707908996627026,
+              0.1680544837024947
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.9696696646263736,
+            "velocity_error_m_s": 3.250912951389297e-05,
+            "da_au": 4.903622397023355e-09,
+            "eccentricity_vector_error": 6.38050563353741e-09,
+            "pole_separation_arcsec": 2.4975788438195273e-05,
+            "position_residual_km": [
+              -2.9680023355623635,
+              -0.04172583782770651,
+              0.09032722488845862
+            ]
+          }
+        },
+        "25": {
+          "Mercury": {
+            "position_error_km": 2081.8024167502144,
+            "velocity_error_m_s": 1.7784088373655187,
+            "da_au": 1.0715951848094818e-08,
+            "eccentricity_vector_error": 1.0674666875203893e-05,
+            "pole_separation_arcsec": 0.0005001661019669788,
+            "position_residual_km": [
+              -241.6285327740625,
+              -2062.5519607621045,
+              -146.27495921341767
+            ]
+          },
+          "Venus": {
+            "position_error_km": 2309.386086662195,
+            "velocity_error_m_s": 0.7467632325049395,
+            "da_au": -1.1850087577869317e-10,
+            "eccentricity_vector_error": 1.441817400990246e-07,
+            "pole_separation_arcsec": 8.171281239047735e-05,
+            "position_residual_km": [
+              -1801.919006137949,
+              1439.1116782109057,
+              123.73184806160835
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 1399.1214881943736,
+            "velocity_error_m_s": 0.2899696507362912,
+            "da_au": 1.769106439120094e-08,
+            "eccentricity_vector_error": 2.250919892156728e-07,
+            "pole_separation_arcsec": 0.03449095016955163,
+            "position_residual_km": [
+              1376.8748371151307,
+              247.75687649744845,
+              19.317137330577264
+            ]
+          },
+          "Mars": {
+            "position_error_km": 895.0749182782743,
+            "velocity_error_m_s": 0.09253510992665356,
+            "da_au": -2.2443744418509937e-08,
+            "eccentricity_vector_error": 1.582575973726606e-07,
+            "pole_separation_arcsec": 0.0006521872421434298,
+            "position_residual_km": [
+              -871.4524357026335,
+              -203.49734679836172,
+              17.849131206703817
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 131.11263453496198,
+            "velocity_error_m_s": 0.002283997841364536,
+            "da_au": -8.308873589157884e-09,
+            "eccentricity_vector_error": 3.05713400134042e-09,
+            "pole_separation_arcsec": 0.00010768775919507976,
+            "position_residual_km": [
+              -126.8199316872695,
+              33.14644666764298,
+              2.9224877833621945
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 65.42253360244126,
+            "velocity_error_m_s": 0.00042791196710330564,
+            "da_au": -3.8211871000726205e-08,
+            "eccentricity_vector_error": 1.4020596604486424e-09,
+            "pole_separation_arcsec": 2.5584482368316627e-05,
+            "position_residual_km": [
+              4.371518805864815,
+              65.26047262373667,
+              -1.4382069458330695
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 25.26924563386694,
+            "velocity_error_m_s": 0.00010272424946863234,
+            "da_au": -1.0304799857863145e-07,
+            "eccentricity_vector_error": 1.0605787815137547e-08,
+            "pole_separation_arcsec": 1.4931394981909743e-05,
+            "position_residual_km": [
+              -22.076660657051548,
+              -12.289608398181915,
+              0.3483598103000403
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 26.57435927944578,
+            "velocity_error_m_s": 8.804228347779753e-05,
+            "da_au": -9.059381156362178e-08,
+            "eccentricity_vector_error": 1.3628532367053676e-08,
+            "pole_separation_arcsec": 0.00020777774233975613,
+            "position_residual_km": [
+              -24.299845174586277,
+              10.696328943126241,
+              -1.1413337569009996
+            ]
+          }
+        },
+        "100": {
+          "Mercury": {
+            "position_error_km": 7374.468530611129,
+            "velocity_error_m_s": 6.5234918169615375,
+            "da_au": 7.608253249635766e-09,
+            "eccentricity_vector_error": 4.291830720917279e-05,
+            "pole_separation_arcsec": 0.003013907132681086,
+            "position_residual_km": [
+              3237.6996158842085,
+              6621.1878810974795,
+              244.8639407609306
+            ]
+          },
+          "Venus": {
+            "position_error_km": 9148.421222055209,
+            "velocity_error_m_s": 2.956606673898894,
+            "da_au": -1.0933015603953322e-09,
+            "eccentricity_vector_error": 3.47598719338434e-07,
+            "pole_separation_arcsec": 0.0003062140593921405,
+            "position_residual_km": [
+              -3071.1355964299664,
+              8612.400573703382,
+              297.1419905778321
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 5594.499034099994,
+            "velocity_error_m_s": 1.1585419256668503,
+            "da_au": 4.294997579812332e-09,
+            "eccentricity_vector_error": 8.6389538823866e-07,
+            "pole_separation_arcsec": 0.03654339328011546,
+            "position_residual_km": [
+              5514.42488811604,
+              942.9630539030848,
+              18.928149564113053
+            ]
+          },
+          "Mars": {
+            "position_error_km": 4085.6862946836654,
+            "velocity_error_m_s": 0.43551821859253786,
+            "da_au": -1.6986834383558858e-08,
+            "eccentricity_vector_error": 6.158588030685504e-07,
+            "pole_separation_arcsec": 0.0022383314799388284,
+            "position_residual_km": [
+              -3507.300500448667,
+              2091.534612510151,
+              130.99107904922923
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 464.60755915173695,
+            "velocity_error_m_s": 0.0076856198490621325,
+            "da_au": -1.3278500965441253e-08,
+            "eccentricity_vector_error": 1.9714716574803348e-08,
+            "pole_separation_arcsec": 0.0004206569910271396,
+            "position_residual_km": [
+              83.77653412192689,
+              -456.9919353351412,
+              0.2176926605594309
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 220.37486442473815,
+            "velocity_error_m_s": 0.0014984257665406192,
+            "da_au": -1.8872706064598788e-08,
+            "eccentricity_vector_error": 3.3125815300490255e-09,
+            "pole_separation_arcsec": 3.5167208104563025e-05,
+            "position_residual_km": [
+              62.68886760771193,
+              -211.26771984149036,
+              1.0664432765117902
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 311.5523595837186,
+            "velocity_error_m_s": 0.0007421102510408808,
+            "da_au": -1.7955875364350504e-07,
+            "eccentricity_vector_error": 9.885665859897188e-09,
+            "pole_separation_arcsec": 0.00014255205123785386,
+            "position_residual_km": [
+              -112.24629372901201,
+              290.62698503170293,
+              1.2640718592601305
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 696.8898565930433,
+            "velocity_error_m_s": 0.0008337958768259377,
+            "da_au": -1.549322412586207e-07,
+            "eccentricity_vector_error": 3.3796383338705665e-08,
+            "pole_separation_arcsec": 0.0010498035256470298,
+            "position_residual_km": [
+              -18.930530943555112,
+              -696.6091124219588,
+              -5.731641227289278
+            ]
+          }
+        }
+      },
+      "seconds": 0.5338582081021741
+    },
+    "bs-emb-newton": {
+      "samples": {
+        "-1": {
+          "Mercury": {
+            "position_error_km": 65.83217463300797,
+            "velocity_error_m_s": 0.06176749705766897,
+            "da_au": 6.069368729821889e-09,
+            "eccentricity_vector_error": 4.603302936163232e-07,
+            "pole_separation_arcsec": 1.783836659206926e-05,
+            "position_residual_km": [
+              -6.97181748544148,
+              65.18982265173082,
+              5.962885249309482
+            ]
+          },
+          "Venus": {
+            "position_error_km": 97.2704521315165,
+            "velocity_error_m_s": 0.030334931378074644,
+            "da_au": -1.529086857132711e-09,
+            "eccentricity_vector_error": 7.392833007699564e-08,
+            "pole_separation_arcsec": 4.151028594813822e-06,
+            "position_residual_km": [
+              -71.93070090478034,
+              -65.39788340811019,
+              3.2606703230932457
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 56.15912284949253,
+            "velocity_error_m_s": 0.011347087224780419,
+            "da_au": 1.3437322254894468e-08,
+            "eccentricity_vector_error": 1.2795327883798008e-08,
+            "pole_separation_arcsec": 0.006500472243157661,
+            "position_residual_km": [
+              -55.11763009205663,
+              -10.075573181677761,
+              -3.791669463476885
+            ]
+          },
+          "Mars": {
+            "position_error_km": 37.97362749974229,
+            "velocity_error_m_s": 0.0036314846596144797,
+            "da_au": -2.466908077813912e-08,
+            "eccentricity_vector_error": 3.829437754100447e-08,
+            "pole_separation_arcsec": 6.788062240682867e-06,
+            "position_residual_km": [
+              22.44677766511086,
+              30.62893838832929,
+              0.08179942660392163
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.7746705332474375,
+            "velocity_error_m_s": 4.7859693291657594e-05,
+            "da_au": -1.1299154500932218e-08,
+            "eccentricity_vector_error": 3.6819968469272396e-09,
+            "pole_separation_arcsec": 7.209994136894388e-06,
+            "position_residual_km": [
+              -0.762809823485887,
+              -0.13300095444533905,
+              0.02337422494817734
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.29271345072257116,
+            "velocity_error_m_s": 1.617513598592345e-05,
+            "da_au": -3.3372741015114116e-08,
+            "eccentricity_vector_error": 3.31203329658965e-09,
+            "pole_separation_arcsec": 1.8656181574790896e-07,
+            "position_residual_km": [
+              -0.2753183017480916,
+              0.09902797890899552,
+              0.008628809284101351
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.28253497885324175,
+            "velocity_error_m_s": 1.6886166044319415e-05,
+            "da_au": -9.483006380150982e-09,
+            "eccentricity_vector_error": 2.5125856992228748e-09,
+            "pole_separation_arcsec": 7.679511781351493e-06,
+            "position_residual_km": [
+              -0.22132195632447668,
+              0.17561242213791226,
+              0.0016979738407689514
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.3052512385049668,
+            "velocity_error_m_s": 1.8487351838097947e-05,
+            "da_au": 7.708706561970757e-09,
+            "eccentricity_vector_error": 3.4033234068591653e-09,
+            "pole_separation_arcsec": 3.381574249787189e-06,
+            "position_residual_km": [
+              -0.23015858196793618,
+              0.2004901288971144,
+              0.003008981579105485
+            ]
+          }
+        },
+        "-5": {
+          "Mercury": {
+            "position_error_km": 438.6651811638124,
+            "velocity_error_m_s": 0.3690796034310469,
+            "da_au": 1.203526589499404e-08,
+            "eccentricity_vector_error": 2.091864610024343e-06,
+            "pole_separation_arcsec": 8.81843445226733e-05,
+            "position_residual_km": [
+              -119.14383551340092,
+              -421.52243546357107,
+              -23.46750999777267
+            ]
+          },
+          "Venus": {
+            "position_error_km": 459.05527332454295,
+            "velocity_error_m_s": 0.15013642325572704,
+            "da_au": 4.2792436261152034e-10,
+            "eccentricity_vector_error": 2.1344420816661837e-08,
+            "pole_separation_arcsec": 1.9373301410355597e-05,
+            "position_residual_km": [
+              318.8754797499569,
+              329.93434741704954,
+              -13.910383739901796
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 279.9729419758389,
+            "velocity_error_m_s": 0.057759172574775856,
+            "da_au": 1.2763232026813398e-08,
+            "eccentricity_vector_error": 3.2667247489019186e-08,
+            "pole_separation_arcsec": 0.030016319063335368,
+            "position_residual_km": [
+              -275.31093824770767,
+              -50.52424377974467,
+              -6.003025092258675
+            ]
+          },
+          "Mars": {
+            "position_error_km": 184.5573790164899,
+            "velocity_error_m_s": 0.018343136429170456,
+            "da_au": -2.5405324954874686e-08,
+            "eccentricity_vector_error": 4.4937406111307565e-08,
+            "pole_separation_arcsec": 0.00012064751629816108,
+            "position_residual_km": [
+              164.53620578674912,
+              83.56674943230857,
+              -2.4210584574947553
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 19.333687552924808,
+            "velocity_error_m_s": 0.0003399284886264641,
+            "da_au": -1.3375991869679638e-08,
+            "eccentricity_vector_error": 9.008523844402261e-09,
+            "pole_separation_arcsec": 2.1137227739042117e-05,
+            "position_residual_km": [
+              -10.807221131001857,
+              16.029708673775747,
+              0.2094890298443988
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 1.8810505515844727,
+            "velocity_error_m_s": 3.7368707583254764e-05,
+            "da_au": -1.3987850877583696e-09,
+            "eccentricity_vector_error": 3.964573394839328e-09,
+            "pole_separation_arcsec": 2.2627583727245013e-05,
+            "position_residual_km": [
+              -1.7736319171439572,
+              0.6263266350100826,
+              0.017203092205943137
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 2.14498711672424,
+            "velocity_error_m_s": 1.5944070942385462e-05,
+            "da_au": -2.9245939003885724e-11,
+            "eccentricity_vector_error": 2.6176012415836177e-09,
+            "pole_separation_arcsec": 1.8243845776683533e-05,
+            "position_residual_km": [
+              -0.07287100363724974,
+              2.1360855713486417,
+              -0.18110212483020233
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.743462355600526,
+            "velocity_error_m_s": 2.347453160331836e-05,
+            "da_au": 1.66338800511312e-08,
+            "eccentricity_vector_error": 4.568193327099692e-09,
+            "pole_separation_arcsec": 3.050773483734299e-05,
+            "position_residual_km": [
+              -0.3066351350813372,
+              2.7234202269938184,
+              -0.12467099795773726
+            ]
+          }
+        },
+        "-10": {
+          "Mercury": {
+            "position_error_km": 1793.964786308577,
+            "velocity_error_m_s": 1.684873785766492,
+            "da_au": 6.068923286139949e-08,
+            "eccentricity_vector_error": 4.255581093073491e-06,
+            "pole_separation_arcsec": 0.0001657959603828077,
+            "position_residual_km": [
+              1590.7837703424846,
+              -801.8511990015209,
+              -211.5450429340069
+            ]
+          },
+          "Venus": {
+            "position_error_km": 918.9733581511836,
+            "velocity_error_m_s": 0.2996200039986931,
+            "da_au": -4.079570015136369e-10,
+            "eccentricity_vector_error": 3.0550097485942954e-08,
+            "pole_separation_arcsec": 5.5298819817951736e-05,
+            "position_residual_km": [
+              917.4363254964534,
+              -3.1516714720068526,
+              -53.03478686825946
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 559.9293982650734,
+            "velocity_error_m_s": 0.11539080031251607,
+            "da_au": 7.587375394635387e-09,
+            "eccentricity_vector_error": 6.491902703537385e-08,
+            "pole_separation_arcsec": 0.039397124540114355,
+            "position_residual_km": [
+              -550.4940804584347,
+              -101.39713425186532,
+              13.993555202978781
+            ]
+          },
+          "Mars": {
+            "position_error_km": 384.3910209747641,
+            "velocity_error_m_s": 0.04074665120898695,
+            "da_au": -1.650773961969776e-08,
+            "eccentricity_vector_error": 4.215590110247888e-08,
+            "pole_separation_arcsec": 0.00019686430803228663,
+            "position_residual_km": [
+              -322.1083197328409,
+              209.3995362558397,
+              12.43067096929009
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 58.79622932279567,
+            "velocity_error_m_s": 0.0009268418073979271,
+            "da_au": -1.943144489757742e-08,
+            "eccentricity_vector_error": 5.696020672663492e-09,
+            "pole_separation_arcsec": 1.8891965156605403e-05,
+            "position_residual_km": [
+              58.77406906943956,
+              -0.8337459800022746,
+              -1.3821198357432438
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 10.77019288231417,
+            "velocity_error_m_s": 9.724131901148932e-05,
+            "da_au": -8.659274186584298e-09,
+            "eccentricity_vector_error": 5.731777602467871e-09,
+            "pole_separation_arcsec": 1.5771819600066802e-05,
+            "position_residual_km": [
+              -9.625172308540709,
+              4.8236073554486065,
+              0.29312938033236396
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 5.73404609677575,
+            "velocity_error_m_s": 3.1232869318800114e-05,
+            "da_au": -4.782252460699965e-08,
+            "eccentricity_vector_error": 4.663784323089969e-09,
+            "pole_separation_arcsec": 8.796066835638608e-05,
+            "position_residual_km": [
+              -0.31313079767034613,
+              5.700888724366283,
+              -0.5301900563881984
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 7.909901651522516,
+            "velocity_error_m_s": 4.4213515486596454e-05,
+            "da_au": -4.760802241321471e-08,
+            "eccentricity_vector_error": 8.138819932599332e-09,
+            "pole_separation_arcsec": 5.401804734436541e-05,
+            "position_residual_km": [
+              -1.3837275363685408,
+              7.7860804554603895,
+              -0.16968613069961958
+            ]
+          }
+        },
+        "-25": {
+          "Mercury": {
+            "position_error_km": 1829.823310726657,
+            "velocity_error_m_s": 1.6207055501527372,
+            "da_au": 7.740860563654195e-09,
+            "eccentricity_vector_error": 1.0677495064668684e-05,
+            "pole_separation_arcsec": 0.00039856706847894854,
+            "position_residual_km": [
+              -824.8157583133874,
+              -1632.3713240173256,
+              -57.41231438026781
+            ]
+          },
+          "Venus": {
+            "position_error_km": 2273.0586479558815,
+            "velocity_error_m_s": 0.7320914737474216,
+            "da_au": -1.5789066720728329e-09,
+            "eccentricity_vector_error": 7.484266320183744e-08,
+            "pole_separation_arcsec": 0.00010543451398388226,
+            "position_residual_km": [
+              -1678.022919833336,
+              -1531.4175413332966,
+              76.12497394223249
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 1399.4222326639651,
+            "velocity_error_m_s": 0.2892417944808075,
+            "da_au": 5.413088755013007e-09,
+            "eccentricity_vector_error": 1.948364680529778e-07,
+            "pole_separation_arcsec": 0.03552618729488096,
+            "position_residual_km": [
+              -1375.8786695418735,
+              -255.6124238872102,
+              -1.6615439765963607
+            ]
+          },
+          "Mars": {
+            "position_error_km": 1006.7202155691177,
+            "velocity_error_m_s": 0.10684132789045094,
+            "da_au": -1.345739231162213e-08,
+            "eccentricity_vector_error": 1.2364745653909733e-07,
+            "pole_separation_arcsec": 0.00045232532310182676,
+            "position_residual_km": [
+              -922.9462553144224,
+              400.8349870089921,
+              31.418393117995972
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 134.0134762451314,
+            "velocity_error_m_s": 0.0023588510994058563,
+            "da_au": -2.052445413625037e-08,
+            "eccentricity_vector_error": 2.645983763620808e-09,
+            "pole_separation_arcsec": 0.00011863137684038664,
+            "position_residual_km": [
+              -12.986258195806991,
+              -133.3788461353694,
+              1.0258250209881372
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 70.74891243429886,
+            "velocity_error_m_s": 0.00045317886682568907,
+            "da_au": -4.879632697907255e-09,
+            "eccentricity_vector_error": 6.685464683706224e-09,
+            "pole_separation_arcsec": 0.00010887396787570307,
+            "position_residual_km": [
+              69.59954806136135,
+              12.153824701717358,
+              -3.6872842866076643
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 37.047372838249345,
+            "velocity_error_m_s": 0.0001457411481997311,
+            "da_au": -1.9866557465775259e-07,
+            "eccentricity_vector_error": 1.261544518526436e-08,
+            "pole_separation_arcsec": 0.0005847572261191656,
+            "position_residual_km": [
+              15.196489654608614,
+              33.49014684070958,
+              -4.470413960847346
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 41.86774614924228,
+            "velocity_error_m_s": 0.00012198862478762494,
+            "da_au": -6.34181418490698e-08,
+            "eccentricity_vector_error": 1.8225527242188493e-08,
+            "pole_separation_arcsec": 0.00027593407865104524,
+            "position_residual_km": [
+              -4.665856859430166,
+              41.59522754200269,
+              0.9874173958974787
+            ]
+          }
+        },
+        "-100": {
+          "Mercury": {
+            "position_error_km": 8384.74774022722,
+            "velocity_error_m_s": 7.159594036877795,
+            "da_au": 1.0544108919319228e-08,
+            "eccentricity_vector_error": 4.291623017280165e-05,
+            "pole_separation_arcsec": 0.0017738878791266671,
+            "position_residual_km": [
+              1079.8587043638968,
+              8294.854502545284,
+              577.3115514687136
+            ]
+          },
+          "Venus": {
+            "position_error_km": 9086.780187068827,
+            "velocity_error_m_s": 2.9319220021406736,
+            "da_au": -9.162371972237793e-10,
+            "eccentricity_vector_error": 2.335786921886366e-07,
+            "pole_separation_arcsec": 0.000515506664495722,
+            "position_residual_km": [
+              -2503.6181396369648,
+              -8735.0264653307,
+              27.982654619623553
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 5595.689554913756,
+            "velocity_error_m_s": 1.15832142451474,
+            "da_au": 1.0180183362962225e-08,
+            "eccentricity_vector_error": 8.415615792606053e-07,
+            "pole_separation_arcsec": 0.03766381214726682,
+            "position_residual_km": [
+              -5492.387494640361,
+              -1070.2435172556513,
+              -0.13214136827104495
+            ]
+          },
+          "Mars": {
+            "position_error_km": 4502.765536425382,
+            "velocity_error_m_s": 0.5016989602880636,
+            "da_au": -1.8138619495289277e-09,
+            "eccentricity_vector_error": 5.966818134723736e-07,
+            "pole_separation_arcsec": 0.002208114740932596,
+            "position_residual_km": [
+              -4161.337629048982,
+              -1718.5276722399437,
+              69.49282572119277
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 474.54915263529006,
+            "velocity_error_m_s": 0.007885460959148358,
+            "da_au": -1.9980379128980985e-08,
+            "eccentricity_vector_error": 1.4398757673995218e-08,
+            "pole_separation_arcsec": 0.0004179073421677961,
+            "position_residual_km": [
+              -401.35828349985985,
+              253.0336898026027,
+              9.076252409346774
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 192.06449012818976,
+            "velocity_error_m_s": 0.0013173653095582126,
+            "da_au": -3.5300416811878677e-08,
+            "eccentricity_vector_error": 9.650267826346556e-09,
+            "pole_separation_arcsec": 0.0001058490579568992,
+            "position_residual_km": [
+              -191.06799942484218,
+              17.81923245947421,
+              8.016415567148966
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 516.8162074172484,
+            "velocity_error_m_s": 0.0013307416207538508,
+            "da_au": -2.3440002649977032e-07,
+            "eccentricity_vector_error": 2.7570835591734153e-08,
+            "pole_separation_arcsec": 0.0013801544687026737,
+            "position_residual_km": [
+              -487.9632287496158,
+              168.65588167525385,
+              23.36820946801979
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 856.49819022089,
+            "velocity_error_m_s": 0.00111107680221509,
+            "da_au": -1.0436984148043393e-06,
+            "eccentricity_vector_error": 2.9791953475338996e-08,
+            "pole_separation_arcsec": 0.0009729056198983759,
+            "position_residual_km": [
+              799.0282823804505,
+              -308.3267787486044,
+              8.806322405872825
+            ]
+          }
+        },
+        "1": {
+          "Mercury": {
+            "position_error_km": 57.65256234808071,
+            "velocity_error_m_s": 0.057307393941884895,
+            "da_au": 4.007943477102316e-09,
+            "eccentricity_vector_error": 4.587509599163194e-07,
+            "pole_separation_arcsec": 1.78206936159533e-05,
+            "position_residual_km": [
+              37.27317294516615,
+              43.98295636922379,
+              0.1675497598406302
+            ]
+          },
+          "Venus": {
+            "position_error_km": 98.80840204806931,
+            "velocity_error_m_s": 0.030974036185304078,
+            "da_au": -5.179171536084937e-10,
+            "eccentricity_vector_error": 7.89994289733234e-08,
+            "pole_separation_arcsec": 5.101371567733107e-06,
+            "position_residual_km": [
+              -77.085126468103,
+              61.58716594608441,
+              5.291935696787698
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 55.95239952538803,
+            "velocity_error_m_s": 0.012119620237866873,
+            "da_au": -3.329895470471911e-09,
+            "eccentricity_vector_error": 2.774531426737247e-08,
+            "pole_separation_arcsec": 0.006422517128129678,
+            "position_residual_km": [
+              54.86383813959366,
+              10.063955445819863,
+              4.398531348719097
+            ]
+          },
+          "Mars": {
+            "position_error_km": 39.726483512163355,
+            "velocity_error_m_s": 0.0038666192406628347,
+            "da_au": -2.361022510832811e-08,
+            "eccentricity_vector_error": 4.260158780273643e-08,
+            "pole_separation_arcsec": 1.0908068277967479e-05,
+            "position_residual_km": [
+              16.36426393050859,
+              -36.18104608596988,
+              -1.1559681568998195
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.8915972393958415,
+            "velocity_error_m_s": 5.7984325205050313e-05,
+            "da_au": 2.092104267603645e-10,
+            "eccentricity_vector_error": 3.9830687057219156e-09,
+            "pole_separation_arcsec": 1.7628080390606852e-05,
+            "position_residual_km": [
+              -0.6469757667369102,
+              -0.6126255868615877,
+              0.03252514221287534
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.3669158449157422,
+            "velocity_error_m_s": 2.2475045298226274e-05,
+            "da_au": 8.971271725499719e-09,
+            "eccentricity_vector_error": 2.3531355521451257e-09,
+            "pole_separation_arcsec": 1.8165342141061044e-05,
+            "position_residual_km": [
+              -0.3111630653233877,
+              -0.1926501581261715,
+              0.026281183435059266
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.2794300882865111,
+            "velocity_error_m_s": 1.6156038802629488e-05,
+            "da_au": -8.684664010161214e-08,
+            "eccentricity_vector_error": 4.686646589283704e-09,
+            "pole_separation_arcsec": 3.9901369773442493e-05,
+            "position_residual_km": [
+              -0.2585682284446742,
+              -0.10406852006934617,
+              0.019834026554542306
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.2798228113489943,
+            "velocity_error_m_s": 1.5741537406001116e-05,
+            "da_au": -1.7329494639284349e-07,
+            "eccentricity_vector_error": 5.7823879779055746e-09,
+            "pole_separation_arcsec": 3.6867058399500105e-05,
+            "position_residual_km": [
+              -0.26779974254048927,
+              -0.07845896755120235,
+              0.020695266543387637
+            ]
+          }
+        },
+        "5": {
+          "Mercury": {
+            "position_error_km": 495.55736500916123,
+            "velocity_error_m_s": 0.4096046039468808,
+            "da_au": 1.5973906031252483e-08,
+            "eccentricity_vector_error": 2.089502812948466e-06,
+            "pole_separation_arcsec": 9.218509744170438e-05,
+            "position_residual_km": [
+              -149.59075052137354,
+              -471.789161938671,
+              -24.793064564141908
+            ]
+          },
+          "Venus": {
+            "position_error_km": 452.316255261839,
+            "velocity_error_m_s": 0.14736983554906571,
+            "da_au": -7.056019102336109e-10,
+            "eccentricity_vector_error": 3.1307957516613694e-08,
+            "pole_separation_arcsec": 2.6554484962535326e-05,
+            "position_residual_km": [
+              336.71082654321845,
+              -301.0994736413163,
+              -23.556761993066726
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 280.3076477818583,
+            "velocity_error_m_s": 0.05854173391507664,
+            "da_au": 1.453530629191846e-09,
+            "eccentricity_vector_error": 6.311322048178383e-08,
+            "pole_separation_arcsec": 0.02880243193215233,
+            "position_residual_km": [
+              275.15363270706786,
+              50.157280498085385,
+              18.630701171418533
+            ]
+          },
+          "Mars": {
+            "position_error_km": 202.79668010434034,
+            "velocity_error_m_s": 0.020636213624690636,
+            "da_au": -1.8823954839319867e-08,
+            "eccentricity_vector_error": 6.518299292646249e-08,
+            "pole_separation_arcsec": 0.0001946436551166498,
+            "position_residual_km": [
+              160.59362441433984,
+              -123.65828878357966,
+              -6.693943077507259
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 23.522680055988133,
+            "velocity_error_m_s": 0.00040249562559091225,
+            "da_au": -2.9708369986281014e-08,
+            "eccentricity_vector_error": 8.481656321305144e-09,
+            "pole_separation_arcsec": 3.224366846886921e-05,
+            "position_residual_km": [
+              12.997638344210694,
+              -19.60462733894929,
+              -0.19094865908881725
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 5.334494533634161,
+            "velocity_error_m_s": 5.752169558352136e-05,
+            "da_au": -1.8944565027823046e-08,
+            "eccentricity_vector_error": 3.441448980125169e-09,
+            "pole_separation_arcsec": 1.5892455207432993e-05,
+            "position_residual_km": [
+              -1.1617509315229484,
+              -5.2008815506198625,
+              0.24082732174786264
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 1.7238345567352844,
+            "velocity_error_m_s": 7.199370450216738e-06,
+            "da_au": -1.750148825863107e-08,
+            "eccentricity_vector_error": 1.7872576853650882e-09,
+            "pole_separation_arcsec": 8.446333817316937e-06,
+            "position_residual_km": [
+              -0.6538502405566277,
+              -1.5911655495395876,
+              0.11080449393935832
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 1.2885143801470453,
+            "velocity_error_m_s": 1.2685011340772476e-05,
+            "da_au": -1.4035268947054647e-08,
+            "eccentricity_vector_error": 2.651819019838892e-09,
+            "pole_separation_arcsec": 8.97267508918546e-06,
+            "position_residual_km": [
+              -0.8723521724824518,
+              -0.9415889268098663,
+              0.11261122466217678
+            ]
+          }
+        },
+        "10": {
+          "Mercury": {
+            "position_error_km": 1822.5897986262478,
+            "velocity_error_m_s": 1.7277265525316823,
+            "da_au": 6.295412857681981e-08,
+            "eccentricity_vector_error": 4.2885571727961855e-06,
+            "pole_separation_arcsec": 0.00018886800678830694,
+            "position_residual_km": [
+              -1785.7199698312263,
+              311.7517729123094,
+              189.33725330336557
+            ]
+          },
+          "Venus": {
+            "position_error_km": 899.9489450182449,
+            "velocity_error_m_s": 0.29196474871223166,
+            "da_au": -1.2650283043313948e-09,
+            "eccentricity_vector_error": 6.913000184308955e-08,
+            "pole_separation_arcsec": 3.135142566375083e-05,
+            "position_residual_km": [
+              896.0929581184373,
+              65.89404415640367,
+              -50.82803355151983
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 559.7546648919388,
+            "velocity_error_m_s": 0.11625869303138085,
+            "da_au": 1.1192210602750663e-08,
+            "eccentricity_vector_error": 9.466075747108853e-08,
+            "pole_separation_arcsec": 0.039785918168056614,
+            "position_residual_km": [
+              550.6701357349507,
+              100.08512965935186,
+              8.405551677815335
+            ]
+          },
+          "Mars": {
+            "position_error_km": 342.9985873017773,
+            "velocity_error_m_s": 0.03579918238278659,
+            "da_au": -2.187183523183478e-08,
+            "eccentricity_vector_error": 7.31270764402e-08,
+            "pole_separation_arcsec": 0.0002470774368257878,
+            "position_residual_km": [
+              -316.21165901265255,
+              -132.77989161795273,
+              5.264786548916361
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 67.83972043159362,
+            "velocity_error_m_s": 0.0011091954182524768,
+            "da_au": -3.485116195633964e-09,
+            "eccentricity_vector_error": 6.9121402977940675e-09,
+            "pole_separation_arcsec": 4.933686535230265e-05,
+            "position_residual_km": [
+              24.42773296217813,
+              63.281653969495856,
+              -0.9725232389440299
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 20.276658409418523,
+            "velocity_error_m_s": 0.00014499630822112033,
+            "da_au": -3.8941220026345036e-08,
+            "eccentricity_vector_error": 3.5268176554971306e-09,
+            "pole_separation_arcsec": 1.9015330017840302e-05,
+            "position_residual_km": [
+              8.706215990852275,
+              -18.312156637171803,
+              0.09797279497750763
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 3.4712022861047305,
+            "velocity_error_m_s": 2.0924508400556376e-05,
+            "da_au": -1.4338930043322762e-08,
+            "eccentricity_vector_error": 4.023762866452181e-09,
+            "pole_separation_arcsec": 1.1980898076596253e-05,
+            "position_residual_km": [
+              -2.1655448876684513,
+              -2.7076597000392963,
+              0.16804642017862112
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.968968616121384,
+            "velocity_error_m_s": 3.2508199673632644e-05,
+            "da_au": 4.926008045913477e-09,
+            "eccentricity_vector_error": 6.380250554593876e-09,
+            "pole_separation_arcsec": 2.4973435517151808e-05,
+            "position_residual_km": [
+              -2.9673034414643182,
+              -0.041542477779169924,
+              0.09032802625823598
+            ]
+          }
+        },
+        "25": {
+          "Mercury": {
+            "position_error_km": 2081.816809993196,
+            "velocity_error_m_s": 1.7784200787889408,
+            "da_au": 1.0715531406635392e-08,
+            "eccentricity_vector_error": 1.0674666743014589e-05,
+            "pole_separation_arcsec": 0.0005001668159841479,
+            "position_residual_km": [
+              -241.62570021009532,
+              -2062.566716217728,
+              -146.27642502825407
+            ]
+          },
+          "Venus": {
+            "position_error_km": 2309.389340796257,
+            "velocity_error_m_s": 0.7467642812828399,
+            "da_au": -1.1827117063489823e-10,
+            "eccentricity_vector_error": 1.4418171568865868e-07,
+            "pole_separation_arcsec": 8.172022674212788e-05,
+            "position_residual_km": [
+              -1801.921505714089,
+              1439.1137556935425,
+              123.73202011632237
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 1399.0867509418474,
+            "velocity_error_m_s": 0.2899626216855079,
+            "da_au": 1.7689594900005545e-08,
+            "eccentricity_vector_error": 2.2509215046568474e-07,
+            "pole_separation_arcsec": 0.0344909498619294,
+            "position_residual_km": [
+              1376.840685172547,
+              247.7505045530661,
+              19.31713768412848
+            ]
+          },
+          "Mars": {
+            "position_error_km": 895.0741454206981,
+            "velocity_error_m_s": 0.09253503449991102,
+            "da_au": -2.2443907177205347e-08,
+            "eccentricity_vector_error": 1.5825794850539638e-07,
+            "pole_separation_arcsec": 0.0006521881028319152,
+            "position_residual_km": [
+              -871.4517046374834,
+              -203.49707916576915,
+              17.849119194461508
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 131.1141066047442,
+            "velocity_error_m_s": 0.002284028104266596,
+            "da_au": -8.308955301572496e-09,
+            "eccentricity_vector_error": 3.0576104503646807e-09,
+            "pole_separation_arcsec": 0.00010768742161989654,
+            "position_residual_km": [
+              -126.8212994137185,
+              33.1470340841463,
+              2.922515560374982
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 65.41768032527274,
+            "velocity_error_m_s": 0.00042788419571269124,
+            "da_au": -3.8209469366279336e-08,
+            "eccentricity_vector_error": 1.4019871144872546e-09,
+            "pole_separation_arcsec": 2.5586078392497326e-05,
+            "position_residual_km": [
+              4.37156158987614,
+              65.25560614175284,
+              -1.4381291589863918
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 25.268853835017737,
+            "velocity_error_m_s": 0.0001027242136533726,
+            "da_au": -1.0303927666655e-07,
+            "eccentricity_vector_error": 1.0605797334550498e-08,
+            "pole_separation_arcsec": 1.4931479853922573e-05,
+            "position_residual_km": [
+              -22.076429729686073,
+              -12.289217761556772,
+              0.3483551847770768
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 26.573499076885728,
+            "velocity_error_m_s": 8.804024562848465e-05,
+            "da_au": -9.057106353793642e-08,
+            "eccentricity_vector_error": 1.3628031130657601e-08,
+            "pole_separation_arcsec": 0.00020777465356927534,
+            "position_residual_km": [
+              -24.29856431163853,
+              10.697103655940008,
+              -1.1413145738524435
+            ]
+          }
+        },
+        "100": {
+          "Mercury": {
+            "position_error_km": 7374.629516368874,
+            "velocity_error_m_s": 6.523615215385752,
+            "da_au": 7.607572571899368e-09,
+            "eccentricity_vector_error": 4.2918307608184894e-05,
+            "pole_separation_arcsec": 0.0030139092698409633,
+            "position_residual_km": [
+              3237.8182648125066,
+              6621.309198084724,
+              244.86300476829697
+            ]
+          },
+          "Venus": {
+            "position_error_km": 9148.38418373735,
+            "velocity_error_m_s": 2.956594715977696,
+            "da_au": -1.0933219884989853e-09,
+            "eccentricity_vector_error": 3.475984730440517e-07,
+            "pole_separation_arcsec": 0.000306214478099789,
+            "position_residual_km": [
+              -3071.123277790358,
+              8612.365664362555,
+              297.14079016327514
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 5594.366658764535,
+            "velocity_error_m_s": 1.1585151547779138,
+            "da_au": 4.293925104370544e-09,
+            "eccentricity_vector_error": 8.638965466168839e-07,
+            "pole_separation_arcsec": 0.036543393270443585,
+            "position_residual_km": [
+              5514.294462261646,
+              942.9404122422218,
+              18.928156996457666
+            ]
+          },
+          "Mars": {
+            "position_error_km": 4085.647186898165,
+            "velocity_error_m_s": 0.43551405104799473,
+            "da_au": -1.6986016815323524e-08,
+            "eccentricity_vector_error": 6.158583835635323e-07,
+            "pole_separation_arcsec": 0.0022383306383190653,
+            "position_residual_km": [
+              -3507.266236517771,
+              2091.5157523015064,
+              130.98984642339613
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 464.56901110352425,
+            "velocity_error_m_s": 0.007684990813120106,
+            "da_au": -1.3270935461662248e-08,
+            "eccentricity_vector_error": 1.9713669229755868e-08,
+            "pole_separation_arcsec": 0.0004206571304606695,
+            "position_residual_km": [
+              83.7685741699068,
+              -456.954204122197,
+              0.21770231229024664
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 220.3862995337707,
+            "velocity_error_m_s": 0.0014984887368845344,
+            "da_au": -1.8872746920806094e-08,
+            "eccentricity_vector_error": 3.3110483535117642e-09,
+            "pole_separation_arcsec": 3.51679118100664e-05,
+            "position_residual_km": [
+              62.6908734071994,
+              -211.2790521568379,
+              1.0665520801058084
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 311.5285059232307,
+            "velocity_error_m_s": 0.0007420524161300667,
+            "da_au": -1.7952371322849103e-07,
+            "eccentricity_vector_error": 9.88560436938173e-09,
+            "pole_separation_arcsec": 0.00014255372001252949,
+            "position_residual_km": [
+              -112.23215640353064,
+              290.6068752176841,
+              1.2637832042054606
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 696.8741577997224,
+            "velocity_error_m_s": 0.0008337811445710017,
+            "da_au": -1.5492394922489439e-07,
+            "eccentricity_vector_error": 3.379651950354647e-08,
+            "pole_separation_arcsec": 0.001049806668245834,
+            "position_residual_km": [
+              -18.926727684113583,
+              -696.5935063559148,
+              -5.732162856731704
+            ]
+          }
+        }
+      },
+      "seconds": 0.13123283407185227
+    },
+    "ias15-emb-gr": {
+      "samples": {
+        "-1": {
+          "Mercury": {
+            "position_error_km": 0.07319971680051472,
+            "velocity_error_m_s": 4.6570352122574544e-05,
+            "da_au": -2.9148905511533485e-13,
+            "eccentricity_vector_error": 2.579121472213505e-10,
+            "pole_separation_arcsec": 1.8083889057568748e-05,
+            "position_residual_km": [
+              0.04308026901232012,
+              -0.05812497760344696,
+              -0.011125463590362249
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.025950135556338398,
+            "velocity_error_m_s": 8.290000166882257e-06,
+            "da_au": 5.600742092326527e-12,
+            "eccentricity_vector_error": 1.2853542757450515e-11,
+            "pole_separation_arcsec": 4.135788946080166e-06,
+            "position_residual_km": [
+              -0.01587461211515547,
+              -0.0203327941213519,
+              0.0028255457533749285
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 117.00801187441132,
+            "velocity_error_m_s": 0.023583209022084238,
+            "da_au": 1.3438525070519347e-08,
+            "eccentricity_vector_error": 1.3422830841348338e-08,
+            "pole_separation_arcsec": 0.0065004965801612165,
+            "position_residual_km": [
+              -115.0234230705708,
+              -21.12132661921196,
+              -3.7916420948491623
+            ]
+          },
+          "Mars": {
+            "position_error_km": 0.17065763770798972,
+            "velocity_error_m_s": 8.394569425189014e-06,
+            "da_au": 3.9834446852182737e-10,
+            "eccentricity_vector_error": 4.1926423417674023e-10,
+            "pole_separation_arcsec": 6.795253968392832e-06,
+            "position_residual_km": [
+              0.03795546361227289,
+              0.1662914203662353,
+              -0.005529521012612843
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.20155487474594788,
+            "velocity_error_m_s": 1.2337721660635202e-05,
+            "da_au": -1.1561605894883087e-08,
+            "eccentricity_vector_error": 2.026282667718057e-09,
+            "pole_separation_arcsec": 7.171890940938567e-06,
+            "position_residual_km": [
+              -0.09554480233480235,
+              0.17732599154802686,
+              0.007144998402196626
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.251696115884435,
+            "velocity_error_m_s": 1.5074445261399308e-05,
+            "da_au": -3.186640107344374e-08,
+            "eccentricity_vector_error": 3.174071989059103e-09,
+            "pole_separation_arcsec": 2.2466407546967025e-07,
+            "position_residual_km": [
+              -0.18656791929877245,
+              0.16890317166627833,
+              0.00388134524480837
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.2710358098750719,
+            "velocity_error_m_s": 1.6127175268284197e-05,
+            "da_au": -1.0096396607650604e-08,
+            "eccentricity_vector_error": 2.4088541609553526e-09,
+            "pole_separation_arcsec": 7.80278612591491e-06,
+            "position_residual_km": [
+              -0.21236176195265555,
+              0.16840584075202292,
+              0.0015378867331754724
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.30206936131530415,
+            "velocity_error_m_s": 1.8231336655899547e-05,
+            "da_au": 6.930143570116343e-09,
+            "eccentricity_vector_error": 3.3544321648575123e-09,
+            "pole_separation_arcsec": 3.264952712001288e-06,
+            "position_residual_km": [
+              -0.22793487633582873,
+              0.19819839402960787,
+              0.0029979658587982487
+            ]
+          }
+        },
+        "-5": {
+          "Mercury": {
+            "position_error_km": 0.3633610515879739,
+            "velocity_error_m_s": 0.0002587240951733812,
+            "da_au": -6.708300581692583e-12,
+            "eccentricity_vector_error": 1.3690706945564618e-09,
+            "pole_separation_arcsec": 8.855236656543815e-05,
+            "position_residual_km": [
+              0.2569710611088502,
+              0.25583165445941586,
+              0.02339427580131102
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.11621619177075018,
+            "velocity_error_m_s": 4.166998596662628e-05,
+            "da_au": 4.799449726533567e-11,
+            "eccentricity_vector_error": 1.2505721622136307e-10,
+            "pole_separation_arcsec": 1.930330646230635e-05,
+            "position_residual_km": [
+              0.07940675962817598,
+              0.08408807951952539,
+              -0.01140020340901156
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 584.594219913698,
+            "velocity_error_m_s": 0.11891068765901698,
+            "da_au": 1.2746879773928299e-08,
+            "eccentricity_vector_error": 1.9065038066062195e-08,
+            "pole_separation_arcsec": 0.030015692780281773,
+            "position_residual_km": [
+              -574.8862106125798,
+              -105.92543539940534,
+              -6.0040769032398265
+            ]
+          },
+          "Mars": {
+            "position_error_km": 0.3830621599851729,
+            "velocity_error_m_s": 9.625924853704743e-05,
+            "da_au": -2.083927030938071e-09,
+            "eccentricity_vector_error": 3.473732673838674e-09,
+            "pole_separation_arcsec": 0.0001204739466729446,
+            "position_residual_km": [
+              0.1449150268816794,
+              0.3330128399767289,
+              -0.12181421020152716
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 3.5047218456559133,
+            "velocity_error_m_s": 6.512122255813818e-05,
+            "da_au": -1.7429204746122196e-09,
+            "eccentricity_vector_error": 1.8802698295526926e-09,
+            "pole_separation_arcsec": 2.124048525861975e-05,
+            "position_residual_km": [
+              2.36342578978793,
+              -2.58789934659883,
+              -0.00840972392176022
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 1.9181533347918442,
+            "velocity_error_m_s": 5.687393691637249e-06,
+            "da_au": 6.504583538458064e-09,
+            "eccentricity_vector_error": 6.969847210713836e-10,
+            "pole_separation_arcsec": 2.266135132394157e-05,
+            "position_residual_km": [
+              1.1647317281380714,
+              1.5196786485295883,
+              -0.11527802238439966
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 1.9164156197587652,
+            "velocity_error_m_s": 1.2436625314394842e-05,
+            "da_au": 3.076756627251598e-10,
+            "eccentricity_vector_error": 2.130632617882029e-09,
+            "pole_separation_arcsec": 1.8029075537288823e-05,
+            "position_residual_km": [
+              0.1309538864904235,
+              1.9030041239113522,
+              -0.1845947226894981
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.650546786389881,
+            "velocity_error_m_s": 2.2657323806477864e-05,
+            "da_au": 2.0416560886360458e-08,
+            "eccentricity_vector_error": 4.441492690297208e-09,
+            "pole_separation_arcsec": 3.0775709365860224e-05,
+            "position_residual_km": [
+              -0.2550865134360853,
+              2.635311206105576,
+              -0.12435427004781038
+            ]
+          }
+        },
+        "-10": {
+          "Mercury": {
+            "position_error_km": 0.4984583237250935,
+            "velocity_error_m_s": 0.0006522149461623724,
+            "da_au": -2.313865765657397e-11,
+            "eccentricity_vector_error": 2.710710129130384e-09,
+            "pole_separation_arcsec": 0.0001778104811317284,
+            "position_residual_km": [
+              -0.4160219352975968,
+              0.267567278870259,
+              0.06159708694441165
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.1689890277256506,
+            "velocity_error_m_s": 5.005476467163921e-05,
+            "da_au": -3.311066976152688e-10,
+            "eccentricity_vector_error": 7.76118536197485e-10,
+            "pole_separation_arcsec": 5.4738053227775815e-05,
+            "position_residual_km": [
+              0.16219632647177562,
+              0.0320631784873297,
+              -0.034951334109180034
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 1169.104392502188,
+            "velocity_error_m_s": 0.23779086238903638,
+            "da_au": 7.4197736843473194e-09,
+            "eccentricity_vector_error": 3.425244466571366e-08,
+            "pole_separation_arcsec": 0.039396428593195205,
+            "position_residual_km": [
+              -1149.5525103564478,
+              -212.45812038198832,
+              13.987622558930163
+            ]
+          },
+          "Mars": {
+            "position_error_km": 6.698091243516494,
+            "velocity_error_m_s": 0.000615994490153603,
+            "da_au": -7.331446560954191e-11,
+            "eccentricity_vector_error": 3.766090266581252e-09,
+            "pole_separation_arcsec": 0.000197394517571594,
+            "position_residual_km": [
+              -5.705054402251574,
+              3.4934418802148097,
+              0.3356253914463112
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 6.53424028126284,
+            "velocity_error_m_s": 0.00010403134113661344,
+            "da_au": -1.383915382291434e-08,
+            "eccentricity_vector_error": 1.5296342032095831e-09,
+            "pole_separation_arcsec": 1.8824734982106367e-05,
+            "position_residual_km": [
+              -6.394080956032641,
+              -1.3437654096163958,
+              0.07949405573416425
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 3.7255589214594806,
+            "velocity_error_m_s": 1.7309899239613765e-05,
+            "da_au": 2.1185933007927815e-09,
+            "eccentricity_vector_error": 7.203576931708348e-10,
+            "pole_separation_arcsec": 1.6991044916290868e-05,
+            "position_residual_km": [
+              3.6961412983923894,
+              0.43859590740350723,
+              -0.16112854990176415
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 4.723166511793973,
+            "velocity_error_m_s": 2.5443507944671452e-05,
+            "da_au": -5.181657414254914e-08,
+            "eccentricity_vector_error": 4.179379512737619e-09,
+            "pole_separation_arcsec": 8.782034073651089e-05,
+            "position_residual_km": [
+              0.3018498364233335,
+              4.6823247177023575,
+              -0.5413167394204595
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 7.605243317312797,
+            "velocity_error_m_s": 4.4271598002877634e-05,
+            "da_au": -5.2133778183360846e-08,
+            "eccentricity_vector_error": 8.165105687359191e-09,
+            "pole_separation_arcsec": 5.626904305693214e-05,
+            "position_residual_km": [
+              -1.3041112745979517,
+              7.490769796420192,
+              -0.16549186093719545
+            ]
+          }
+        },
+        "-25": {
+          "Mercury": {
+            "position_error_km": 1.9523821523821232,
+            "velocity_error_m_s": 0.0012812325089353847,
+            "da_au": -4.210076731681056e-12,
+            "eccentricity_vector_error": 6.7494115253280175e-09,
+            "pole_separation_arcsec": 0.0004417719598313197,
+            "position_residual_km": [
+              1.6249644991168217,
+              1.0803394768858559,
+              0.06444424126532716
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.545191598541735,
+            "velocity_error_m_s": 0.00018167718406672466,
+            "da_au": 9.240830323165028e-11,
+            "eccentricity_vector_error": 1.7976042086950372e-09,
+            "pole_separation_arcsec": 0.00010416695439405728,
+            "position_residual_km": [
+              -0.2267235540151839,
+              -0.4919851051881454,
+              0.06148955560276806
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 2922.575841735324,
+            "velocity_error_m_s": 0.5953521478594327,
+            "da_au": 5.662834867692368e-09,
+            "eccentricity_vector_error": 1.1709457710515488e-07,
+            "pole_separation_arcsec": 0.03552766238044551,
+            "position_residual_km": [
+              -2873.0404902575474,
+              -535.8031916175097,
+              -1.6828214695905515
+            ]
+          },
+          "Mars": {
+            "position_error_km": 20.184180726849565,
+            "velocity_error_m_s": 0.0019501554014153782,
+            "da_au": 2.2195334459240712e-10,
+            "eccentricity_vector_error": 7.900823324018239e-09,
+            "pole_separation_arcsec": 0.00045286992816993046,
+            "position_residual_km": [
+              -18.00106688265043,
+              9.083416842004114,
+              0.924273322598597
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 8.416079129354637,
+            "velocity_error_m_s": 0.00015840193965147234,
+            "da_au": -2.01028393931324e-08,
+            "eccentricity_vector_error": 2.9769608720782954e-09,
+            "pole_separation_arcsec": 0.00011718024367775862,
+            "position_residual_km": [
+              0.11684446362513369,
+              8.413944541225272,
+              0.14923987424388563
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 4.685090435658488,
+            "velocity_error_m_s": 2.8805360456301034e-05,
+            "da_au": -9.192646643896296e-12,
+            "eccentricity_vector_error": 3.187205811356663e-09,
+            "pole_separation_arcsec": 0.00010906965409813241,
+            "position_residual_km": [
+              3.2670735364675654,
+              -3.265557162153128,
+              -0.7825850230629009
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 28.706568489490305,
+            "velocity_error_m_s": 0.00011783862804484941,
+            "da_au": -2.2333426130671796e-07,
+            "eccentricity_vector_error": 1.2149362632368284e-08,
+            "pole_separation_arcsec": 0.0005875998170663412,
+            "position_residual_km": [
+              14.61268242111456,
+              24.29646258029958,
+              -4.496497857838878
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 39.812134929635825,
+            "velocity_error_m_s": 0.00011514814485620547,
+            "da_au": -1.0281730311589854e-07,
+            "eccentricity_vector_error": 1.6993229974095876e-08,
+            "pole_separation_arcsec": 0.00027202589316948066,
+            "position_residual_km": [
+              -4.202352153780965,
+              39.57656574573688,
+              1.02067027217799
+            ]
+          }
+        },
+        "-100": {
+          "Mercury": {
+            "position_error_km": 8.375182293756573,
+            "velocity_error_m_s": 0.005914404207071985,
+            "da_au": -2.1254109583423997e-11,
+            "eccentricity_vector_error": 2.7125768107652752e-08,
+            "pole_separation_arcsec": 0.0017746328571402708,
+            "position_residual_km": [
+              2.895247401825403,
+              -7.759490142595675,
+              -1.2456057413312693
+            ]
+          },
+          "Venus": {
+            "position_error_km": 2.0051983157743307,
+            "velocity_error_m_s": 0.00044183060675602085,
+            "da_au": 5.024136662257206e-10,
+            "eccentricity_vector_error": 5.90280519063376e-09,
+            "pole_separation_arcsec": 0.0005038865326778305,
+            "position_residual_km": [
+              -0.3711781545141159,
+              -1.9614732919102562,
+              0.18886394128697903
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 11689.40468328599,
+            "velocity_error_m_s": 2.3831154724420163,
+            "da_au": 1.0015535401031173e-08,
+            "eccentricity_vector_error": 5.291077600239034e-07,
+            "pole_separation_arcsec": 0.0376541900100881,
+            "position_residual_km": [
+              -11472.458081997294,
+              -2241.6260006715247,
+              -0.5287312934533962
+            ]
+          },
+          "Mars": {
+            "position_error_km": 30.536656465141533,
+            "velocity_error_m_s": 0.003257535256713357,
+            "da_au": -1.0621676871380714e-09,
+            "eccentricity_vector_error": 1.138342786564527e-08,
+            "pole_separation_arcsec": 0.0022035738152850195,
+            "position_residual_km": [
+              -27.764301244215314,
+              -12.428476529549899,
+              2.676552940810572
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 35.49902009800017,
+            "velocity_error_m_s": 0.0005605349137397824,
+            "da_au": -1.0619118917531978e-08,
+            "eccentricity_vector_error": 4.371156488384525e-09,
+            "pole_separation_arcsec": 0.00042136801028421985,
+            "position_residual_km": [
+              29.137216491939164,
+              -20.271280346112285,
+              0.5274809469645579
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 3.3537482533416525,
+            "velocity_error_m_s": 5.095031077658914e-05,
+            "da_au": -2.8973541787991053e-08,
+            "eccentricity_vector_error": 4.959220112410116e-09,
+            "pole_separation_arcsec": 0.00010810799959455185,
+            "position_residual_km": [
+              -2.9771853937757866,
+              -1.2511546337973796,
+              0.9047687882589908
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 464.37659547943986,
+            "velocity_error_m_s": 0.00119349405555174,
+            "da_au": -2.5805025671843396e-07,
+            "eccentricity_vector_error": 2.879354073860035e-08,
+            "pole_separation_arcsec": 0.001383493241653831,
+            "position_residual_km": [
+              -440.61756208752183,
+              144.87345836145855,
+              22.65982064171938
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 816.8916531694949,
+            "velocity_error_m_s": 0.0010714820720439018,
+            "da_au": -1.0351001940023252e-06,
+            "eccentricity_vector_error": 2.969065865676244e-08,
+            "pole_separation_arcsec": 0.0009706944775795156,
+            "position_residual_km": [
+              760.3763407045111,
+              -298.4120948747325,
+              9.487631278741409
+            ]
+          }
+        },
+        "1": {
+          "Mercury": {
+            "position_error_km": 0.07370554696508531,
+            "velocity_error_m_s": 4.450075702828759e-05,
+            "da_au": -1.492916901213448e-12,
+            "eccentricity_vector_error": 2.5726365984501315e-10,
+            "pole_separation_arcsec": 1.8133258690397673e-05,
+            "position_residual_km": [
+              -0.06927299866309554,
+              -0.025173997663719198,
+              -0.0001707374364996461
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.03892946839043045,
+            "velocity_error_m_s": 1.1237610623355393e-05,
+            "da_au": -6.312061984203865e-12,
+            "eccentricity_vector_error": 4.121875415383987e-11,
+            "pole_separation_arcsec": 5.102685822187731e-06,
+            "position_residual_km": [
+              -0.029661925851702672,
+              0.025051118196409605,
+              0.002848708661680212
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 116.79592378432034,
+            "velocity_error_m_s": 0.024364819884135455,
+            "da_au": -3.321728891947373e-09,
+            "eccentricity_vector_error": 2.4669354213999507e-08,
+            "pole_separation_arcsec": 0.0064225085123253926,
+            "position_residual_km": [
+              114.79078818125171,
+              21.09540718156831,
+              4.398472144234251
+            ]
+          },
+          "Mars": {
+            "position_error_km": 0.06948712770553574,
+            "velocity_error_m_s": 3.454218774301722e-06,
+            "da_au": 3.387223834749875e-10,
+            "eccentricity_vector_error": 2.6306031981423555e-10,
+            "pole_separation_arcsec": 1.0956140126813993e-05,
+            "position_residual_km": [
+              -0.052992349505676835,
+              -0.04472589845879839,
+              0.004457108668955784
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.18943173579191672,
+            "velocity_error_m_s": 1.0772579455817657e-05,
+            "da_au": 2.644725327627384e-09,
+            "eccentricity_vector_error": 8.490318422857233e-10,
+            "pole_separation_arcsec": 1.7608571084920765e-05,
+            "position_residual_km": [
+              -0.17899671051201604,
+              -0.05877327329679413,
+              0.019755062566248725
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.2582624243198865,
+            "velocity_error_m_s": 1.5118484831359203e-05,
+            "da_au": 7.758327313922564e-09,
+            "eccentricity_vector_error": 1.6205963960217086e-09,
+            "pole_separation_arcsec": 1.817005305659843e-05,
+            "position_residual_km": [
+              -0.23345361518797877,
+              -0.10829138170890394,
+              0.02172247727181867
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.27364469885802706,
+            "velocity_error_m_s": 1.5867343109266668e-05,
+            "da_au": -8.586888355921474e-08,
+            "eccentricity_vector_error": 4.628289573944144e-09,
+            "pole_separation_arcsec": 3.978474463264596e-05,
+            "position_residual_km": [
+              -0.24939251958102238,
+              -0.11089509439812345,
+              0.019674105533949313
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.2779101094857418,
+            "velocity_error_m_s": 1.560350129401395e-05,
+            "da_au": -1.7189393020089483e-07,
+            "eccentricity_vector_error": 5.734396388842256e-09,
+            "pole_separation_arcsec": 3.686377765860962e-05,
+            "position_residual_km": [
+              -0.26505625103166075,
+              -0.08094097168646569,
+              0.020682646007438205
+            ]
+          }
+        },
+        "5": {
+          "Mercury": {
+            "position_error_km": 0.33487888189135845,
+            "velocity_error_m_s": 0.0002554691377041142,
+            "da_au": -1.2089274026294561e-11,
+            "eccentricity_vector_error": 1.4097919576687687e-09,
+            "pole_separation_arcsec": 8.902571928002071e-05,
+            "position_residual_km": [
+              -0.06263666453684996,
+              0.32468801972961714,
+              0.052898049458975874
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.1634513214938695,
+            "velocity_error_m_s": 4.8889571331930454e-05,
+            "da_au": 9.393708033655912e-12,
+            "eccentricity_vector_error": 2.2595108600025552e-10,
+            "pole_separation_arcsec": 2.5445204817948688e-05,
+            "position_residual_km": [
+              0.10568237084436893,
+              -0.12422022122971811,
+              -0.010812383106672614
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 584.633545378893,
+            "velocity_error_m_s": 0.11975723003317554,
+            "da_au": 1.4885337407122279e-09,
+            "eccentricity_vector_error": 4.755135793408128e-08,
+            "pole_separation_arcsec": 0.02880280593666367,
+            "position_residual_km": [
+              574.788945717768,
+              105.1996125696232,
+              18.630399302004037
+            ]
+          },
+          "Mars": {
+            "position_error_km": 1.4651466170443843,
+            "velocity_error_m_s": 0.00017361713513599244,
+            "da_au": -7.022882275720121e-10,
+            "eccentricity_vector_error": 3.093316747492756e-09,
+            "pole_separation_arcsec": 0.00019498348785343148,
+            "position_residual_km": [
+              1.4280550938414611,
+              -0.26054698896846484,
+              -0.19856617267179819
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.7293785823641433,
+            "velocity_error_m_s": 1.427132346552598e-05,
+            "da_au": -1.6679950753939465e-08,
+            "eccentricity_vector_error": 2.7622000917946734e-09,
+            "pole_separation_arcsec": 3.216734730846225e-05,
+            "position_residual_km": [
+              0.5597909203541724,
+              -0.46750808331761584,
+              0.00796454224956994
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 2.1037832583384137,
+            "velocity_error_m_s": 1.057887533977853e-05,
+            "da_au": -1.9250977700835392e-08,
+            "eccentricity_vector_error": 6.58655838491768e-10,
+            "pole_separation_arcsec": 1.5905319036079897e-05,
+            "position_residual_km": [
+              -0.18768169872403181,
+              -2.0901536134510263,
+              0.14811296434368315
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 1.791125586416838,
+            "velocity_error_m_s": 5.353672428515535e-06,
+            "da_au": -1.8476278285106673e-08,
+            "eccentricity_vector_error": 1.5532830240104723e-09,
+            "pole_separation_arcsec": 8.27038534143038e-06,
+            "position_residual_km": [
+              -0.4338750505016921,
+              -1.7344571756437162,
+              0.10743189809008875
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 1.2974352322279086,
+            "velocity_error_m_s": 1.2251666480832727e-05,
+            "da_au": -2.015442746028384e-08,
+            "eccentricity_vector_error": 2.6097429997287053e-09,
+            "pole_separation_arcsec": 8.81303066773582e-06,
+            "position_residual_km": [
+              -0.8356068187557202,
+              -0.9860625079736137,
+              0.11304935490315268
+            ]
+          }
+        },
+        "10": {
+          "Mercury": {
+            "position_error_km": 0.4443305839073633,
+            "velocity_error_m_s": 0.0006063429291813086,
+            "da_au": -1.310518360497781e-11,
+            "eccentricity_vector_error": 2.7104248426375534e-09,
+            "pole_separation_arcsec": 0.00017877261614014577,
+            "position_residual_km": [
+              0.4378379413496079,
+              -0.06850277435051655,
+              -0.032171024485985925
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.0644839762161559,
+            "velocity_error_m_s": 4.789606195843452e-05,
+            "da_au": 2.3019919304090308e-11,
+            "eccentricity_vector_error": 8.18408200512301e-10,
+            "pole_separation_arcsec": 3.267729960391807e-05,
+            "position_residual_km": [
+              0.060019445860359684,
+              -0.013998061531463933,
+              -0.018971124917159295
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 1168.9808704412335,
+            "velocity_error_m_s": 0.23864159561016401,
+            "da_au": 1.1107582853497888e-08,
+            "eccentricity_vector_error": 6.385380260385705e-08,
+            "pole_separation_arcsec": 0.03978641504430876,
+            "position_residual_km": [
+              1149.96642594734,
+              209.8163974868812,
+              8.400833117740929
+            ]
+          },
+          "Mars": {
+            "position_error_km": 0.6392505159557987,
+            "velocity_error_m_s": 0.00010303724699975458,
+            "da_au": 4.840245981796443e-10,
+            "eccentricity_vector_error": 4.687276293681567e-09,
+            "pole_separation_arcsec": 0.0002473743004526299,
+            "position_residual_km": [
+              -0.10719929324590806,
+              0.5559175057636372,
+              0.2968253029356984
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.6223551645243269,
+            "velocity_error_m_s": 2.629406287303186e-06,
+            "da_au": -2.3909727531190583e-09,
+            "eccentricity_vector_error": 8.630043899887116e-10,
+            "pole_separation_arcsec": 4.938117961309935e-05,
+            "position_residual_km": [
+              -0.46538773362591085,
+              -0.38459962841469253,
+              -0.15107393562067783
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 5.7244289223120655,
+            "velocity_error_m_s": 2.5064089483632194e-05,
+            "da_au": -3.2722685006092433e-08,
+            "eccentricity_vector_error": 1.920190205973297e-09,
+            "pole_separation_arcsec": 1.8786743847484563e-05,
+            "position_residual_km": [
+              2.2625835429204253,
+              -5.256794722724786,
+              0.12614056065108778
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 3.5154944600612748,
+            "velocity_error_m_s": 1.2284189339726836e-05,
+            "da_au": -1.604666621801698e-08,
+            "eccentricity_vector_error": 2.9866894915501995e-09,
+            "pole_separation_arcsec": 1.2069677962683605e-05,
+            "position_residual_km": [
+              -1.1494538500069622,
+              -3.318724600574717,
+              0.15337591390393934
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.8023406915568407,
+            "velocity_error_m_s": 2.933732610520244e-05,
+            "da_au": 5.248793399914575e-09,
+            "eccentricity_vector_error": 5.828302799106988e-09,
+            "pole_separation_arcsec": 2.5016782853151735e-05,
+            "position_residual_km": [
+              -2.7793152790069895,
+              -0.3466541300224488,
+              0.09138296105922314
+            ]
+          }
+        },
+        "25": {
+          "Mercury": {
+            "position_error_km": 1.7172919794873835,
+            "velocity_error_m_s": 0.0011822068952158028,
+            "da_au": 1.2734813203962858e-12,
+            "eccentricity_vector_error": 6.844187610132515e-09,
+            "pole_separation_arcsec": 0.0004451092239566349,
+            "position_residual_km": [
+              -0.6820836770302,
+              1.5518432812611649,
+              0.2750200551691438
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.6974289619916525,
+            "velocity_error_m_s": 0.00025281563707358907,
+            "da_au": 1.3218881544929673e-10,
+            "eccentricity_vector_error": 8.129696729121439e-10,
+            "pole_separation_arcsec": 8.412385749324616e-05,
+            "position_residual_km": [
+              -0.5087100827457894,
+              0.4759489402476172,
+              0.03307287430351572
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 2922.257347808947,
+            "velocity_error_m_s": 0.5960888023597606,
+            "da_au": 1.7922683337445733e-08,
+            "eccentricity_vector_error": 1.474225358490034e-07,
+            "pole_separation_arcsec": 0.03448537283291332,
+            "position_residual_km": [
+              2875.6399435584435,
+              519.5293931004261,
+              19.290711217367026
+            ]
+          },
+          "Mars": {
+            "position_error_km": 5.143021803016816,
+            "velocity_error_m_s": 0.0004853421105928467,
+            "da_au": -3.745090904061499e-10,
+            "eccentricity_vector_error": 9.558235214234467e-09,
+            "pole_separation_arcsec": 0.0006522617863831468,
+            "position_residual_km": [
+              -4.999246650463197,
+              0.8254516616328021,
+              0.8813828614435855
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 5.524872749521578,
+            "velocity_error_m_s": 9.760231654885137e-05,
+            "da_au": -4.982999790570375e-09,
+            "eccentricity_vector_error": 2.6409660400163635e-10,
+            "pole_separation_arcsec": 0.00010752940655851613,
+            "position_residual_km": [
+              5.115392352859886,
+              -2.0840691158404208,
+              0.11677283549204283
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 3.421249325594674,
+            "velocity_error_m_s": 4.1621977669257794e-05,
+            "da_au": -2.1952839546202085e-08,
+            "eccentricity_vector_error": 2.859670635564247e-09,
+            "pole_separation_arcsec": 2.647831471601868e-05,
+            "position_residual_km": [
+              0.015501364798963201,
+              3.416113167919315,
+              -0.1867551325657203
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 17.55388829795501,
+            "velocity_error_m_s": 7.01513860476997e-05,
+            "da_au": -9.864246663937593e-08,
+            "eccentricity_vector_error": 8.436146177658645e-09,
+            "pole_separation_arcsec": 1.3309267549424712e-05,
+            "position_residual_km": [
+              -13.030036736091105,
+              -11.760235182575157,
+              0.23239079955881853
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 24.247929562568252,
+            "velocity_error_m_s": 8.17663019844903e-05,
+            "da_au": -4.0635509179764995e-08,
+            "eccentricity_vector_error": 1.2904371368249579e-08,
+            "pole_separation_arcsec": 0.0002057284362154501,
+            "position_residual_km": [
+              -22.339272373175255,
+              9.358118711849903,
+              -1.1595740956423781
+            ]
+          }
+        },
+        "100": {
+          "Mercury": {
+            "position_error_km": 6.2898411458416055,
+            "velocity_error_m_s": 0.004006772292596226,
+            "da_au": -1.186506448647151e-11,
+            "eccentricity_vector_error": 2.6892173475928095e-08,
+            "pole_separation_arcsec": 0.001770713409285317,
+            "position_residual_km": [
+              -5.353732700189241,
+              -3.2892354467252702,
+              -0.28386262672722073
+            ]
+          },
+          "Venus": {
+            "position_error_km": 4.510987621457386,
+            "velocity_error_m_s": 0.0014126535581743963,
+            "da_au": -5.507161393580873e-11,
+            "eccentricity_vector_error": 4.697470633636317e-09,
+            "pole_separation_arcsec": 0.0002979697664713337,
+            "position_residual_km": [
+              -1.034839237232954,
+              4.3888376191883465,
+              0.1273633637356412
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 11686.829301618587,
+            "velocity_error_m_s": 2.3829490125887736,
+            "da_au": 3.986639129927028e-09,
+            "eccentricity_vector_error": 5.524820330081866e-07,
+            "pole_separation_arcsec": 0.0365335103499341,
+            "position_residual_km": [
+              11517.852731287398,
+              1980.076656591817,
+              18.54776445741057
+            ]
+          },
+          "Mars": {
+            "position_error_km": 25.938804017685584,
+            "velocity_error_m_s": 0.0027240857512126956,
+            "da_au": -3.3339746519089886e-09,
+            "eccentricity_vector_error": 1.3090604973206205e-08,
+            "pole_separation_arcsec": 0.0022392262260578135,
+            "position_residual_km": [
+              -21.3600293808329,
+              14.50677741064604,
+              2.4746934912887615
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 33.58216261012768,
+            "velocity_error_m_s": 0.0005176127610953495,
+            "da_au": -4.780166484863457e-09,
+            "eccentricity_vector_error": 2.8513599633351147e-09,
+            "pole_separation_arcsec": 0.00042862226013209987,
+            "position_residual_km": [
+              -6.509983540278019,
+              32.94468796623615,
+              0.17115690375198614
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 17.06630251710101,
+            "velocity_error_m_s": 0.00010631895901793749,
+            "da_au": -1.3105951879310851e-08,
+            "eccentricity_vector_error": 1.7559400985952205e-09,
+            "pole_separation_arcsec": 3.403009479678153e-05,
+            "position_residual_km": [
+              4.403173127983048,
+              -16.488453724599818,
+              0.04051890850822455
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 265.5986431265875,
+            "velocity_error_m_s": 0.0006248125266765053,
+            "da_au": -1.5624447868844982e-07,
+            "eccentricity_vector_error": 9.000953454329076e-09,
+            "pole_separation_arcsec": 0.00013500151930167904,
+            "position_residual_km": [
+              -93.08609342935759,
+              248.7506508566808,
+              0.8556512858442283
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 657.0789322234363,
+            "velocity_error_m_s": 0.0007864715949197249,
+            "da_au": -1.8984875893579556e-07,
+            "eccentricity_vector_error": 3.090463530858128e-08,
+            "pole_separation_arcsec": 0.001045458701358193,
+            "position_residual_km": [
+              -15.639163861526455,
+              -656.8594460210097,
+              -6.618753551504923
+            ]
+          }
+        }
+      },
+      "seconds": 1.1592327080434188
+    },
+    "ias15-moon-newton": {
+      "samples": {
+        "-1": {
+          "Mercury": {
+            "position_error_km": 65.83238876212143,
+            "velocity_error_m_s": 0.06176770403970318,
+            "da_au": 6.069401314867662e-09,
+            "eccentricity_vector_error": 4.6033023641229927e-07,
+            "pole_separation_arcsec": 1.778335866935948e-05,
+            "position_residual_km": [
+              -6.971959240696394,
+              65.1900181195217,
+              5.962946591207514
+            ]
+          },
+          "Venus": {
+            "position_error_km": 97.27980409949251,
+            "velocity_error_m_s": 0.03033574267407512,
+            "da_au": -1.535512272887729e-09,
+            "eccentricity_vector_error": 7.396470833386676e-08,
+            "pole_separation_arcsec": 4.713374109535571e-06,
+            "position_residual_km": [
+              -71.93884154284825,
+              -65.40281390002403,
+              3.2611803181412884
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 61.01420250764,
+            "velocity_error_m_s": 0.01226113670237536,
+            "da_au": -6.558198428763262e-11,
+            "eccentricity_vector_error": 3.1816746858226306e-09,
+            "pole_separation_arcsec": 8.942731644834681e-06,
+            "position_residual_km": [
+              60.00222974278073,
+              11.06640409726143,
+              -0.005821853580569204
+            ]
+          },
+          "Mars": {
+            "position_error_km": 37.97842895843086,
+            "velocity_error_m_s": 0.0036316733260619008,
+            "da_au": -2.467306492448529e-08,
+            "eccentricity_vector_error": 3.8296903273320725e-08,
+            "pole_separation_arcsec": 6.640759234465012e-06,
+            "position_residual_km": [
+              22.44931643778289,
+              30.633030165803714,
+              0.08197858153721466
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.7743229626937136,
+            "velocity_error_m_s": 4.7851722006926807e-05,
+            "da_au": -1.1234455143949162e-08,
+            "eccentricity_vector_error": 3.6782486198596848e-09,
+            "pole_separation_arcsec": 7.185935953697149e-06,
+            "position_residual_km": [
+              -0.7624668870472834,
+              -0.13294146623393996,
+              0.02338510779888419
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.2923510608349724,
+            "velocity_error_m_s": 1.6126203030484184e-05,
+            "da_au": -3.3232703700036836e-08,
+            "eccentricity_vector_error": 3.2992080188063516e-09,
+            "pole_separation_arcsec": 2.3014785854529484e-07,
+            "position_residual_km": [
+              -0.27489458059245164,
+              0.09913387598050542,
+              0.00863637454697349
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.2822678446356526,
+            "velocity_error_m_s": 1.682206135093107e-05,
+            "da_au": -9.276522661139097e-09,
+            "eccentricity_vector_error": 2.501617952212792e-09,
+            "pole_separation_arcsec": 7.718431343375141e-06,
+            "position_residual_km": [
+              -0.22091165499847595,
+              0.17569931885656656,
+              0.0017106006049809025
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.3051361193629239,
+            "velocity_error_m_s": 1.84227359336429e-05,
+            "da_au": 8.015796026938915e-09,
+            "eccentricity_vector_error": 3.3922751110199643e-09,
+            "pole_separation_arcsec": 3.2741421049046587e-06,
+            "position_residual_km": [
+              -0.2299584803497506,
+              0.20054433969407304,
+              0.003019349560110826
+            ]
+          }
+        },
+        "-5": {
+          "Mercury": {
+            "position_error_km": 438.6669593414651,
+            "velocity_error_m_s": 0.3690813071875176,
+            "da_au": 1.2034749363731834e-08,
+            "eccentricity_vector_error": 2.091872882402909e-06,
+            "pole_separation_arcsec": 8.839600234112824e-05,
+            "position_residual_km": [
+              -119.14444986921572,
+              -421.5241111070146,
+              -23.46753158493056
+            ]
+          },
+          "Venus": {
+            "position_error_km": 459.03859152886866,
+            "velocity_error_m_s": 0.15012723689386012,
+            "da_au": 3.680042937048711e-10,
+            "eccentricity_vector_error": 2.1228541063063052e-08,
+            "pole_separation_arcsec": 1.9705834257482986e-05,
+            "position_residual_km": [
+              318.8659988562299,
+              329.9202437989249,
+              -13.911722319120258
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 305.19179099085954,
+            "velocity_error_m_s": 0.06133973131445945,
+            "da_au": -6.87681023237019e-11,
+            "eccentricity_vector_error": 1.5611843173381643e-08,
+            "pole_separation_arcsec": 5.903456034373373e-05,
+            "position_residual_km": [
+              300.10086793580507,
+              55.51123105044099,
+              -0.03974480545696917
+            ]
+          },
+          "Mars": {
+            "position_error_km": 184.5100421259698,
+            "velocity_error_m_s": 0.018339653168843593,
+            "da_au": -2.5366173606045095e-08,
+            "eccentricity_vector_error": 4.497810528979374e-08,
+            "pole_separation_arcsec": 0.00012011478557140702,
+            "position_residual_km": [
+              164.49653776685744,
+              83.54033189975047,
+              -2.4202591025603346
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 19.33301876873203,
+            "velocity_error_m_s": 0.0003395885618518929,
+            "da_au": -1.356939360874776e-08,
+            "eccentricity_vector_error": 8.966700506300233e-09,
+            "pole_separation_arcsec": 2.0950942205816776e-05,
+            "position_residual_km": [
+              -10.805540396991738,
+              16.030035001514303,
+              0.20949771204234918
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 1.8792768596847254,
+            "velocity_error_m_s": 3.7329571675507566e-05,
+            "da_au": -7.325393625023935e-10,
+            "eccentricity_vector_error": 3.974365905965966e-09,
+            "pole_separation_arcsec": 2.227742276105499e-05,
+            "position_residual_km": [
+              -1.7716255861780859,
+              0.6266800017123166,
+              0.017218397123037923
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 2.145301593972101,
+            "velocity_error_m_s": 1.563202581628476e-05,
+            "da_au": 4.489564275900193e-10,
+            "eccentricity_vector_error": 2.574085102362832e-09,
+            "pole_separation_arcsec": 1.8470866766268003e-05,
+            "position_residual_km": [
+              -0.07103102541106522,
+              2.136465046927352,
+              -0.1810818206943929
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.743785911687864,
+            "velocity_error_m_s": 2.3145509286600854e-05,
+            "da_au": 1.7546849306881995e-08,
+            "eccentricity_vector_error": 4.5134933264389875e-09,
+            "pole_separation_arcsec": 2.9802316394830474e-05,
+            "position_residual_km": [
+              -0.3047784152855037,
+              2.7239554257441845,
+              -0.12465185643093124
+            ]
+          }
+        },
+        "-10": {
+          "Mercury": {
+            "position_error_km": 1793.9709634715055,
+            "velocity_error_m_s": 1.6848797899843106,
+            "da_au": 6.069009911291445e-08,
+            "eccentricity_vector_error": 4.2555854908083905e-06,
+            "pole_separation_arcsec": 0.00016478064785057565,
+            "position_residual_km": [
+              1590.788631497228,
+              -801.8551613889175,
+              -211.54585278849436
+            ]
+          },
+          "Venus": {
+            "position_error_km": 919.0117577464758,
+            "velocity_error_m_s": 0.2996400272135716,
+            "da_au": -9.43050082469199e-11,
+            "eccentricity_vector_error": 3.126706243685888e-08,
+            "pole_separation_arcsec": 4.0901086389619234e-05,
+            "position_residual_km": [
+              917.4749000648009,
+              -3.186756354337525,
+              -53.03077607662305
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 610.2418638953732,
+            "velocity_error_m_s": 0.12265281581774265,
+            "da_au": 8.827760744622992e-11,
+            "eccentricity_vector_error": 3.102710274517926e-08,
+            "pole_separation_arcsec": 0.00012048178286308004,
+            "position_residual_km": [
+              600.0177655986729,
+              111.23761849253091,
+              -0.07515707181681243
+            ]
+          },
+          "Mars": {
+            "position_error_km": 384.2499430789091,
+            "velocity_error_m_s": 0.040739579575310984,
+            "da_au": -1.686248851662242e-08,
+            "eccentricity_vector_error": 4.2422344761658437e-08,
+            "pole_separation_arcsec": 0.0001945652809203215,
+            "position_residual_km": [
+              -321.97605307809,
+              209.34433003305233,
+              12.425436950560691
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 58.80007873864908,
+            "velocity_error_m_s": 0.0009275781993566062,
+            "da_au": -1.9360640202137347e-08,
+            "eccentricity_vector_error": 5.654489079280032e-09,
+            "pole_separation_arcsec": 1.8919397797916558e-05,
+            "position_residual_km": [
+              58.777923799242544,
+              -0.8334526039246161,
+              -1.3821325112955123
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 10.766302174613154,
+            "velocity_error_m_s": 9.662324325365691e-05,
+            "da_au": -8.495545600339938e-09,
+            "eccentricity_vector_error": 5.696665734811907e-09,
+            "pole_separation_arcsec": 1.5263885239209786e-05,
+            "position_residual_km": [
+              -9.62084002878523,
+              4.823569089003695,
+              0.2930544304592634
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 5.734435703942449,
+            "velocity_error_m_s": 3.0512892972444397e-05,
+            "da_au": -4.834802069808575e-08,
+            "eccentricity_vector_error": 4.564865418891124e-09,
+            "pole_separation_arcsec": 8.826013408872423e-05,
+            "position_residual_km": [
+              -0.3096013824752176,
+              5.701469630259183,
+              -0.5302300273009529
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 7.909990204660707,
+            "velocity_error_m_s": 4.3498492775996694e-05,
+            "da_au": -4.730659597385056e-08,
+            "eccentricity_vector_error": 8.007047529472138e-09,
+            "pole_separation_arcsec": 5.299254699778526e-05,
+            "position_residual_km": [
+              -1.3800430623497586,
+              7.7868234622657635,
+              -0.16972492862293312
+            ]
+          }
+        },
+        "-25": {
+          "Mercury": {
+            "position_error_km": 1829.837565702499,
+            "velocity_error_m_s": 1.6207178160238844,
+            "da_au": 7.73882607996157e-09,
+            "eccentricity_vector_error": 1.0677524212594417e-05,
+            "pole_separation_arcsec": 0.0003972214932582846,
+            "position_residual_km": [
+              -824.8256486863098,
+              -1632.3822926021421,
+              -57.41268957495408
+            ]
+          },
+          "Venus": {
+            "position_error_km": 2273.0412628103113,
+            "velocity_error_m_s": 0.7320772437913623,
+            "da_au": -1.674931637829502e-09,
+            "eccentricity_vector_error": 7.623009519743825e-08,
+            "pole_separation_arcsec": 9.68738395445288e-05,
+            "position_residual_km": [
+              -1678.1494979917115,
+              -1531.2528566053556,
+              76.12840446507535
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 1525.5869413314872,
+            "velocity_error_m_s": 0.30662413188526905,
+            "da_au": -2.4297486245217215e-10,
+            "eccentricity_vector_error": 7.787528400894498e-08,
+            "pole_separation_arcsec": 0.00027082415386528013,
+            "position_residual_km": [
+              1499.5594031649164,
+              280.60129921966546,
+              -0.15105322980653943
+            ]
+          },
+          "Mars": {
+            "position_error_km": 1006.515884418764,
+            "velocity_error_m_s": 0.1068348304323969,
+            "da_au": -1.4196111841613401e-08,
+            "eccentricity_vector_error": 1.2365372715947245e-07,
+            "pole_separation_arcsec": 0.0004480692152168772,
+            "position_residual_km": [
+              -922.7147816555846,
+              400.85512960858483,
+              31.41372897409558
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 134.01750101419393,
+            "velocity_error_m_s": 0.0023584313011159896,
+            "da_au": -1.894653411937952e-08,
+            "eccentricity_vector_error": 2.3681150504586724e-09,
+            "pole_separation_arcsec": 0.00011841703561455104,
+            "position_residual_km": [
+              -12.978421413906458,
+              -133.38365280942438,
+              1.025825963531865
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 70.75143688643236,
+            "velocity_error_m_s": 0.00045491886885160265,
+            "da_au": -5.166645777876511e-09,
+            "eccentricity_vector_error": 6.520706195760945e-09,
+            "pole_separation_arcsec": 0.00010872639429388522,
+            "position_residual_km": [
+              69.60205218828507,
+              12.154269017661058,
+              -3.686990279399404
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 37.053189764742484,
+            "velocity_error_m_s": 0.00014477260237785852,
+            "da_au": -2.0887102536448765e-07,
+            "eccentricity_vector_error": 1.2555768165232451e-08,
+            "pole_separation_arcsec": 0.0005848706923621055,
+            "position_residual_km": [
+              15.205245229795837,
+              33.49260944588319,
+              -4.470402862083539
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 41.86840616170794,
+            "velocity_error_m_s": 0.00012021548771054933,
+            "da_au": -7.350341846290576e-08,
+            "eccentricity_vector_error": 1.7841097072625692e-08,
+            "pole_separation_arcsec": 0.0002742892851961606,
+            "position_residual_km": [
+              -4.657501221740113,
+              41.59682782346977,
+              0.9874370439896362
+            ]
+          }
+        },
+        "-100": {
+          "Mercury": {
+            "position_error_km": 8384.720164231665,
+            "velocity_error_m_s": 7.159571700740015,
+            "da_au": 1.0558056318110687e-08,
+            "eccentricity_vector_error": 4.2916045227330196e-05,
+            "pole_separation_arcsec": 0.001766331945942289,
+            "position_residual_km": [
+              1079.8501694851157,
+              8294.827580469484,
+              577.3138264573403
+            ]
+          },
+          "Venus": {
+            "position_error_km": 9085.978843610244,
+            "velocity_error_m_s": 2.931869506746422,
+            "da_au": -1.4041853235724489e-09,
+            "eccentricity_vector_error": 2.388821329241141e-07,
+            "pole_separation_arcsec": 0.0003948770868778636,
+            "position_residual_km": [
+              -2503.556431307413,
+              -8734.210719556702,
+              27.92576181656366
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 6102.693782475968,
+            "velocity_error_m_s": 1.2265971218203415,
+            "da_au": 8.428369113744338e-11,
+            "eccentricity_vector_error": 3.132077289407256e-07,
+            "pole_separation_arcsec": 0.0010467983964301169,
+            "position_residual_km": [
+              5988.974954855454,
+              1172.6253976597504,
+              -0.2637200468086484
+            ]
+          },
+          "Mars": {
+            "position_error_km": 4501.199109967972,
+            "velocity_error_m_s": 0.5015158134891026,
+            "da_au": -1.2711460772862893e-09,
+            "eccentricity_vector_error": 5.967589169960886e-07,
+            "pole_separation_arcsec": 0.0021853323274949724,
+            "position_residual_km": [
+              -4159.858635047179,
+              -1718.0067022957787,
+              69.44447326221423
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 474.5544256088879,
+            "velocity_error_m_s": 0.007880869385037648,
+            "da_au": -2.4125112574324703e-08,
+            "eccentricity_vector_error": 1.4227447725911224e-08,
+            "pole_separation_arcsec": 0.0004181541722426158,
+            "position_residual_km": [
+              -401.34957356538035,
+              253.05738018661282,
+              9.076618145378369
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 191.99239793492308,
+            "velocity_error_m_s": 0.0013100072599315266,
+            "da_au": -3.8599663909621995e-08,
+            "eccentricity_vector_error": 8.871384626012922e-09,
+            "pole_separation_arcsec": 0.00010647657596699522,
+            "position_residual_km": [
+              -190.99538714322995,
+              17.821460948411932,
+              8.014891419962908
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 516.7868750595188,
+            "velocity_error_m_s": 0.0013249025928113924,
+            "da_au": -2.579325872886784e-07,
+            "eccentricity_vector_error": 2.8130898164799137e-08,
+            "pole_separation_arcsec": 0.0013797776251449963,
+            "position_residual_km": [
+              -487.9297007003929,
+              168.66300348583468,
+              23.36819769141341
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 856.5147536213397,
+            "velocity_error_m_s": 0.0011183045606074063,
+            "da_au": -1.0238490624203678e-06,
+            "eccentricity_vector_error": 3.1083870022441794e-08,
+            "pole_separation_arcsec": 0.0009721996531217074,
+            "position_residual_km": [
+              799.0510881186613,
+              -308.3136831207901,
+              8.806505998443162
+            ]
+          }
+        },
+        "1": {
+          "Mercury": {
+            "position_error_km": 57.65227064732895,
+            "velocity_error_m_s": 0.05730712483785709,
+            "da_au": 4.008173293268413e-09,
+            "eccentricity_vector_error": 4.587509647795068e-07,
+            "pole_separation_arcsec": 1.7741620335294968e-05,
+            "position_residual_km": [
+              37.2728825752632,
+              43.982820028405094,
+              0.16756393536612169
+            ]
+          },
+          "Venus": {
+            "position_error_km": 98.8036876145929,
+            "velocity_error_m_s": 0.030972737622138258,
+            "da_au": -5.222899890355848e-10,
+            "eccentricity_vector_error": 7.899235122385739e-08,
+            "pole_separation_arcsec": 5.119610671322201e-06,
+            "position_residual_km": [
+              -77.08176616269176,
+              61.58382766380944,
+              5.291708774714043
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 61.05587340515839,
+            "velocity_error_m_s": 0.012272682047242604,
+            "da_au": -2.9891200625797865e-11,
+            "eccentricity_vector_error": 3.0704669628168914e-09,
+            "pole_separation_arcsec": 1.0563704300751451e-05,
+            "position_residual_km": [
+              -60.04932097133303,
+              -11.040773468302925,
+              0.00702639084581318
+            ]
+          },
+          "Mars": {
+            "position_error_km": 39.72581108575612,
+            "velocity_error_m_s": 0.003866531816575263,
+            "da_au": -2.3596262499481213e-08,
+            "eccentricity_vector_error": 4.260706941427292e-08,
+            "pole_separation_arcsec": 1.0887844231270593e-05,
+            "position_residual_km": [
+              16.363230005713163,
+              -36.180775593566764,
+              -1.1559617853872632
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.8918415085469308,
+            "velocity_error_m_s": 5.803406639526596e-05,
+            "da_au": 1.7401458052290764e-10,
+            "eccentricity_vector_error": 3.985212526397969e-09,
+            "pole_separation_arcsec": 1.7614489745400075e-05,
+            "position_residual_km": [
+              -0.6473223903069245,
+              -0.612615754511159,
+              0.032510562888363924
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.3672784811079749,
+            "velocity_error_m_s": 2.25159389307987e-05,
+            "da_au": 8.868896728131404e-09,
+            "eccentricity_vector_error": 2.35373229732383e-09,
+            "pole_separation_arcsec": 1.8133495837063117e-05,
+            "position_residual_km": [
+              -0.31155755516694217,
+              -0.19270556474953365,
+              0.02626666743121679
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.2799657407080897,
+            "velocity_error_m_s": 1.6188886770236927e-05,
+            "da_au": -8.710420118518414e-08,
+            "eccentricity_vector_error": 4.699493922230809e-09,
+            "pole_separation_arcsec": 3.98902049353208e-05,
+            "position_residual_km": [
+              -0.25911697989428006,
+              -0.10414505295917013,
+              0.01982459696508971
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.2801298163661776,
+            "velocity_error_m_s": 1.5767644702360873e-05,
+            "da_au": -1.7366238225235975e-07,
+            "eccentricity_vector_error": 5.7937666714503266e-09,
+            "pole_separation_arcsec": 3.679046965024138e-05,
+            "position_residual_km": [
+              -0.26802615233955185,
+              -0.07878423233295422,
+              0.02068188615941098
+            ]
+          }
+        },
+        "5": {
+          "Mercury": {
+            "position_error_km": 495.5483365148098,
+            "velocity_error_m_s": 0.4095971922559674,
+            "da_au": 1.5973474598585113e-08,
+            "eccentricity_vector_error": 2.089487539826618e-06,
+            "pole_separation_arcsec": 9.134044564914586e-05,
+            "position_residual_km": [
+              -149.58934317487058,
+              -471.78014310520757,
+              -24.792716727617766
+            ]
+          },
+          "Venus": {
+            "position_error_km": 452.2597630022088,
+            "velocity_error_m_s": 0.1473581468274139,
+            "da_au": -7.22316428891645e-10,
+            "eccentricity_vector_error": 3.148415148649997e-08,
+            "pole_separation_arcsec": 2.113393928019734e-05,
+            "position_residual_km": [
+              336.6820761692602,
+              -301.0468422819062,
+              -23.555712030495314
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 305.1342735532387,
+            "velocity_error_m_s": 0.061328871585826894,
+            "da_au": 1.795186221897893e-11,
+            "eccentricity_vector_error": 1.5542633467511475e-08,
+            "pole_separation_arcsec": 3.560749340910868e-05,
+            "position_residual_km": [
+              -300.1102303721312,
+              -55.14321278415462,
+              0.02463108785804671
+            ]
+          },
+          "Mars": {
+            "position_error_km": 202.48164664316425,
+            "velocity_error_m_s": 0.020610617845544354,
+            "da_au": -1.8547774427446484e-08,
+            "eccentricity_vector_error": 6.518587578078268e-08,
+            "pole_separation_arcsec": 0.00019435477507336282,
+            "position_residual_km": [
+              160.3429857772116,
+              -123.46759632614562,
+              -6.68556630511664
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 23.521505867589575,
+            "velocity_error_m_s": 0.00040262809066623644,
+            "da_au": -2.9410344382085896e-08,
+            "eccentricity_vector_error": 8.535265445208862e-09,
+            "pole_separation_arcsec": 3.215096102732882e-05,
+            "position_residual_km": [
+              12.995696853609813,
+              -19.60450498265603,
+              -0.19101296589931793
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 5.335081735827736,
+            "velocity_error_m_s": 5.78804775527327e-05,
+            "da_au": -1.8780101029847174e-08,
+            "eccentricity_vector_error": 3.4807776363880657e-09,
+            "pole_separation_arcsec": 1.5876119045712455e-05,
+            "position_residual_km": [
+              -1.163474050935591,
+              -5.201101316938905,
+              0.2407703297721787
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 1.72474968076446,
+            "velocity_error_m_s": 7.1625727963595e-06,
+            "da_au": -1.9117187832762284e-08,
+            "eccentricity_vector_error": 1.8114534223540354e-09,
+            "pole_separation_arcsec": 8.329983562111831e-06,
+            "position_residual_km": [
+              -0.6554159759276096,
+              -1.591516591023815,
+              0.11075333083885859
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 1.290147009041889,
+            "velocity_error_m_s": 1.241249366634257e-05,
+            "da_au": -1.6352956322407408e-08,
+            "eccentricity_vector_error": 2.614077844061009e-09,
+            "pole_separation_arcsec": 8.98819874330066e-06,
+            "position_residual_km": [
+              -0.8742729354256727,
+              -0.9420497185840148,
+              0.11255428484819141
+            ]
+          }
+        },
+        "10": {
+          "Mercury": {
+            "position_error_km": 1822.577070507408,
+            "velocity_error_m_s": 1.72771381101594,
+            "da_au": 6.29537536545044e-08,
+            "eccentricity_vector_error": 4.288541157477596e-06,
+            "pole_separation_arcsec": 0.00018656489958488479,
+            "position_residual_km": [
+              -1785.707237430492,
+              311.75100387136666,
+              189.33608138155265
+            ]
+          },
+          "Venus": {
+            "position_error_km": 900.104232509259,
+            "velocity_error_m_s": 0.2919883952884086,
+            "da_au": -1.2896002044016086e-09,
+            "eccentricity_vector_error": 6.847772786485054e-08,
+            "pole_separation_arcsec": 3.887178391359353e-05,
+            "position_residual_km": [
+              896.2459254489776,
+              65.92468046486111,
+              -50.84099726395549
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 610.2575670997635,
+            "velocity_error_m_s": 0.12265471564733292,
+            "da_au": 7.065326101951541e-11,
+            "eccentricity_vector_error": 3.105295551912955e-08,
+            "pole_separation_arcsec": 9.761155821338522e-05,
+            "position_residual_km": [
+              -600.2806116926195,
+              -109.89759704929688,
+              0.05992701610594962
+            ]
+          },
+          "Mars": {
+            "position_error_km": 342.6144617482936,
+            "velocity_error_m_s": 0.0357625493812443,
+            "da_au": -2.1955875117996015e-08,
+            "eccentricity_vector_error": 7.319301694977473e-08,
+            "pole_separation_arcsec": 0.00024655284546716447,
+            "position_residual_km": [
+              -315.85593392483764,
+              -132.63505528309187,
+              5.25742461597848
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 67.83726881373677,
+            "velocity_error_m_s": 0.0011087312374911183,
+            "da_au": -4.0249137356340725e-09,
+            "eccentricity_vector_error": 6.884531117763832e-09,
+            "pole_separation_arcsec": 4.946101658377532e-05,
+            "position_residual_km": [
+              24.423816232097867,
+              63.28053793128739,
+              -0.9725018739275049
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 20.27589411450175,
+            "velocity_error_m_s": 0.00014538642834517973,
+            "da_au": -3.7507405181713693e-08,
+            "eccentricity_vector_error": 3.668230151543568e-09,
+            "pole_separation_arcsec": 1.893269805497109e-05,
+            "position_residual_km": [
+              8.702962014338752,
+              -18.312857300096404,
+              0.09793786688130542
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 3.4739560938926095,
+            "velocity_error_m_s": 2.0693964264578178e-05,
+            "da_au": -1.8203596852117698e-08,
+            "eccentricity_vector_error": 4.00824284620808e-09,
+            "pole_separation_arcsec": 1.2338156948357039e-05,
+            "position_residual_km": [
+              -2.1688586555021487,
+              -2.7085400607940726,
+              0.16802920526102075
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.973170890754123,
+            "velocity_error_m_s": 3.195602838704176e-05,
+            "da_au": -9.947314083547099e-10,
+            "eccentricity_vector_error": 6.271441212715683e-09,
+            "pole_separation_arcsec": 2.47741242642761e-05,
+            "position_residual_km": [
+              -2.971497337530991,
+              -0.04235936008236045,
+              0.09030173468605904
+            ]
+          }
+        },
+        "25": {
+          "Mercury": {
+            "position_error_km": 2081.774644491806,
+            "velocity_error_m_s": 1.7783859023204762,
+            "da_au": 1.0712000342305572e-08,
+            "eccentricity_vector_error": 1.067460805253857e-05,
+            "pole_separation_arcsec": 0.0004957147194785334,
+            "position_residual_km": [
+              -241.62994618274098,
+              -2062.523864633906,
+              -146.27353613120945
+            ]
+          },
+          "Venus": {
+            "position_error_km": 2309.3151452397406,
+            "velocity_error_m_s": 0.7467118417986089,
+            "da_au": -2.501856499748101e-10,
+            "eccentricity_vector_error": 1.4476950084835795e-07,
+            "pole_separation_arcsec": 9.266269249455466e-05,
+            "position_residual_km": [
+              -1801.89901565744,
+              1439.0207934444131,
+              123.75594305327449
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 1525.881332263403,
+            "velocity_error_m_s": 0.3066640269218539,
+            "da_au": -2.5325652686092326e-10,
+            "eccentricity_vector_error": 7.822456665904317e-08,
+            "pole_separation_arcsec": 0.00024687158495609996,
+            "position_residual_km": [
+              -1501.3928555629602,
+              -272.27430931163155,
+              0.18412851790644394
+            ]
+          },
+          "Mars": {
+            "position_error_km": 894.1406383168444,
+            "velocity_error_m_s": 0.09245083444182946,
+            "da_au": -2.2795543674902774e-08,
+            "eccentricity_vector_error": 1.5852399487220055e-07,
+            "pole_separation_arcsec": 0.0006495160929256096,
+            "position_residual_km": [
+              -870.5361305819077,
+              -203.3137283516698,
+              17.828468943723514
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 131.1205041800683,
+            "velocity_error_m_s": 0.0022856845743514805,
+            "da_au": -8.970680198672198e-09,
+            "eccentricity_vector_error": 3.219595157213001e-09,
+            "pole_separation_arcsec": 0.00010774737795241574,
+            "position_residual_km": [
+              -126.82850194258158,
+              33.14479496564054,
+              2.922375424468322
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 65.42027133841549,
+            "velocity_error_m_s": 0.0004272377731001419,
+            "da_au": -4.172438572425108e-08,
+            "eccentricity_vector_error": 1.7357655341216107e-09,
+            "pole_separation_arcsec": 2.549594708505897e-05,
+            "position_residual_km": [
+              4.362758181632778,
+              65.25879009598695,
+              -1.4382483264092405
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 25.27762825721906,
+            "velocity_error_m_s": 0.00010359399853517154,
+            "da_au": -1.099967938955615e-07,
+            "eccentricity_vector_error": 1.0742453088825617e-08,
+            "pole_separation_arcsec": 1.5471985712610048e-05,
+            "position_residual_km": [
+              -22.0853577696146,
+              -12.29122249808744,
+              0.34829872350126156
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 26.581707141991213,
+            "velocity_error_m_s": 8.728681018422395e-05,
+            "da_au": -1.1073859340626768e-07,
+            "eccentricity_vector_error": 1.3469113061952317e-08,
+            "pole_separation_arcsec": 0.00020848059317410416,
+            "position_residual_km": [
+              -24.308595966467887,
+              10.694696972259466,
+              -1.141390990481367
+            ]
+          }
+        },
+        "100": {
+          "Mercury": {
+            "position_error_km": 7374.448310174712,
+            "velocity_error_m_s": 6.523482474802581,
+            "da_au": 7.617574071527855e-09,
+            "eccentricity_vector_error": 4.29183889911786e-05,
+            "pole_separation_arcsec": 0.003005639487899427,
+            "position_residual_km": [
+              3237.6842982074795,
+              6621.172772395567,
+              244.8660504582173
+            ]
+          },
+          "Venus": {
+            "position_error_km": 9147.096306061494,
+            "velocity_error_m_s": 2.956222520488693,
+            "da_au": -1.035234120649875e-09,
+            "eccentricity_vector_error": 3.525438609756109e-07,
+            "pole_separation_arcsec": 0.00038706691976492534,
+            "position_residual_km": [
+              -3071.176328137444,
+              8610.979861531745,
+              297.1070819532546
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 6103.743609462987,
+            "velocity_error_m_s": 1.2267017682894477,
+            "da_au": 2.4443658208639363e-10,
+            "eccentricity_vector_error": 3.1194067953534663e-07,
+            "pole_separation_arcsec": 0.001036744165557124,
+            "position_residual_km": [
+              -6014.5766250008155,
+              -1039.4965059328933,
+              1.0422127174506415
+            ]
+          },
+          "Mars": {
+            "position_error_km": 4086.5185700444313,
+            "velocity_error_m_s": 0.4355537395226572,
+            "da_au": -1.4618817933964579e-08,
+            "eccentricity_vector_error": 6.144571954489997e-07,
+            "pole_separation_arcsec": 0.0022213104044569868,
+            "position_residual_km": [
+              -3508.053215537481,
+              2091.896571623703,
+              131.01676955307042
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 464.6074684891957,
+            "velocity_error_m_s": 0.007685728690736883,
+            "da_au": -7.333290419353489e-09,
+            "eccentricity_vector_error": 2.0208638162383233e-08,
+            "pole_separation_arcsec": 0.00042037564367373287,
+            "position_residual_km": [
+              83.74159778780945,
+              -456.9982464750727,
+              0.21747319942525117
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 220.37054882796264,
+            "velocity_error_m_s": 0.001497405220430964,
+            "da_au": -4.1899319569438376e-09,
+            "eccentricity_vector_error": 3.89755876742904e-09,
+            "pole_separation_arcsec": 3.648013332153577e-05,
+            "position_residual_km": [
+              62.65378498416447,
+              -211.27362562948844,
+              1.0663635713602568
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 311.5592353917175,
+            "velocity_error_m_s": 0.0007435832465854747,
+            "da_au": -2.1824239482270968e-07,
+            "eccentricity_vector_error": 1.1867028688034262e-08,
+            "pole_separation_arcsec": 0.00014395574856019002,
+            "position_residual_km": [
+              -112.28130114836564,
+              290.62083343494413,
+              1.2640189397896007
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 696.8967449795155,
+            "velocity_error_m_s": 0.0008384002900481498,
+            "da_au": -8.144837693180307e-08,
+            "eccentricity_vector_error": 3.6227948517675953e-08,
+            "pole_separation_arcsec": 0.001048019331174346,
+            "position_residual_km": [
+              -18.965557496131215,
+              -696.6150503644002,
+              -5.731701118261653
+            ]
+          }
+        }
+      },
+      "seconds": 1.3252055840566754
+    },
+    "ias15-moon-gr": {
+      "samples": {
+        "-1": {
+          "Mercury": {
+            "position_error_km": 0.07316744990125927,
+            "velocity_error_m_s": 4.650207903757122e-05,
+            "da_au": -1.7286172493413687e-13,
+            "eccentricity_vector_error": 2.577609238883562e-10,
+            "pole_separation_arcsec": 1.802783997320522e-05,
+            "position_residual_km": [
+              0.04301875869169011,
+              -0.05813700230228215,
+              -0.01108833120825046
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.03505168689241449,
+            "velocity_error_m_s": 9.05133421341512e-06,
+            "da_au": -8.515410598874951e-13,
+            "eccentricity_vector_error": 6.281279614045863e-11,
+            "pole_separation_arcsec": 4.752129264256467e-06,
+            "position_residual_km": [
+              -0.02404091062465333,
+              -0.025288788694105124,
+              0.0033365456277703186
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 0.09794978395509596,
+            "velocity_error_m_s": 1.7285658729502838e-05,
+            "da_au": -6.239198047097716e-11,
+            "eccentricity_vector_error": 1.2257322044164095e-10,
+            "pole_separation_arcsec": 8.942995897391624e-06,
+            "position_residual_km": [
+              0.09541868417098327,
+              0.021351480434482983,
+              -0.005792164637163475
+            ]
+          },
+          "Mars": {
+            "position_error_km": 0.1751781575581945,
+            "velocity_error_m_s": 8.579005589413373e-06,
+            "da_au": 3.9446157451550334e-10,
+            "eccentricity_vector_error": 4.3031838882959246e-10,
+            "pole_separation_arcsec": 6.647690143270957e-06,
+            "position_residual_km": [
+              0.04046321123261156,
+              0.17035694779023264,
+              -0.0053503048347383845
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.201447017976862,
+            "velocity_error_m_s": 1.2265977404485235e-05,
+            "da_au": -1.1496816831879642e-08,
+            "eccentricity_vector_error": 2.014919976971287e-09,
+            "pole_separation_arcsec": 7.147894256310035e-06,
+            "position_residual_km": [
+              -0.09519708259058478,
+              0.17738998486931412,
+              0.007156101318179118
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.2514806000206506,
+            "velocity_error_m_s": 1.5007491937082174e-05,
+            "da_au": -3.1728220051263634e-08,
+            "eccentricity_vector_error": 3.1602831919513146e-09,
+            "pole_separation_arcsec": 2.7016429835437747e-07,
+            "position_residual_km": [
+              -0.18621873798895058,
+              0.16896721481366572,
+              0.0038928301608919798
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.2708024177415464,
+            "velocity_error_m_s": 1.606302503296405e-05,
+            "da_au": -9.89165727105501e-09,
+            "eccentricity_vector_error": 2.39772144275606e-09,
+            "pole_separation_arcsec": 7.841774607856676e-06,
+            "position_residual_km": [
+              -0.2120128463820345,
+              0.16846988389941034,
+              0.001549400714484167
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.30184796532792474,
+            "velocity_error_m_s": 1.8166607132779305e-05,
+            "da_au": 7.2367853931609716e-09,
+            "eccentricity_vector_error": 3.3433355959532753e-09,
+            "pole_separation_arcsec": 3.157388077460054e-06,
+            "position_residual_km": [
+              -0.22758569502600687,
+              0.1982621714377945,
+              0.003009479840106943
+            ]
+          }
+        },
+        "-5": {
+          "Mercury": {
+            "position_error_km": 0.3632763794035132,
+            "velocity_error_m_s": 0.0002583161841731548,
+            "da_au": -7.1813666124853626e-12,
+            "eccentricity_vector_error": 1.3772657071847744e-09,
+            "pole_separation_arcsec": 8.87707402810692e-05,
+            "position_residual_km": [
+              0.25719325229810047,
+              0.2554868744551069,
+              0.023405464874925012
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.10079500242837759,
+            "velocity_error_m_s": 3.279404278093445e-05,
+            "da_au": -1.1919687459283068e-11,
+            "eccentricity_vector_error": 6.543963185341677e-12,
+            "pole_separation_arcsec": 1.9846098219418018e-05,
+            "position_residual_km": [
+              0.07063180208799694,
+              0.07076523638418741,
+              -0.012769587613887677
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 0.5377833294642268,
+            "velocity_error_m_s": 0.00010776091653938371,
+            "da_au": -7.987099870376824e-11,
+            "eccentricity_vector_error": 1.9264764476141129e-10,
+            "pole_separation_arcsec": 5.88595930984558e-05,
+            "position_residual_km": [
+              0.5240420761738319,
+              0.11370895696905794,
+              -0.040756409975092375
+            ]
+          },
+          "Mars": {
+            "position_error_km": 0.3453197551407948,
+            "velocity_error_m_s": 9.280504035759212e-05,
+            "da_au": -2.044474811668806e-09,
+            "eccentricity_vector_error": 3.4833483747288054e-09,
+            "pole_separation_arcsec": 0.00011994098345678861,
+            "position_residual_km": [
+              0.10439680763450686,
+              0.3061128578996088,
+              -0.12100395892183104
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 3.5056553586033767,
+            "velocity_error_m_s": 6.545306675603927e-05,
+            "da_au": -1.935849702761061e-09,
+            "eccentricity_vector_error": 1.9221326437885034e-09,
+            "pole_separation_arcsec": 2.105296848881865e-05,
+            "position_residual_km": [
+              2.3651672452054266,
+              -2.587572753121074,
+              -0.008404928159621185
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 1.919464927115723,
+            "velocity_error_m_s": 5.77347939935819e-06,
+            "da_au": 7.166706339489792e-09,
+            "eccentricity_vector_error": 7.047130429343605e-10,
+            "pole_separation_arcsec": 2.231210094325243e-05,
+            "position_residual_km": [
+              1.1664744458167713,
+              1.5199992628753265,
+              -0.11526150503220133
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 1.9168531247101803,
+            "velocity_error_m_s": 1.2130728188324864e-05,
+            "da_au": 7.878107055603323e-10,
+            "eccentricity_vector_error": 2.0879760262130687e-09,
+            "pole_separation_arcsec": 1.8253155444442247e-05,
+            "position_residual_km": [
+              0.1326979328651273,
+              1.9033256683442932,
+              -0.18457670640212034
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.6506983761980414,
+            "velocity_error_m_s": 2.2331003917773668e-05,
+            "da_au": 2.1331270971813865e-08,
+            "eccentricity_vector_error": 4.388229963066781e-09,
+            "pole_separation_arcsec": 3.0070156816978326e-05,
+            "position_residual_km": [
+              -0.2533424670613815,
+              2.635632750538517,
+              -0.12433615826040739
+            ]
+          }
+        },
+        "-10": {
+          "Mercury": {
+            "position_error_km": 0.4959480043158765,
+            "velocity_error_m_s": 0.0006500431438475758,
+            "da_au": -2.212890981567739e-11,
+            "eccentricity_vector_error": 2.7134673977208384e-09,
+            "pole_separation_arcsec": 0.00017678153327949867,
+            "position_residual_km": [
+              -0.4144648364506401,
+              0.26539301733819626,
+              0.06123617132849453
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.20384460202607813,
+            "velocity_error_m_s": 6.667025438770542e-05,
+            "da_au": -1.7266521545877822e-11,
+            "eccentricity_vector_error": 1.8135574846217185e-11,
+            "pole_separation_arcsec": 4.0310743292227564e-05,
+            "position_residual_km": [
+              0.2014545272087827,
+              -0.002984218007333017,
+              -0.03098047264230658
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 0.9752868043018672,
+            "velocity_error_m_s": 0.00019507630678140003,
+            "da_au": -7.690337255894519e-11,
+            "eccentricity_vector_error": 1.3022967668652614e-10,
+            "pole_separation_arcsec": 0.00012151788481203021,
+            "position_residual_km": [
+              0.9546288407398763,
+              0.18250227561387475,
+              -0.08100028684360383
+            ]
+          },
+          "Mars": {
+            "position_error_km": 6.553787368887451,
+            "velocity_error_m_s": 0.0006086237087904996,
+            "da_au": -4.276019538451692e-10,
+            "eccentricity_vector_error": 3.5308087750661366e-09,
+            "pole_separation_arcsec": 0.00019509586157978167,
+            "position_residual_km": [
+              -5.570678193463935,
+              3.436651253877618,
+              0.3303051629561511
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 6.530682819645299,
+            "velocity_error_m_s": 0.00010330552844621779,
+            "da_au": -1.3766400464021444e-08,
+            "eccentricity_vector_error": 1.5364408694209697e-09,
+            "pole_separation_arcsec": 1.8847502989898617e-05,
+            "position_residual_km": [
+              -6.3905812039758,
+              -1.3431200619673072,
+              0.07948877494608161
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 3.7290872057281534,
+            "velocity_error_m_s": 1.800472866052031e-05,
+            "da_au": 2.2766695195741704e-09,
+            "eccentricity_vector_error": 6.469604850930559e-10,
+            "pole_separation_arcsec": 1.648442738322442e-05,
+            "position_residual_km": [
+              3.6996180307909636,
+              0.4392482971414164,
+              -0.16117924069235626
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 4.724036759667125,
+            "velocity_error_m_s": 2.4726403972040132e-05,
+            "da_au": -5.2339927947286924e-08,
+            "eccentricity_vector_error": 4.087748821580363e-09,
+            "pole_separation_arcsec": 8.8119963659034e-05,
+            "position_residual_km": [
+              0.30533673334633754,
+              4.68297152691705,
+              -0.5413598286166481
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 7.605283753392546,
+            "velocity_error_m_s": 4.355486594924909e-05,
+            "da_au": -5.1833449532523446e-08,
+            "eccentricity_vector_error": 8.033027489906532e-09,
+            "pole_separation_arcsec": 5.52428083149292e-05,
+            "position_residual_km": [
+              -1.3006246434141486,
+              7.491416074156484,
+              -0.1655346200354706
+            ]
+          }
+        },
+        "-25": {
+          "Mercury": {
+            "position_error_km": 1.955139436924685,
+            "velocity_error_m_s": 0.0012818649967892923,
+            "da_au": -6.055489443212991e-12,
+            "eccentricity_vector_error": 6.778465255439389e-09,
+            "pole_separation_arcsec": 0.00044036168070124164,
+            "position_residual_km": [
+              1.627451556449075,
+              1.0816118777009294,
+              0.06393274001579904
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.4781259558765179,
+            "velocity_error_m_s": 0.00015310446291180027,
+            "da_au": -3.379407864656514e-12,
+            "eccentricity_vector_error": 4.832732082599154e-12,
+            "pole_separation_arcsec": 9.84821147272899e-05,
+            "position_residual_km": [
+              -0.3474716185431911,
+              -0.3220051914977161,
+              0.06465725510975677
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 2.423900412056497,
+            "velocity_error_m_s": 0.0004854292951467876,
+            "da_au": 1.0295653218861389e-11,
+            "eccentricity_vector_error": 1.670757793857549e-10,
+            "pole_separation_arcsec": 0.0002697688624943203,
+            "position_residual_km": [
+              2.3782411073183356,
+              0.4354805471005905,
+              -0.17210210959160738
+            ]
+          },
+          "Mars": {
+            "position_error_km": 19.988510637290158,
+            "velocity_error_m_s": 0.001944238224712518,
+            "da_au": -5.170273098542566e-10,
+            "eccentricity_vector_error": 7.353912237224382e-09,
+            "pole_separation_arcsec": 0.00044861973627211314,
+            "position_residual_km": [
+              -17.770957329565036,
+              9.10427693743896,
+              0.9196600101437278
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 8.417744953530853,
+            "velocity_error_m_s": 0.00015879121195564672,
+            "da_au": -1.852254705170253e-08,
+            "eccentricity_vector_error": 2.720202751921683e-09,
+            "pole_separation_arcsec": 0.00011696658046625426,
+            "position_residual_km": [
+              0.1255608422802413,
+              8.415485978068082,
+              0.1491989628634909
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 4.690103219680804,
+            "velocity_error_m_s": 2.885117297245043e-05,
+            "da_au": -3.03584712924021e-10,
+            "eccentricity_vector_error": 3.078405088711098e-09,
+            "pole_separation_arcsec": 0.00010893046156676718,
+            "position_residual_km": [
+              3.2759131516770337,
+              -3.2639008097146807,
+              -0.7825680406671012
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 28.71240493960457,
+            "velocity_error_m_s": 0.00011699635597964812,
+            "da_au": -2.3353752354182689e-07,
+            "eccentricity_vector_error": 1.2214077286805274e-08,
+            "pole_separation_arcsec": 0.0005877141871689354,
+            "position_residual_km": [
+              14.621397072464863,
+              24.29811733830282,
+              -4.496491841337286
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 39.81285153296127,
+            "velocity_error_m_s": 0.00011338845792766009,
+            "da_au": -1.1292729951151159e-07,
+            "eccentricity_vector_error": 1.6628068328613324e-08,
+            "pole_separation_arcsec": 0.0002703843980962879,
+            "position_residual_km": [
+              -4.193649194955497,
+              39.57820960843289,
+              1.0206751717445042
+            ]
+          }
+        },
+        "-100": {
+          "Mercury": {
+            "position_error_km": 8.471662509784915,
+            "velocity_error_m_s": 0.005990468787825387,
+            "da_au": -7.116585098998485e-12,
+            "eccentricity_vector_error": 2.6941190813235738e-08,
+            "pole_separation_arcsec": 0.001757075266597163,
+            "position_residual_km": [
+              2.899554652269908,
+              -7.861146676656988,
+              -1.2506084224408374
+            ]
+          },
+          "Venus": {
+            "position_error_km": 1.094309019147666,
+            "velocity_error_m_s": 0.00035456361229082683,
+            "da_au": 1.5764833882769835e-11,
+            "eccentricity_vector_error": 9.223476403549054e-11,
+            "pole_separation_arcsec": 0.00038920077465537866,
+            "position_residual_km": [
+              -0.2816663794284686,
+              -1.0492095910803574,
+              0.13166439941219651
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 9.002659949636069,
+            "velocity_error_m_s": 0.0017959561504018494,
+            "da_au": -8.283451702340017e-11,
+            "eccentricity_vector_error": 8.065490371863489e-10,
+            "pole_separation_arcsec": 0.0010502934529288167,
+            "position_residual_km": [
+              8.815613026179939,
+              1.7024179469018565,
+              -0.6592619172183071
+            ]
+          },
+          "Mars": {
+            "position_error_km": 29.057779472040977,
+            "velocity_error_m_s": 0.003084053948910819,
+            "da_au": -5.22173859707209e-10,
+            "eccentricity_vector_error": 1.1473540195805716e-08,
+            "pole_separation_arcsec": 0.002180804203557255,
+            "position_residual_km": [
+              -26.36193230221662,
+              -11.936870102722862,
+              2.629487647781434
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 35.523937468005855,
+            "velocity_error_m_s": 0.0005660213181479778,
+            "da_au": -1.4761540434449216e-08,
+            "eccentricity_vector_error": 5.074575804228894e-09,
+            "pole_separation_arcsec": 0.00042161261551917087,
+            "position_residual_km": [
+              29.17211555613369,
+              -20.26474116872915,
+              0.5273258715322041
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 3.320443665409612,
+            "velocity_error_m_s": 4.580827769368949e-05,
+            "da_au": -3.2283917761333214e-08,
+            "eccentricity_vector_error": 4.934979162860915e-09,
+            "pole_separation_arcsec": 0.00010881235065079615,
+            "position_residual_km": [
+              -2.9425312165591246,
+              -1.2443301853822084,
+              0.9047091048953662
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 464.3453013308993,
+            "velocity_error_m_s": 0.0011877429435254467,
+            "da_au": -2.8158573073255866e-07,
+            "eccentricity_vector_error": 2.9482003218243928e-08,
+            "pole_separation_arcsec": 0.0013831142206749381,
+            "position_residual_km": [
+              -440.58236599333566,
+              144.88019431871987,
+              22.659808868746154
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 816.9213953004958,
+            "velocity_error_m_s": 0.0010787256394871449,
+            "da_au": -1.0152752096814766e-06,
+            "eccentricity_vector_error": 3.102549287530285e-08,
+            "pole_separation_arcsec": 0.0009700573532585692,
+            "position_residual_km": [
+              760.4110612251801,
+              -298.4050416248654,
+              9.487634002568216
+            ]
+          }
+        },
+        "1": {
+          "Mercury": {
+            "position_error_km": 0.07381824920750592,
+            "velocity_error_m_s": 4.4638747353512255e-05,
+            "da_au": -1.3339329640871256e-12,
+            "eccentricity_vector_error": 2.573678189214515e-10,
+            "pole_separation_arcsec": 1.805616489663452e-05,
+            "position_residual_km": [
+              -0.06938563886682517,
+              -0.025194052669027887,
+              -0.00016353964111608248
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.03413997046802393,
+            "velocity_error_m_s": 9.919837845611046e-06,
+            "da_au": -1.069333510628212e-11,
+            "eccentricity_vector_error": 3.349462411280257e-11,
+            "pole_separation_arcsec": 5.1210188788284065e-06,
+            "position_residual_km": [
+              -0.026249726557167213,
+              0.021671081649518264,
+              0.0026179494592924184
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 0.12140558249095898,
+            "velocity_error_m_s": 2.5929518484575e-05,
+            "da_au": -2.336819626691522e-11,
+            "eccentricity_vector_error": 1.1485719532538793e-10,
+            "pole_separation_arcsec": 1.055371746481137e-05,
+            "position_residual_km": [
+              -0.12082082724292012,
+              -0.009649505249938316,
+              0.006966362948979117
+            ]
+          },
+          "Mars": {
+            "position_error_km": 0.07009573099246182,
+            "velocity_error_m_s": 3.5104952629042687e-06,
+            "da_au": 3.5290770306062313e-10,
+            "eccentricity_vector_error": 2.6613971303286384e-10,
+            "pole_separation_arcsec": 1.0935855432074898e-05,
+            "position_residual_km": [
+              -0.05407144996523471,
+              -0.04438179422097265,
+              0.004466110584382128
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.18977898938887175,
+            "velocity_error_m_s": 1.0806527820668157e-05,
+            "da_au": 2.608762983413726e-09,
+            "eccentricity_vector_error": 8.467499378652785e-10,
+            "pole_separation_arcsec": 1.7595028713637994e-05,
+            "position_residual_km": [
+              -0.1793447956476347,
+              -0.058836917835380385,
+              0.019741483915915237
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 0.25860352459253416,
+            "velocity_error_m_s": 1.5155678793136542e-05,
+            "da_au": 7.655929223915336e-09,
+            "eccentricity_vector_error": 1.6199602932378483e-09,
+            "pole_separation_arcsec": 1.8138218888604522e-05,
+            "position_residual_km": [
+              -0.2338026636282002,
+              -0.1083550262474902,
+              0.021709115572629566
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 0.2739868658218976,
+            "velocity_error_m_s": 1.5902642772683547e-05,
+            "da_au": -8.612355273385219e-08,
+            "eccentricity_vector_error": 4.64122993414085e-09,
+            "pole_separation_arcsec": 3.9773612128491186e-05,
+            "position_residual_km": [
+              -0.2497406379340411,
+              -0.11095887180631009,
+              0.019660752139110234
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 0.27825971317850196,
+            "velocity_error_m_s": 1.5629695024435562e-05,
+            "da_au": -1.722594369368835e-07,
+            "eccentricity_vector_error": 5.7457010544221676e-09,
+            "pole_separation_arcsec": 3.6787949948910744e-05,
+            "position_residual_km": [
+              -0.2654043693846795,
+              -0.08100474909465233,
+              0.020669284308249103
+            ]
+          }
+        },
+        "5": {
+          "Mercury": {
+            "position_error_km": 0.34213723981799277,
+            "velocity_error_m_s": 0.0002614951091321664,
+            "da_au": -1.2478351685274447e-11,
+            "eccentricity_vector_error": 1.39457974830851e-09,
+            "pole_separation_arcsec": 8.819651319657497e-05,
+            "position_residual_km": [
+              -0.0613081844460623,
+              0.33237750322159465,
+              0.05314501615750172
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.10595802710502791,
+            "velocity_error_m_s": 3.67981795782819e-05,
+            "da_au": -7.451261829771738e-12,
+            "eccentricity_vector_error": 7.471414564793754e-11,
+            "pole_separation_arcsec": 1.9999176956092438e-05,
+            "position_residual_km": [
+              0.0772660808876115,
+              -0.07184221093013908,
+              -0.009785345212526464
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 0.47903072546023373,
+            "velocity_error_m_s": 9.839325699230426e-05,
+            "da_au": 5.210287756796106e-11,
+            "eccentricity_vector_error": 1.4746374419642248e-10,
+            "pole_separation_arcsec": 3.627317925274711e-05,
+            "position_residual_km": [
+              -0.46802277032342204,
+              -0.09916701033710239,
+              0.024311035653549317
+            ]
+          },
+          "Mars": {
+            "position_error_km": 1.1940541571143162,
+            "velocity_error_m_s": 0.00015004382665295864,
+            "da_au": -4.259315122823182e-10,
+            "eccentricity_vector_error": 3.2461406988447467e-09,
+            "pole_separation_arcsec": 0.00019469616542922466,
+            "position_residual_km": [
+              1.1767765235003194,
+              -0.06928966964576933,
+              -0.19016120934844488
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.7282363866881035,
+            "velocity_error_m_s": 1.3918162031781743e-05,
+            "da_au": -1.6382556644600754e-08,
+            "eccentricity_vector_error": 2.7051513235163423e-09,
+            "pole_separation_arcsec": 3.2074521809838555e-05,
+            "position_residual_km": [
+              0.558042223543455,
+              -0.46781914766082616,
+              0.007896627198983694
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 2.1042482997986944,
+            "velocity_error_m_s": 1.0938054454183412e-05,
+            "da_au": -1.908660252070149e-08,
+            "eccentricity_vector_error": 6.596893805185519e-10,
+            "pole_separation_arcsec": 1.5887868777709447e-05,
+            "position_residual_km": [
+              -0.1894233534459286,
+              -2.0904687801431487,
+              0.14805397536645154
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 1.7918563192294603,
+            "velocity_error_m_s": 5.463099225671712e-06,
+            "da_au": -2.009234734146048e-08,
+            "eccentricity_vector_error": 1.5975651950009633e-09,
+            "pole_separation_arcsec": 8.162763360310451e-06,
+            "position_residual_km": [
+              -0.4356204255723998,
+              -1.734777922859055,
+              0.10737537868382335
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 1.2987984165016642,
+            "velocity_error_m_s": 1.1992669163537403e-05,
+            "da_au": -2.2459964554855105e-08,
+            "eccentricity_vector_error": 2.5796179018976842e-09,
+            "pole_separation_arcsec": 8.826706989953946e-06,
+            "position_residual_km": [
+              -0.8373527253048294,
+              -0.98638245797135,
+              0.11299286144798111
+            ]
+          }
+        },
+        "10": {
+          "Mercury": {
+            "position_error_km": 0.45468843090551964,
+            "velocity_error_m_s": 0.0006164732870877144,
+            "da_au": -1.3541057164445647e-11,
+            "eccentricity_vector_error": 2.6959070671603064e-09,
+            "pole_separation_arcsec": 0.00017656027604939626,
+            "position_residual_km": [
+              0.44822164041345725,
+              -0.06887436079670396,
+              -0.03309460211633243
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.21886915912394314,
+            "velocity_error_m_s": 7.213224218735138e-05,
+            "da_au": -1.7242873795453306e-12,
+            "eccentricity_vector_error": 5.604636206069083e-11,
+            "pole_separation_arcsec": 4.001177119397884e-05,
+            "position_residual_km": [
+              0.21584298181437425,
+              0.016890267340527686,
+              -0.03209727225586541
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 0.9952725213495902,
+            "velocity_error_m_s": 0.0002021073019107604,
+            "da_au": -1.2169265595218803e-11,
+            "eccentricity_vector_error": 1.347657231053243e-10,
+            "pole_separation_arcsec": 9.654360855321689e-05,
+            "position_residual_km": [
+              -0.9806366491243105,
+              -0.16087764849839242,
+              0.05511384908933554
+            ]
+          },
+          "Mars": {
+            "position_error_km": 0.7988614506157657,
+            "velocity_error_m_s": 7.191595274492159e-05,
+            "da_au": 4.003495313043004e-10,
+            "eccentricity_vector_error": 4.754714219095776e-09,
+            "pole_separation_arcsec": 0.00024684895753628575,
+            "position_residual_km": [
+              0.24986372501010132,
+              0.7014057653187942,
+              0.2894437571991471
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 0.6253768911552587,
+            "velocity_error_m_s": 2.092098287323407e-06,
+            "da_au": -2.93037683007924e-09,
+            "eccentricity_vector_error": 8.54248673794512e-10,
+            "pole_separation_arcsec": 4.9505955458397e-05,
+            "position_residual_km": [
+              -0.4688865888129499,
+              -0.3852550741534106,
+              -0.1510633994765845
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 5.723618601989214,
+            "velocity_error_m_s": 2.5255875521515734e-05,
+            "da_au": -3.128570291721644e-08,
+            "eccentricity_vector_error": 1.7874890477658525e-09,
+            "pole_separation_arcsec": 1.870670015530087e-05,
+            "position_residual_km": [
+              2.259088009473396,
+              -5.257416477715456,
+              0.12610807403379273
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 3.5172418004320707,
+            "velocity_error_m_s": 1.2176984542111659e-05,
+            "da_au": -1.991064735307191e-08,
+            "eccentricity_vector_error": 3.007194345610732e-09,
+            "pole_separation_arcsec": 1.2428422279250052e-05,
+            "position_residual_km": [
+              -1.1529430057131729,
+              -3.3193667925707966,
+              0.15335059394071524
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 2.8058826232064953,
+            "velocity_error_m_s": 2.878519795565722e-05,
+            "da_au": -6.494076387753012e-10,
+            "eccentricity_vector_error": 5.7194966802562536e-09,
+            "pole_separation_arcsec": 2.4815118757028715e-05,
+            "position_residual_km": [
+              -2.7828076235836097,
+              -0.34729349853951985,
+              0.09135781963952457
+            ]
+          }
+        },
+        "25": {
+          "Mercury": {
+            "position_error_km": 1.743246608129902,
+            "velocity_error_m_s": 0.0012038497538690443,
+            "da_au": -2.678801624966809e-12,
+            "eccentricity_vector_error": 6.785287861051901e-09,
+            "pole_separation_arcsec": 0.000440700212668178,
+            "position_residual_km": [
+              -0.6834484139131938,
+              1.5796835773480618,
+              0.2764177956152217
+            ]
+          },
+          "Venus": {
+            "position_error_km": 0.6249544009414603,
+            "velocity_error_m_s": 0.0002011610854455917,
+            "da_au": 5.093703236980218e-13,
+            "eccentricity_vector_error": 9.5215109218061e-11,
+            "pole_separation_arcsec": 9.672918348220999e-05,
+            "position_residual_km": [
+              -0.4888333967451723,
+              0.3851504725605045,
+              0.05717540528143688
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 2.6620199906853084,
+            "velocity_error_m_s": 0.0005316683671928995,
+            "da_au": -2.414757283020208e-11,
+            "eccentricity_vector_error": 2.264315438413431e-10,
+            "pole_separation_arcsec": 0.0002445824095398446,
+            "position_residual_km": [
+              -2.614989344661031,
+              -0.4726093624940442,
+              0.15754855949978258
+            ]
+          },
+          "Mars": {
+            "position_error_km": 4.293049890582804,
+            "velocity_error_m_s": 0.0004099115627590167,
+            "da_au": -7.262996870593952e-10,
+            "eccentricity_vector_error": 9.49848768236226e-09,
+            "pole_separation_arcsec": 0.0006495790118523766,
+            "position_residual_km": [
+              -4.0830466129826295,
+              1.009041308838859,
+              0.8607225780127189
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 5.517474429295086,
+            "velocity_error_m_s": 9.588260764176786e-05,
+            "da_au": -5.644769096591062e-09,
+            "eccentricity_vector_error": 1.82282938234043e-10,
+            "pole_separation_arcsec": 0.0001075889821424464,
+            "position_residual_km": [
+              5.10673789143856,
+              -2.0856994258371917,
+              0.1166622952508256
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 3.4196365567880354,
+            "velocity_error_m_s": 4.141330045922245e-05,
+            "da_au": -2.5465400455004783e-08,
+            "eccentricity_vector_error": 3.103572177511238e-09,
+            "pole_separation_arcsec": 2.638196463021433e-05,
+            "position_residual_km": [
+              0.006740474827725328,
+              3.414524147150865,
+              -0.18679827366409654
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 17.561386858511174,
+            "velocity_error_m_s": 7.105747886282935e-05,
+            "da_au": -1.0559073260196783e-07,
+            "eccentricity_vector_error": 8.62612338097971e-09,
+            "pole_separation_arcsec": 1.3826913458048327e-05,
+            "position_residual_km": [
+              -13.038712855257295,
+              -11.761815267862982,
+              0.23232967331437715
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 24.255355843056964,
+            "velocity_error_m_s": 8.093790872291654e-05,
+            "da_au": -6.077973324636332e-08,
+            "eccentricity_vector_error": 1.267832859858905e-08,
+            "pole_separation_arcsec": 0.00020643045593728482,
+            "position_residual_km": [
+              -22.347998717050395,
+              9.35652148638363,
+              -1.1596318773098473
+            ]
+          }
+        },
+        "100": {
+          "Mercury": {
+            "position_error_km": 6.311491631674918,
+            "velocity_error_m_s": 0.004016658022565564,
+            "da_au": -2.5418001037280646e-12,
+            "eccentricity_vector_error": 2.6973467232748427e-08,
+            "pole_separation_arcsec": 0.0017626811683520709,
+            "position_residual_km": [
+              -5.369633475159148,
+              -3.304932852315257,
+              -0.281747761020663
+            ]
+          },
+          "Venus": {
+            "position_error_km": 3.157347901623142,
+            "velocity_error_m_s": 0.0010200317804955489,
+            "da_au": 3.024136496776464e-12,
+            "eccentricity_vector_error": 2.7052269069756017e-10,
+            "pole_separation_arcsec": 0.0003853537532341534,
+            "position_residual_km": [
+              -1.0753355662134625,
+              2.9671463522270836,
+              0.09242140653519329
+            ]
+          },
+          "Earth-Moon": {
+            "position_error_km": 11.30130355422623,
+            "velocity_error_m_s": 0.002270583779315046,
+            "da_au": -7.168476923169464e-11,
+            "eccentricity_vector_error": 5.462603849980229e-10,
+            "pole_separation_arcsec": 0.0010225918581090669,
+            "position_residual_km": [
+              -11.12156745299396,
+              -1.8955807657724284,
+              0.6610393132828636
+            ]
+          },
+          "Mars": {
+            "position_error_km": 26.763036069454568,
+            "velocity_error_m_s": 0.0027577857779066454,
+            "da_au": -9.65879598524566e-10,
+            "eccentricity_vector_error": 1.2176087789594939e-08,
+            "pole_separation_arcsec": 0.002222150757448354,
+            "position_residual_km": [
+              -22.1120117602353,
+              14.868330175742688,
+              2.500358645322982
+            ]
+          },
+          "Jupiter": {
+            "position_error_km": 33.58299075257988,
+            "velocity_error_m_s": 0.0005173449502321294,
+            "da_au": 1.1649810005565087e-09,
+            "eccentricity_vector_error": 2.0316286240579078e-09,
+            "pole_separation_arcsec": 0.00042834172667028644,
+            "position_residual_km": [
+              -6.544964917189988,
+              32.93860170810334,
+              0.17093751943304414
+            ]
+          },
+          "Saturn": {
+            "position_error_km": 17.062915365019343,
+            "velocity_error_m_s": 0.0001048853218227279,
+            "da_au": 1.5765806438139407e-09,
+            "eccentricity_vector_error": 9.010827697294156e-10,
+            "pole_separation_arcsec": 3.53474748524684e-05,
+            "position_residual_km": [
+              4.368054629643477,
+              -16.494288228057293,
+              0.040439535530692274
+            ]
+          },
+          "Uranus": {
+            "position_error_km": 265.60470369871047,
+            "velocity_error_m_s": 0.0006263709785912973,
+            "da_au": -1.9492721037295269e-07,
+            "eccentricity_vector_error": 1.1075317379932881e-08,
+            "pole_separation_arcsec": 0.00013635435797087236,
+            "position_residual_km": [
+              -93.12097914015727,
+              248.74406490919833,
+              0.8555952937641894
+            ]
+          },
+          "Neptune": {
+            "position_error_km": 657.0848645330593,
+            "velocity_error_m_s": 0.0007910655746231074,
+            "da_au": -1.1636311825213852e-07,
+            "eccentricity_vector_error": 3.3340729717917336e-08,
+            "pole_separation_arcsec": 0.0010437019161334588,
+            "position_residual_km": [
+              -15.674231337939478,
+              -656.8645436960983,
+              -6.618829602742446
+            ]
+          }
+        }
+      },
+      "seconds": 2.955674250028096
+    }
+  },
+  "same_physics_solver_distance_km": {
+    "-1": {
+      "Mercury": 0.00022410416678131625,
+      "Venus": 3.565139025251234e-05,
+      "Earth-Moon": 3.334803877810131e-05,
+      "Mars": 4.049160613372321e-05,
+      "Jupiter": 7.3857241229428446e-06,
+      "Saturn": 8.480268879744583e-05,
+      "Uranus": 6.433011271530595e-05,
+      "Neptune": 0.00015048617913850074
+    },
+    "-5": {
+      "Mercury": 0.001592778139501704,
+      "Venus": 0.001041259804711784,
+      "Earth-Moon": 0.0008178806163201706,
+      "Mars": 0.000982633462508215,
+      "Jupiter": 7.280609749838837e-05,
+      "Saturn": 0.0002576609577999631,
+      "Uranus": 0.00010441894376646378,
+      "Neptune": 0.00023685548522067026
+    },
+    "-10": {
+      "Mercury": 0.0039304710004294365,
+      "Venus": 0.0005864887757361249,
+      "Earth-Moon": 0.002298752330727779,
+      "Mars": 0.0026675254443046096,
+      "Jupiter": 0.0005327020861234233,
+      "Saturn": 0.001066893604705854,
+      "Uranus": 6.862530439662077e-05,
+      "Neptune": 0.00019858526148455955
+    },
+    "-25": {
+      "Mercury": 0.01745129891954779,
+      "Venus": 0.007966164170791589,
+      "Earth-Moon": 0.005240643431026281,
+      "Mars": 0.0015699889311871433,
+      "Jupiter": 0.006453025403734473,
+      "Saturn": 0.006360562289706281,
+      "Uranus": 0.0008232455937947788,
+      "Neptune": 0.0003793869919075781
+    },
+    "-100": {
+      "Mercury": 0.07395719409344687,
+      "Venus": 0.09933936140859512,
+      "Earth-Moon": 0.08383444740845529,
+      "Mars": 0.0832261959764487,
+      "Jupiter": 0.030929977246203944,
+      "Saturn": 0.03845519307611451,
+      "Uranus": 0.0010646454157279192,
+      "Neptune": 0.013897567680065469
+    },
+    "1": {
+      "Mercury": 0.00020841698241997347,
+      "Venus": 6.97863312610606e-05,
+      "Earth-Moon": 5.277969973257118e-05,
+      "Mars": 8.740538742020422e-05,
+      "Jupiter": 7.41573547078187e-05,
+      "Saturn": 4.605829399494898e-05,
+      "Uranus": 0.0001999824944760909,
+      "Neptune": 0.00028910080359592475
+    },
+    "5": {
+      "Mercury": 0.0013628492382307667,
+      "Venus": 0.0004510497118917609,
+      "Earth-Moon": 0.0010087384755118167,
+      "Mars": 0.0008311885428509963,
+      "Jupiter": 0.00048615952625214836,
+      "Saturn": 0.00010573168046172631,
+      "Uranus": 0.00018504772384668052,
+      "Neptune": 0.00022504222786833355
+    },
+    "10": {
+      "Mercury": 0.0024785073381483023,
+      "Venus": 0.0029484781023202044,
+      "Earth-Moon": 0.005392633943374381,
+      "Mars": 0.0014448905719737833,
+      "Jupiter": 0.0006399798005723924,
+      "Saturn": 0.0002529949488727186,
+      "Uranus": 0.0003102026014871586,
+      "Neptune": 0.0007225472371238672
+    },
+    "25": {
+      "Mercury": 0.015096208213167211,
+      "Venus": 0.0032547531106171387,
+      "Earth-Moon": 0.03474128462769203,
+      "Mars": 0.0007786062882902286,
+      "Jupiter": 0.0014887932529804044,
+      "Saturn": 0.004867291666232239,
+      "Uranus": 0.00045381253452418484,
+      "Neptune": 0.0014970497066166928
+    },
+    "100": {
+      "Mercury": 0.16969459526625819,
+      "Venus": 0.037038519866963736,
+      "Earth-Moon": 0.13237654005268698,
+      "Mars": 0.03913111034726245,
+      "Jupiter": 0.03856170846266067,
+      "Saturn": 0.01150897219312867,
+      "Uranus": 0.024583569988491663,
+      "Neptune": 0.016071284236966844
+    }
+  },
+  "rebound": "4.6.0",
+  "reboundx": "4.6.2"
+}

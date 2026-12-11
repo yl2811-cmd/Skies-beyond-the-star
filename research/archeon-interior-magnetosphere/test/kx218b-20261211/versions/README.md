@@ -9,3 +9,7 @@
 | `kx218b-v0.4.0` | [Relative-orbit flyby sampler and Earth rubble-pile calibration](v0.4.0/README.md) |
 
 Each tag identifies a fixed Git snapshot in the KX218B backup history. Download the linked artifact from its tagged snapshot, or recover it with `git show TAG:REPOSITORY_PATH > LOCAL_FILE` from a clone. Verify the archive or checkpoint SHA-256 against its version notes before use.
+
+## Audit milestones
+
+- [`kx218b-audit-v0.4.0-solar1`](audit-v0.4.0-solar1/README.md) documents the four-release checks and direct ephemeris replay.
