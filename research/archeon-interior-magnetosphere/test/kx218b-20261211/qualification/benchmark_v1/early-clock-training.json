@@ -1,0 +1,11 @@
+{
+  "schema": "kx218b-short-conjunction-training-1",
+  "birth_generator": "solar_siblings.birth",
+  "sources": "synthetic only; no DE440 trajectories, sealed exam seeds or replication seeds",
+  "variants": ["wide_control","near_resonance","crossing"],
+  "horizon_inner_periods": 16,
+  "train": {"start": 851000,"count": 2048},
+  "validation": {"start": 861000,"count": 512},
+  "candidate_confirmation": {"start": 873000,"count": 1024},
+  "population": "unweighted original three-variant mixture; use projected osculating conjunction geometry at inference"
+}

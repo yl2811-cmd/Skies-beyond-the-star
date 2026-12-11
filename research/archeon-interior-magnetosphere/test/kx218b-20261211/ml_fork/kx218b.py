@@ -19,6 +19,23 @@ def weight(bundle,channel):
     return path
 
 
+def whole_clock(bundle):
+    from system_forecast import decode_system,forecast_loaded,load_system_model
+    base,ck=load_system_model(weight(bundle,"system_clock"))
+    conjunction=None
+    if "conjunction" in json.loads(bundle.read_text())["components"]:
+        from conjunction_clock import load_model as load_conjunction
+        conjunction=load_conjunction(weight(bundle,"conjunction"))
+    def evaluate_system(system):
+        result=forecast_loaded(base,ck,system)
+        if conjunction is not None and result["status"]=="whole_system_research_prediction":
+            from conjunction_clock import refine
+            row,_=decode_system(system,ck.get("named_q_bounds"))
+            result=refine(conjunction,row,result)
+        return result
+    return evaluate_system
+
+
 def evaluate(bundle,request):
     action=request["action"]
     if action=="first_hill":
@@ -31,8 +48,7 @@ def evaluate(bundle,request):
         from sample_flyby import sample
         return sample(request["event"],weight(bundle,"flyby"),weight(bundle,"rubble_calibration"))
     if action=="whole_system_first_event":
-        from system_forecast import forecast as system_forecast
-        return system_forecast(weight(bundle,"system_clock"),request["system"])
+        return whole_clock(bundle)(request["system"])
     if action=="rotating_impact":
         from rotating_impact import predict as rotating_impact
         return rotating_impact(request["event"],weight(bundle,"rotating_impact"))

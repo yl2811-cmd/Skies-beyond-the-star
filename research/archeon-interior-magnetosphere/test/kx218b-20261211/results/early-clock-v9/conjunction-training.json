@@ -1,0 +1,31 @@
+{
+  "schema": "kx218b-osculating-conjunction-risk-1",
+  "sha256": "c7126c9ea1f0216cbbaf2cc2eaf2e4c0d75df539610ec5fae08925e6cc9cd12e",
+  "device": "mps",
+  "epoch": 35,
+  "training_families": 2048,
+  "validation_families": 512,
+  "confirmation_families": 1024,
+  "raw_early_head": {
+    "4": {
+      "n": 3065,
+      "events": 9,
+      "prediction": 0.0036707117687910795,
+      "brier": 0.0003122154107109386,
+      "training_constant_brier": 0.002929063182013973
+    },
+    "16": {
+      "n": 3059,
+      "events": 62,
+      "prediction": 0.022301625460386276,
+      "brier": 0.006027010727587729,
+      "training_constant_brier": 0.01985729068592571
+    }
+  },
+  "data_sha256": {
+    "train": "684c40a4cf4e9b3682d5a968167945c9405ba3b3568927cdb919b4485808a20c",
+    "validation": "075c32517d82b3ca8c5cd401f9e65b9f941607b521c5107b0f154b9615304bf0",
+    "candidate_confirmation": "553e54c749d2bea949ec87ffffbed57f7dbfd7332bc506e239cc54381b227532"
+  },
+  "inference": "refinement limited to 4 rock + 4 giant/no disk; early risk capped at inherited 64P risk in the public path"
+}

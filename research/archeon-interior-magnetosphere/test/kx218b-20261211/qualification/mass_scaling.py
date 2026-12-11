@@ -14,8 +14,8 @@ from four_release_audit import config
 from formation_births import MU_SUN
 from solar_replay import IDS,build
 from solar_siblings import RECIPE,birth
-from system_forecast import forecast_loaded,load_system_model,to_request
-from kx218b import weight
+from system_forecast import to_request
+from kx218b import whole_clock
 
 
 def dimensional_controls():
@@ -94,11 +94,11 @@ def evaluate_scaling(bundle,exam):
         configs.append((base+i,to_request(birth(recipe,base+i,recipe["variants"][i%3]))))
     data=[];ml=None
     if "system_clock" in json.loads(bundle.read_text())["components"]:
-        ml=load_system_model(weight(bundle,"system_clock"))
+        ml=whole_clock(bundle)
     for name,cfg in configs:
         one,small=[restar(cfg,m) for m in (1.,.91)]
         t,x=direct(one);u,y=direct(small)
-        records=[forecast_loaded(*ml,c) for c in (one,small)] if ml else [dict(status="absent")]*2
+        records=[ml(c) for c in (one,small)] if ml else [dict(status="absent")]*2
         learned=None
         if all("cumulative_first_event_probability" in r for r in records):
             learned=float(np.max(abs(np.subtract(*[r["cumulative_first_event_probability"] for r in records]))))

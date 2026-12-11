@@ -11,7 +11,7 @@ import torch
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"ml_fork"))
-from kx218b import weight
+from kx218b import weight,whole_clock
 from system_forecast import forecast_loaded,load_system_model,to_request
 from mass_scaling import evaluate_scaling,solar_config
 
@@ -66,7 +66,7 @@ def cohort_ci(values,seeds,tail,resamples,rng):
 
 
 def prepare_clock(bundle):
-    return (load_system_model(weight(bundle,"system_clock"))
+    return (whole_clock(bundle)
             if "system_clock" in json.loads(bundle.read_text())["components"] else None)
 
 
@@ -79,9 +79,9 @@ def siblings(bundle,previous,rules,recipe,role):
         r=row["records"].get("active")
         if r is None or r["known_any"][0]!=0:continue
         cfg=to_request(row)
-        out=forecast_loaded(*model,cfg) if model else dict(status="missing whole-system action")
+        out=model(cfg) if model else dict(status="missing whole-system action")
         statuses[out["status"]]+=1
-        prior=forecast_loaded(*previous_model,cfg) if previous_model else {}
+        prior=previous_model(cfg) if previous_model else {}
         items.append(dict(seed=row["seed"],variant=row["layout"],truth=dict(zip(row["edges"],r["known_any"])),
             cause=dict(zip(row["edges"],r["known_cause"])),pred=dict(zip(out.get("edges",[]),out.get("cumulative_first_event_probability",[]))),
             previous=dict(zip(prior.get("edges",[]),prior.get("cumulative_first_event_probability",[])))))
