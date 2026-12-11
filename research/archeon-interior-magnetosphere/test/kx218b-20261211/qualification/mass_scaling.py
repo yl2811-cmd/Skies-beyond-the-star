@@ -18,6 +18,37 @@ from system_forecast import forecast_loaded,load_system_model,to_request
 from kx218b import weight
 
 
+def dimensional_controls():
+    from dust_controls import example
+    from dust_field import step
+    ratios={}
+    for mode in ("fragmentation","growth_and_fragmentation"):
+        base=example(1.,mode);beta=np.asarray(step(base)["beta"])
+        fixed=example(1.,mode);fixed["star"]["mass_msun"]=.91
+        matched=example(.91,mode);matched["star"]["mass_msun"]=.91
+        ratios[mode]=dict(fixed_luminosity_max_ratio_error=float(np.max(abs(np.asarray(step(fixed)["beta"])/beta-1/.91))),
+                         fixed_luminosity_over_mass_max_ratio_error=float(np.max(abs(np.asarray(step(matched)["beta"])/beta-1))))
+    r=.001;factor=.91**(1/3);peri=.5*(r+r*factor);e=1.7
+    checks={}
+    for coefficient in (1.,.91):
+        records={}
+        for method in ("ias15","bs"):
+            sim=rebound.Simulation();sim.G=1.;sim.add(m=1e-4*coefficient)
+            sim.add(primary=sim.particles[0],m=1e-5*coefficient,a=peri/(1-e),e=e,f=-1.1)
+            sim.integrator=method
+            if method=="bs":sim.ri_bs.eps_rel=1e-13;sim.ri_bs.eps_abs=1e-15
+            sim.dt=1e-5
+            tperi=sim.particles[1].orbit(primary=sim.particles[0]).T
+            sim.integrate(tperi)
+            distance=np.linalg.norm(np.subtract(sim.particles[1].xyz,sim.particles[0].xyz))
+            records[method]=dict(numerical_periapse=distance,surface_sum=r*coefficient**(1/3),
+                would_contact=bool(distance<r*coefficient**(1/3)))
+        checks[str(coefficient)]=records
+    if not all(v["would_contact"] for v in checks["1.0"].values()) or any(v["would_contact"] for v in checks["0.91"].values()):
+        raise ArithmeticError("physical-radius crossing test failed")
+    return dict(native_grain_beta=ratios,actual_two_body_encounters=checks,nominal_periapse=peri)
+
+
 def restar(cfg,mass,physical_radii=False):
     new=copy.deepcopy(cfg)
     factor=mass/cfg["star"]["mass_msun"]
@@ -80,7 +111,8 @@ def evaluate_scaling(bundle,exam):
     return dict(point_mass=data,constant_density_radius_ratio=ratio,
         geometric_contact_cross_section_ratio=ratio**2,
         fixed_luminosity_same_grain_beta_ratio=1/.91,
-        equal_l_over_m_same_grain_beta_ratio=1.,dust_assumption="fixed grain optical efficiency, two specified luminosity controls")
+        equal_l_over_m_same_grain_beta_ratio=1.,dust_assumption="fixed grain optical efficiency, two specified luminosity controls",
+        independent_dimensional_controls=dimensional_controls())
 
 
 if __name__=="__main__":

@@ -1,0 +1,10 @@
+{
+  "version": "0.8.0",
+  "sha256": "a7bb1d45b9ce5f0dd5dc4f2b46dcde14602371b714c2d43dedd0457c31bc9bfa",
+  "orbit_outputs": 8,
+  "normalized_amd_drift": 1.2880321809127793e-16,
+  "similarity_vector_error": 2.914335439641036e-16,
+  "learned_vs_theory_max_vector_difference": 0.0242737615518543,
+  "short_auto_backend": "direct_ias15",
+  "production": false
+}

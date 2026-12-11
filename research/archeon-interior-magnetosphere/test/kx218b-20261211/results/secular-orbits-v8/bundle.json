@@ -1,0 +1,35 @@
+{
+  "version": "0.8.0",
+  "parent": "0.7.0",
+  "qualification": "experimental",
+  "components": {
+    "clock": {
+      "file": "../long-clock-v2/deep-clock.pt",
+      "sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d"
+    },
+    "material": {
+      "file": "../contact-material-v3/material.pt",
+      "sha256": "6e1859a6d8185324c502cd97f1388fa598f3b18c14853b510d4c33c0f0c1f28f"
+    },
+    "flyby": {
+      "file": "../relative-flyby-v4/flyby.pt",
+      "sha256": "0c423d8c6424fde71b57d8ba515ab7c31110e93f90c3da2d510b1e40936ac93d"
+    },
+    "rubble_calibration": {
+      "file": "../relative-flyby-v4/rubble-calibration.json",
+      "sha256": "149e212df9eb911bfb040da1bc8e4b6ddc2d985bd1a0b31db187f89836fcabdd"
+    },
+    "system_clock": {
+      "file": "../system-clock-v7/system-clock.pt",
+      "sha256": "17fa2adf916666f2d71b71f32600521c7b67fe65098d13aef576fc6ec52933be"
+    },
+    "rotating_impact": {
+      "file": "../rotating-impact-v6/rotating.pt",
+      "sha256": "49ec7415ffd46d42ba3a50e4e921882bb1a10f2c54d3a52c114d8fd9347593d3"
+    },
+    "secular_step": {
+      "file": "secular.npz",
+      "sha256": "a7bb1d45b9ce5f0dd5dc4f2b46dcde14602371b714c2d43dedd0457c31bc9bfa"
+    }
+  }
+}

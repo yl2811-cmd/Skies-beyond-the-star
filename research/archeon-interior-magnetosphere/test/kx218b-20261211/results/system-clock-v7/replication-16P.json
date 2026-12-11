@@ -1,0 +1,53 @@
+{
+  "passed": false,
+  "status": "scored",
+  "role": "replication_exam_only",
+  "rows": 3072,
+  "birth_families": 1024,
+  "after_context": 3067,
+  "statuses": {
+    "whole_system_research_prediction": 3019,
+    "outside_whole_system_support": 48
+  },
+  "scores": {
+    "16": {
+      "known": 3059,
+      "served": 3012,
+      "positive_families": 68,
+      "negative_families": 1008,
+      "fraction": 0.9846355017979732,
+      "reference_type_disagreement": 0.0,
+      "predicted": 0.03333837784292644,
+      "observed": 0.02257636122177955,
+      "brier": 0.022393376166145333,
+      "brier_ci": [
+        0.016619893510279475,
+        0.029168516110556517
+      ],
+      "signed_bias_ci": [
+        0.0029527137069650616,
+        0.01770683933700168
+      ],
+      "paired_regression_ci": [
+        -0.0010323753393632746,
+        0.0013235755646865046
+      ],
+      "vs_constant_ci": [
+        -0.0009763685402805917,
+        0.001307425100296577
+      ],
+      "issues": [
+        "no demonstrated gain over constant"
+      ],
+      "variant_coverage": {
+        "wide_control": 0.984375,
+        "near_resonance": 0.984375,
+        "crossing": 0.9851632047477745
+      }
+    }
+  },
+  "failures": [
+    "no demonstrated gain over constant"
+  ],
+  "weights_bundle": "8d232ded257e4de1f63f2da43c47dac72c7998f28ccfaf991e0c3cb3d52908ba"
+}

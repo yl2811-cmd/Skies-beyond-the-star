@@ -37,10 +37,17 @@ def verified_exam():
 
 
 def get_rows(role,recipe):
-    path=RESULT/"sibling-benchmark-v1"/f"{role}.jsonl"
+    extra=role=="replication_exam_only"
+    path=RESULT/"sibling-benchmark-v1"/("independent-16P.jsonl" if extra else f"{role}.jsonl")
     if not path.exists():return None
     rows=[json.loads(line) for line in path.read_text().splitlines()]
-    rule=recipe["seed_sets"][role];begin=rule["start"];end=begin+rule["count"]
+    if extra:
+        specfile=CONFIG/"sibling-replication.json";extra_digest=sha(specfile)
+        if extra_digest!="4ec9d308c23e9841a222b60bd5f7b17426ac4f26c8f48dc493e3a4a193ddca08":raise ValueError("replication spec changed")
+        spec=json.loads(specfile.read_text());begin=spec["start_seed"];end=begin+spec["families"]
+        if any(r["replication_sha256"]!=extra_digest for r in rows):raise ValueError("replication row provenance")
+    else:
+        rule=recipe["seed_sets"][role];begin=rule["start"];end=begin+rule["count"]
     expected={(i,v) for i in range(begin,end) for v in recipe["variants"]}
     if len(rows)!=len(expected) or {(r["seed"],r["layout"]) for r in rows}!=expected:
         raise ValueError(f"wrong {role} families")
@@ -83,7 +90,7 @@ def siblings(bundle,previous,rules,recipe,role):
     if len(base_seeds)<spec["required_test_families"]:failed.append("insufficient independent births")
     # Familywise intervals for the three pooled horizon claims (two-sided bias and paired Brier).
     tail=(1-rules["confidence"])/(2*len(spec["times_P"])*3)
-    for edge in spec["times_P"]:
+    for edge in ([16] if role=="replication_exam_only" else spec["times_P"]):
         known=[r for r in items if r["truth"][edge] is not None]
         usable=[r for r in known if edge in r["pred"]]
         pos={r["seed"] for r in usable if r["truth"][edge]==1}
@@ -182,6 +189,10 @@ def evaluate_release(bundle,previous=None,role="test",sph_tables=None):
         tests["solar_ephemeris"]=dict(passed=False,scored_planets=0,required_planets=8,
             status="candidate has no whole-system orbital state output; direct reference is excluded")
         tests["secular"]=dict(passed=False,scored_families=0,status="no learned orbital propagator")
+    else:
+        from secular_exam import ephemeris,suite
+        tests["solar_ephemeris"]=ephemeris(bundle,exam,rules["tests"]["solar_ephemeris"])
+        tests["secular"]=suite(bundle,exam,rules["tests"]["secular"])
     return dict(version=definition["version"],bundle_sha256=sha(bundle),previous_sha256=sha(previous) if previous else None,
                 exam_seal_sha256=SEALED,gate_spec_sha256=sha(CONFIG/"gates.json"),exam_role=role,tests=tests,
                 promoted=all(r["passed"] for r in tests.values()))

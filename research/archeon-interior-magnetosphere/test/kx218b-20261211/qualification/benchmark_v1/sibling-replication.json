@@ -1,0 +1,13 @@
+{
+  "schema": "kx218b-independent-natural-replication-1",
+  "parent_recipe": "siblings.json",
+  "start_seed": 811000,
+  "families": 1024,
+  "variants": ["wide_control","near_resonance","crossing"],
+  "purpose": "improve independent sampling of the rare 16-inner-period endpoint on the original natural mixture",
+  "role": "replication_exam_only",
+  "training_allowed": false,
+  "horizon_inner_periods": 16,
+  "frozen_previous_benchmark": "7e2260bb87c29ebcd8ff77583a0d575adba1dd9a8fd1807b5cbb1b170dacec19",
+  "decision": "Use the original numeric margins and bootstrap independent families. Report separately from the original eight-planet test and from enriched examples. Finishing a larger sample does not waive any failed error margin."
+}
