@@ -10,6 +10,7 @@ from predict_deep_clock import forecast,load_model
 
 def weight(bundle,channel):
     manifest=json.loads(bundle.read_text())
+    if channel not in manifest["components"]:raise ValueError(f"{channel} is unavailable in KX218B {manifest['version']}")
     item=manifest["components"][channel]
     path=(bundle.parent/item["file"]).resolve()
     with path.open("rb") as f:
@@ -26,7 +27,10 @@ def evaluate(bundle,request):
         return forecast(load_model(weight(bundle,"clock")),request["system"],mode)
     if action=="physical_contact":
         return resolve(request["event"],weight(bundle,"material"))
-    raise ValueError("expected first_hill or physical_contact")
+    if action=="incoming_hill_pair":
+        from sample_flyby import sample
+        return sample(request["event"],weight(bundle,"flyby"),weight(bundle,"rubble_calibration"))
+    raise ValueError("unknown KX218B evaluation action")
 
 
 if __name__=="__main__":

@@ -1,0 +1,52 @@
+{
+  "schema": "kx218b-relative-flyby-v0.4.0",
+  "weights_sha256": "0c423d8c6424fde71b57d8ba515ab7c31110e93f90c3da2d510b1e40936ac93d",
+  "device": "mps",
+  "inputs": {
+    "natural-passages.jsonl": "f8eae80361a0a7fb2efe8fe7c2fd90ae9e98bd2885d50df24cc8fb62fa0ab12b",
+    "fresh-passages.jsonl": "b6db3ce6ea71f2b742212ae1490c9f560bd0678e71334a7137b836b44df7f25e"
+  },
+  "seen": 1467,
+  "accepted": 1467,
+  "train": 1036,
+  "validation": 133,
+  "test": 298,
+  "best_epoch": 100,
+  "metrics": {
+    "all": {
+      "n": 298,
+      "physical_contacts": 16,
+      "mean_contact_probability": 0.05016868934035301,
+      "brier": 0.04006732255220413,
+      "conic_brier": 0.06040268391370773,
+      "conic_wrong_contact": 5,
+      "conic_missed_contact": 13,
+      "censored_nll": 0.46270787715911865,
+      "exterior_conditional_80pct_coverage": 0.8014184236526489
+    },
+    "giant_rock": {
+      "n": 171,
+      "physical_contacts": 7,
+      "mean_contact_probability": 0.04575692117214203,
+      "brier": 0.027096467092633247,
+      "conic_brier": 0.02923976629972458,
+      "conic_wrong_contact": 0,
+      "conic_missed_contact": 5,
+      "censored_nll": 0.6202905178070068,
+      "exterior_conditional_80pct_coverage": 0.7439024448394775
+    },
+    "other": {
+      "n": 127,
+      "physical_contacts": 9,
+      "mean_contact_probability": 0.05610894784331322,
+      "brier": 0.057532016187906265,
+      "conic_brier": 0.10236220806837082,
+      "conic_wrong_contact": 5,
+      "conic_missed_contact": 8,
+      "censored_nll": 0.25052955746650696,
+      "exterior_conditional_80pct_coverage": 0.8813559412956238
+    }
+  },
+  "seconds": 217.4505595000228,
+  "meaning": "conditional on an incoming pair crossing its opening Hill boundary; physical contacts are left-censored"
+}

@@ -54,3 +54,5 @@ N 体参照 `scripts/nbody_ref.py`：REBOUND TRACE（head-09 的 r_crit_hill 3�
 第二次微调的扩域时钟、作者数据重放、独立外测与恢复入口见 [v0.2.0 长期近遇时钟](LONG-CLOCK.md)。
 
 第三版保留第二版时钟，增加用 SPH 原始表训练的 [岩质碰撞材料模型](CONTACT-MATERIAL.md)，含按阈值分配质量的统一入口。
+
+第四版增加[基于来向轨道抽样的巨–岩近遇与潮汐规则](RELATIVE-FLYBY.md)。

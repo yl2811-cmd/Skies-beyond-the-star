@@ -1,0 +1,23 @@
+{
+  "stage": "kx218b-v0.4.0",
+  "parent": "kx218b-v0.3.0",
+  "weights_sha256": "0c423d8c6424fde71b57d8ba515ab7c31110e93f90c3da2d510b1e40936ac93d",
+  "bundle_sha256": "3b198991c4ca43c57f3899c2c62417ba0bd97aec61b9fbabbae1b612cd9cb360",
+  "audit_doi": "10.1006/icar.1998.5954",
+  "source_pdf_sha256": "ea8781a9de29fe006acabc9d739c66b4a5f5f993f4e315af7bce9e9143048daf",
+  "reference_rows": 64,
+  "heldout_all": 298,
+  "servable_heldout": 295,
+  "servable_brier": 0.040474772453308105,
+  "paired_brier_delta_vs_conic_95": [
+    -0.037540654125341306,
+    -0.0055963552987305645
+  ],
+  "similarity_only_earth_jupiter_remnant_delta": 0.0,
+  "verified_seeded_draw": true,
+  "differentiated_rock_mass_loss": "unknown",
+  "flyby_training_source": {
+    "natural-passages.jsonl": "f8eae80361a0a7fb2efe8fe7c2fd90ae9e98bd2885d50df24cc8fb62fa0ab12b",
+    "fresh-passages.jsonl": "b6db3ce6ea71f2b742212ae1490c9f560bd0678e71334a7137b836b44df7f25e"
+  }
+}

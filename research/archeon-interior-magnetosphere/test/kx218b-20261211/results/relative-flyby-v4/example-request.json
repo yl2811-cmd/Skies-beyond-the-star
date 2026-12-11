@@ -1,0 +1,37 @@
+{
+  "action": "incoming_hill_pair",
+  "event": {
+    "bodies": [
+      {
+        "id": "2",
+        "kind": "rock",
+        "mass_kg": 1.660503334113283e+23,
+        "radius_km": 2261.2700557693297,
+        "birth_a_km": 466231431.40413177,
+        "material": "differentiated_rock",
+        "gravity_model": "spherical"
+      },
+      {
+        "id": "3",
+        "kind": "gas_giant",
+        "mass_kg": 2.2277369689503974e+28,
+        "radius_km": 84130.43277492737,
+        "birth_a_km": 631421667.9339134,
+        "material": "gas_envelope",
+        "gravity_model": "spherical"
+      }
+    ],
+    "star_mass_kg": 2.4701633003590806e+30,
+    "draw_seed": 21804,
+    "relative_position_km": [
+      -46753840.249370955,
+      79736976.36270715,
+      1396671.3756860876
+    ],
+    "relative_velocity_km_s": [
+      0.5849168706018992,
+      -4.0086016641312785,
+      -0.45887452124263794
+    ]
+  }
+}

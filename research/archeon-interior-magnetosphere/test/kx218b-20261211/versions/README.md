@@ -6,5 +6,6 @@
 | `kx218b-v0.1.0` | [First Hill-encounter fine-tune, checkpoint and evaluation](v0.1.0/README.md) |
 | `kx218b-v0.2.0` | [DeepRegressor fine-tune with original-domain replay and a wider-mass conditional encounter clock](v0.2.0/README.md) |
 | `kx218b-v0.3.0` | [v0.2.0 clock and new SPH-supervised iron–silicate contact material head](v0.3.0/README.md) |
+| `kx218b-v0.4.0` | [Relative-orbit flyby sampler and Earth rubble-pile calibration](v0.4.0/README.md) |
 
 Each tag identifies a fixed Git snapshot in the KX218B backup history. Download the linked artifact from its tagged snapshot, or recover it with `git show TAG:REPOSITORY_PATH > LOCAL_FILE` from a clone. Verify the archive or checkpoint SHA-256 against its version notes before use.
