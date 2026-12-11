@@ -1,0 +1,256 @@
+{"seed": 1921000, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921001, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 349.8960156066925, "dt": 0.01443232175645578, "pairs": [[31, 32]], "conservation": 1.4309679901031782e-16, "conservation_max": 2.861931886190691e-16}, {"cause": "named_hill", "t": 349.9217930434509, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 1.7963408538435033e-13, "conservation_max": 1.892930256985892e-13}]}
+{"seed": 1921002, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921003, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 407.1476026137157, "dt": 0.014223514331237539, "pairs": [[23, 24]], "conservation": 1.9984014443252818e-15, "conservation_max": 1.9984014443252818e-15}, {"cause": "named_hill", "t": 407.15352081278985, "dt": 0.03125, "pairs": [[23, 24]], "conservation": 1.3389289676979388e-13, "conservation_max": 1.4155343563970746e-13}]}
+{"seed": 1921004, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921005, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 835.9041309965638, "dt": 0.014579971071989816, "pairs": [[30, 32]], "conservation": 2.220446049250313e-15, "conservation_max": 2.220446049250313e-15}, {"cause": "named_hill", "t": 835.9070975330492, "dt": 0.03125, "pairs": [[30, 32]], "conservation": 3.481659405224491e-13, "conservation_max": 3.483879851273741e-13}]}
+{"seed": 1921006, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 412.011333666973, "dt": 0.014584514893353481, "pairs": [[19, 20]], "conservation": 4.3298697960381105e-15, "conservation_max": 4.3298697960381105e-15}, {"cause": "named_hill", "t": 412.02721989392757, "dt": 0.03125, "pairs": [[19, 20]], "conservation": 1.1735057370287905e-13, "conservation_max": 1.2034817586936697e-13}]}
+{"seed": 1921007, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921008, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921009, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.007295330878432974, "pairs": [], "conservation": 1.1308600936664328e-16, "conservation_max": 1.1308600936664328e-16}, {"cause": null, "t": 4096.0, "dt": 0.019357929942652063, "pairs": [], "conservation": 2.0157209235094342e-12, "conservation_max": 2.0157209235094342e-12}]}
+{"seed": 1921010, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921011, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 270.40196262984654, "dt": 0.014418943033300628, "pairs": [[4, 5]], "conservation": 3.3306690738754696e-16, "conservation_max": 3.3306690738754696e-16}, {"cause": "named_hill", "t": 270.42263188452887, "dt": 0.03125, "pairs": [[4, 5]], "conservation": 2.2526425169644426e-13, "conservation_max": 2.2526425169644426e-13}]}
+{"seed": 1921012, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921013, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 606.6912546539345, "dt": 0.014335357087444444, "pairs": [[30, 31]], "conservation": 5.551115123125783e-15, "conservation_max": 5.551115123125783e-15}, {"cause": "named_hill", "t": 606.7069022647739, "dt": 0.03125, "pairs": [[30, 31]], "conservation": 2.886579864025407e-13, "conservation_max": 2.9531932455029164e-13}]}
+{"seed": 1921014, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.008724990512520384, "pairs": [], "conservation": 4.440892098500626e-16, "conservation_max": 4.440892098500626e-16}, {"cause": null, "t": 4096.0, "dt": 0.01356467745343201, "pairs": [], "conservation": 5.617728504603292e-13, "conservation_max": 5.617728504603292e-13}]}
+{"seed": 1921015, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921016, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921017, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1435.2905360782324, "dt": 0.014533773309828961, "pairs": [[30, 31]], "conservation": 3.3306690738754696e-16, "conservation_max": 4.440892098500626e-16}, {"cause": "named_hill", "t": 1435.2966854442373, "dt": 0.03125, "pairs": [[30, 31]], "conservation": 4.625189120588402e-13, "conservation_max": 4.640732242933154e-13}]}
+{"seed": 1921018, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 2168.668760267767, "dt": 0.014275176568777602, "pairs": [[30, 31]], "conservation": 1.9984014443252818e-15, "conservation_max": 1.9984014443252818e-15}, {"cause": "named_hill", "t": 1556.2033648171773, "dt": 0.03125, "pairs": [[17, 18]], "conservation": 2.6691795566152584e-13, "conservation_max": 2.6691795566152584e-13}]}
+{"seed": 1921019, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921020, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921021, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.005314603491561943, "pairs": [], "conservation": 1.1102230246251565e-15, "conservation_max": 1.1102230246251565e-15}, {"cause": null, "t": 4096.0, "dt": 0.00322864231743167, "pairs": [], "conservation": 9.049427873719651e-13, "conservation_max": 9.049427873719651e-13}]}
+{"seed": 1921022, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921023, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921024, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921025, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.002647446975241243, "pairs": [], "conservation": 5.329070518200751e-15, "conservation_max": 5.329070518200751e-15}, {"cause": null, "t": 4096.0, "dt": 0.01289198170464589, "pairs": [], "conservation": 6.095124405192109e-13, "conservation_max": 6.095124405192109e-13}]}
+{"seed": 1921026, "status": "direct_repeated_long", "late": [0, null], "tracks": [{"cause": "named_hill", "t": 2417.259041381701, "dt": 0.014827718936929577, "pairs": [[21, 22]], "conservation": 1.6653345369377348e-15, "conservation_max": 1.887379141862766e-15}, {"cause": null, "t": 4096.0, "dt": 0.008949426206213081, "pairs": [], "conservation": 4.871658632055187e-13, "conservation_max": 4.871658632055187e-13}]}
+{"seed": 1921027, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921028, "status": "no_valid_context", "late": [null, null]}
+{"seed": 1921029, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.0073028683926279455, "pairs": [], "conservation": 1.3322676295501878e-15, "conservation_max": 1.3322676295501878e-15}, {"cause": null, "t": 4096.0, "dt": 0.01255521721444233, "pairs": [], "conservation": 7.007727731433988e-13, "conservation_max": 7.007727731433988e-13}]}
+{"seed": 1921030, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 410.11568801424386, "dt": 0.014470761948928693, "pairs": [[4, 5]], "conservation": 6.217248937900877e-15, "conservation_max": 6.217248937900877e-15}, {"cause": "named_hill", "t": 562.4241562639064, "dt": 0.03125, "pairs": [[29, 30]], "conservation": 7.546185898377189e-13, "conservation_max": 7.546185898377189e-13}]}
+{"seed": 1921031, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921032, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921033, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921034, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1566.3135966044176, "dt": 0.014441187316816567, "pairs": [[30, 31]], "conservation": 2.55351295663786e-15, "conservation_max": 2.55351295663786e-15}, {"cause": "named_hill", "t": 1566.3126315656202, "dt": 0.03125, "pairs": [[30, 31]], "conservation": 5.426770144367765e-13, "conservation_max": 5.426770144367765e-13}]}
+{"seed": 1921035, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921036, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921037, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.0033100603854273407, "pairs": [], "conservation": 1.4432899320127035e-15, "conservation_max": 1.4432899320127035e-15}, {"cause": null, "t": 4096.0, "dt": 0.01111423162621267, "pairs": [], "conservation": 1.532107773982716e-12, "conservation_max": 1.532107773982716e-12}]}
+{"seed": 1921038, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921039, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921040, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921041, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 2413.1954334389857, "dt": 0.014448442025795304, "pairs": [[31, 32]], "conservation": 1.5543122344752192e-15, "conservation_max": 1.5543122344752192e-15}, {"cause": "named_hill", "t": 2413.2086860893824, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 9.825473767932635e-13, "conservation_max": 9.825473767932635e-13}]}
+{"seed": 1921042, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921043, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921044, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921045, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 385.49813631899093, "dt": 0.014449212472212297, "pairs": [[32, 33]], "conservation": 2.886579864025407e-15, "conservation_max": 3.1086244689504383e-15}, {"cause": "named_hill", "t": 385.48586288464793, "dt": 0.03125, "pairs": [[32, 33]], "conservation": 4.731770530952417e-13, "conservation_max": 4.750644322371045e-13}]}
+{"seed": 1921046, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1145.7935576408004, "dt": 0.014220088796414707, "pairs": [[29, 30]], "conservation": 1.1102230246251565e-16, "conservation_max": 7.771561172376096e-16}, {"cause": "named_hill", "t": 1145.7999069280916, "dt": 0.03125, "pairs": [[29, 30]], "conservation": 4.8627768478581856e-14, "conservation_max": 4.8627768478581856e-14}]}
+{"seed": 1921047, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 258.50589829016224, "dt": 0.01464947830156047, "pairs": [[29, 30]], "conservation": 1.7763568394002505e-15, "conservation_max": 1.7763568394002505e-15}, {"cause": "named_hill", "t": 258.521916775974, "dt": 0.03125, "pairs": [[29, 30]], "conservation": 3.375077994860476e-13, "conservation_max": 3.375077994860476e-13}]}
+{"seed": 1921048, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921049, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1662.6577407324291, "dt": 0.014571994303088115, "pairs": [[30, 31]], "conservation": 1.9984014443252818e-15, "conservation_max": 2.220446049250313e-15}, {"cause": "named_hill", "t": 1662.6771417688149, "dt": 0.03125, "pairs": [[30, 31]], "conservation": 8.106848525812893e-13, "conservation_max": 8.106848525812893e-13}]}
+{"seed": 1921050, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921051, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921052, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921053, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921054, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921055, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921056, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921057, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.007703846869712118, "pairs": [], "conservation": 2.6645352591003757e-15, "conservation_max": 2.6645352591003757e-15}, {"cause": null, "t": 4096.0, "dt": 0.003768412866892505, "pairs": [], "conservation": 1.1652362340266472e-13, "conservation_max": 1.1652362340266472e-13}]}
+{"seed": 1921058, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 548.1536435556121, "dt": 0.01444180258663255, "pairs": [[29, 30]], "conservation": 1.887379141862766e-15, "conservation_max": 1.887379141862766e-15}, {"cause": "named_hill", "t": 548.1845605447041, "dt": 0.03125, "pairs": [[29, 30]], "conservation": 7.154277170684509e-13, "conservation_max": 7.212008767965017e-13}]}
+{"seed": 1921059, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921060, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921061, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921062, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 2925.711683347225, "dt": 0.014403595307335279, "pairs": [[29, 30]], "conservation": 8.881784197001252e-16, "conservation_max": 1.1102230246251565e-15}, {"cause": "named_hill", "t": 2925.7046527234884, "dt": 0.03125, "pairs": [[29, 30]], "conservation": 1.4275247650630263e-12, "conservation_max": 1.4275247650630263e-12}]}
+{"seed": 1921063, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921064, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921065, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.011478441366961448, "pairs": [], "conservation": 1.7763568394002505e-15, "conservation_max": 1.7763568394002505e-15}, {"cause": null, "t": 4096.0, "dt": 0.013233914653764845, "pairs": [], "conservation": 4.56518729181691e-13, "conservation_max": 4.56518729181691e-13}]}
+{"seed": 1921066, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1032.199528145094, "dt": 0.014440930253189866, "pairs": [[31, 32]], "conservation": 2.6645352591003757e-15, "conservation_max": 2.886579864025407e-15}, {"cause": "named_hill", "t": 1032.2028057205646, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 1.6464607455191071e-13, "conservation_max": 1.6464607455191071e-13}]}
+{"seed": 1921067, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921068, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921069, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 3974.8670075243067, "dt": 0.014417912327290719, "pairs": [[31, 32]], "conservation": 1.4432899320127035e-15, "conservation_max": 1.6653345369377348e-15}, {"cause": "named_hill", "t": 3974.857671363894, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 1.3077317007059719e-12, "conservation_max": 1.3077317007059719e-12}]}
+{"seed": 1921070, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 300.7064944539632, "dt": 0.014527187517122422, "pairs": [[16, 17]], "conservation": 3.3306690738754696e-16, "conservation_max": 5.551115123125783e-16}, {"cause": "named_hill", "t": 300.7339804488529, "dt": 0.03125, "pairs": [[16, 17]], "conservation": 6.394884621840902e-14, "conservation_max": 6.961098364399732e-14}]}
+{"seed": 1921071, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921072, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921073, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 508.4969751610286, "dt": 0.014447500942846398, "pairs": [[28, 29]], "conservation": 2.6645352591003757e-15, "conservation_max": 2.6645352591003757e-15}, {"cause": "named_hill", "t": 508.5150687282603, "dt": 0.03125, "pairs": [[28, 29]], "conservation": 1.213473765915296e-13, "conservation_max": 1.2312373343092986e-13}]}
+{"seed": 1921074, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921075, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921076, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921077, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.011931770780611915, "pairs": [], "conservation": 1.7763568394002505e-15, "conservation_max": 1.7763568394002505e-15}, {"cause": null, "t": 4096.0, "dt": 0.016941691481361463, "pairs": [], "conservation": 5.069278330438465e-13, "conservation_max": 5.069278330438465e-13}]}
+{"seed": 1921078, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 544.5681830935657, "dt": 0.014425542690846336, "pairs": [[13, 14]], "conservation": 4.9960036108132044e-15, "conservation_max": 5.10702591327572e-15}, {"cause": "named_hill", "t": 939.3004511785397, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 1.1801670751765414e-13, "conservation_max": 1.1801670751765414e-13}]}
+{"seed": 1921079, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921080, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921081, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.013156611174388237, "pairs": [], "conservation": 7.66053886991358e-15, "conservation_max": 7.66053886991358e-15}, {"cause": null, "t": 4096.0, "dt": 0.0038313917751839244, "pairs": [], "conservation": 2.3234747459355276e-12, "conservation_max": 2.3234747459355276e-12}]}
+{"seed": 1921082, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921083, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921084, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921085, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 539.4669011148545, "dt": 0.014462246601162233, "pairs": [[31, 32]], "conservation": 3.1086244689504383e-15, "conservation_max": 3.1086244689504383e-15}, {"cause": "named_hill", "t": 539.4820715122136, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 2.7899904608830184e-13, "conservation_max": 2.795541576006144e-13}]}
+{"seed": 1921086, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921087, "status": "no_valid_context", "late": [null, null]}
+{"seed": 1921088, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921089, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921090, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921091, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921092, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921093, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.0020957727713009845, "pairs": [], "conservation": 1.6653345369377348e-15, "conservation_max": 1.6653345369377348e-15}, {"cause": null, "t": 4096.0, "dt": 0.0005939850327827467, "pairs": [], "conservation": 3.1668423087237326e-13, "conservation_max": 3.1668423087237326e-13}]}
+{"seed": 1921094, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921095, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921096, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921097, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921098, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921099, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 323.15419651521404, "dt": 0.01457904615890746, "pairs": [[21, 22]], "conservation": 6.994405055138486e-15, "conservation_max": 6.994405055138486e-15}, {"cause": "named_hill", "t": 323.1455156420409, "dt": 0.03125, "pairs": [[21, 22]], "conservation": 2.667865928174251e-13, "conservation_max": 2.667865928174251e-13}]}
+{"seed": 1921100, "status": "no_valid_context", "late": [null, null]}
+{"seed": 1921101, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 3185.9558425595924, "dt": 0.014449992665551489, "pairs": [[31, 32]], "conservation": 2.7755575615628914e-15, "conservation_max": 2.7755575615628914e-15}, {"cause": "named_hill", "t": 3185.9696029273236, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 5.992983886926595e-13, "conservation_max": 6.010747455320598e-13}]}
+{"seed": 1921102, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921103, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921104, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921105, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.005702267480262735, "pairs": [], "conservation": 3.3306690738754696e-15, "conservation_max": 3.3306690738754696e-15}, {"cause": null, "t": 4096.0, "dt": 0.012030366640952984, "pairs": [], "conservation": 1.7141843500212417e-12, "conservation_max": 1.7141843500212417e-12}]}
+{"seed": 1921106, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921107, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921108, "status": "no_valid_context", "late": [null, null]}
+{"seed": 1921109, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.010829073483619814, "pairs": [], "conservation": 3.774758283725532e-15, "conservation_max": 3.774758283725532e-15}, {"cause": null, "t": 4096.0, "dt": 0.017192592680295316, "pairs": [], "conservation": 2.0264900868482982e-12, "conservation_max": 2.0264900868482982e-12}]}
+{"seed": 1921110, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921111, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921112, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921113, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.005523193597580313, "pairs": [], "conservation": 2.9502275083187834e-16, "conservation_max": 2.9502275083187834e-16}, {"cause": null, "t": 4096.0, "dt": 0.015785262366685326, "pairs": [], "conservation": 1.3213874439088613e-12, "conservation_max": 1.3213874439088613e-12}]}
+{"seed": 1921114, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921115, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921116, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921117, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.004078657456264159, "pairs": [], "conservation": 1.4432899320127035e-15, "conservation_max": 1.4432899320127035e-15}, {"cause": null, "t": 4096.0, "dt": 0.012732965126059623, "pairs": [], "conservation": 1.291189377639057e-12, "conservation_max": 1.291189377639057e-12}]}
+{"seed": 1921118, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921119, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921120, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921121, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.011126135200293836, "pairs": [], "conservation": 2.4424906541753444e-15, "conservation_max": 2.4424906541753444e-15}, {"cause": null, "t": 4096.0, "dt": 0.013313865016235321, "pairs": [], "conservation": 5.0736599680533005e-14, "conservation_max": 5.0736599680533005e-14}]}
+{"seed": 1921122, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921123, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921124, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921125, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.00136240879565683, "pairs": [], "conservation": 3.1086244689504383e-15, "conservation_max": 3.1086244689504383e-15}, {"cause": null, "t": 4096.0, "dt": 0.005181293252800485, "pairs": [], "conservation": 1.4277468096679513e-13, "conservation_max": 1.4277468096679513e-13}]}
+{"seed": 1921126, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921127, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921128, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921129, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.00024232932730023087, "pairs": [], "conservation": 1.9984014443252818e-15, "conservation_max": 1.9984014443252818e-15}, {"cause": null, "t": 4096.0, "dt": 0.012464585047428962, "pairs": [], "conservation": 4.2721381987576024e-13, "conservation_max": 4.2721381987576024e-13}]}
+{"seed": 1921130, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921131, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921132, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921133, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.005376610118635721, "pairs": [], "conservation": 2.4424906541753444e-15, "conservation_max": 2.4424906541753444e-15}, {"cause": null, "t": 4096.0, "dt": 0.002364601795458158, "pairs": [], "conservation": 1.2234657731369225e-13, "conservation_max": 1.2234657731369225e-13}]}
+{"seed": 1921134, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921135, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921136, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921137, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.004009609935474415, "pairs": [], "conservation": 3.774758283725532e-15, "conservation_max": 3.774758283725532e-15}, {"cause": null, "t": 4096.0, "dt": 0.011391831343715528, "pairs": [], "conservation": 8.37108160567368e-13, "conservation_max": 8.37108160567368e-13}]}
+{"seed": 1921138, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921139, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921140, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921141, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921142, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.00021186686728087657, "pairs": [], "conservation": 4.218847493575595e-15, "conservation_max": 4.218847493575595e-15}, {"cause": null, "t": 4096.0, "dt": 0.018552980963030617, "pairs": [], "conservation": 8.539835505416704e-13, "conservation_max": 8.539835505416704e-13}]}
+{"seed": 1921143, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921144, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921145, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.0044910764488390875, "pairs": [], "conservation": 5.995204332975845e-15, "conservation_max": 5.995204332975845e-15}, {"cause": null, "t": 4096.0, "dt": 0.013899831147374012, "pairs": [], "conservation": 2.6201263381153694e-13, "conservation_max": 2.6201263381153694e-13}]}
+{"seed": 1921146, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 407.01318207372685, "dt": 0.014379710457915322, "pairs": [[30, 31]], "conservation": 4.6629367034256575e-15, "conservation_max": 4.6629367034256575e-15}, {"cause": "named_hill", "t": 407.00056558572624, "dt": 0.03125, "pairs": [[30, 31]], "conservation": 7.471413620190385e-14, "conservation_max": 7.572820261457004e-14}]}
+{"seed": 1921147, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921148, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921149, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 293.4653463996655, "dt": 0.014437149530177657, "pairs": [[32, 33]], "conservation": 2.6645352591003757e-15, "conservation_max": 2.886579864025407e-15}, {"cause": "named_hill", "t": 293.46969364656616, "dt": 0.03125, "pairs": [[32, 33]], "conservation": 5.484501741648273e-14, "conservation_max": 5.484501741648273e-14}]}
+{"seed": 1921150, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1357.0796696731613, "dt": 0.014388759897626032, "pairs": [[30, 31]], "conservation": 4.218847493575595e-15, "conservation_max": 4.218847493575595e-15}, {"cause": "named_hill", "t": 1357.0804250367253, "dt": 0.03125, "pairs": [[30, 31]], "conservation": 1.1612932837579137e-13, "conservation_max": 1.1612932837579137e-13}]}
+{"seed": 1921151, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921152, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921153, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921154, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921155, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 343.2263397382077, "dt": 0.014162456438566652, "pairs": [[1, 2]], "conservation": 2.6645352591003757e-15, "conservation_max": 2.6645352591003757e-15}, {"cause": "named_hill", "t": 343.23346152499334, "dt": 0.03125, "pairs": [[1, 2]], "conservation": 4.860556401808935e-13, "conservation_max": 4.860556401808935e-13}]}
+{"seed": 1921156, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921157, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.012737227568874151, "pairs": [], "conservation": 1.3322676295501878e-15, "conservation_max": 1.3322676295501878e-15}, {"cause": null, "t": 4096.0, "dt": 0.009446568248658442, "pairs": [], "conservation": 1.9121441640503942e-13, "conservation_max": 1.9121441640503942e-13}]}
+{"seed": 1921158, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921159, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921160, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921161, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 592.483305308793, "dt": 0.014382948235266847, "pairs": [[27, 28]], "conservation": 1.1102230246251565e-15, "conservation_max": 1.1102230246251565e-15}, {"cause": "named_hill", "t": 592.4876176501255, "dt": 0.03125, "pairs": [[27, 28]], "conservation": 6.916689443414725e-14, "conservation_max": 7.216449660063518e-14}]}
+{"seed": 1921162, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921163, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 611.2671420753468, "dt": 0.014155499068275783, "pairs": [[11, 12]], "conservation": 1.9984014443252818e-15, "conservation_max": 2.220446049250313e-15}, {"cause": "named_hill", "t": 789.0495610141833, "dt": 0.03125, "pairs": [[11, 12]], "conservation": 2.402522625288839e-13, "conservation_max": 2.402522625288839e-13}]}
+{"seed": 1921164, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921165, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.003125036112613627, "pairs": [], "conservation": 1.3322676295501878e-15, "conservation_max": 1.3322676295501878e-15}, {"cause": null, "t": 4096.0, "dt": 0.010834102389281926, "pairs": [], "conservation": 3.091304989766286e-12, "conservation_max": 3.091304989766286e-12}]}
+{"seed": 1921166, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921167, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921168, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921169, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921170, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921171, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921172, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921173, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921174, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921175, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921176, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921177, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1849.3648958279398, "dt": 0.014426249628971915, "pairs": [[31, 32]], "conservation": 1.1102230246251565e-15, "conservation_max": 1.1102230246251565e-15}, {"cause": "named_hill", "t": 1849.370782237345, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 6.090683513093609e-13, "conservation_max": 6.090683513093609e-13}]}
+{"seed": 1921178, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 306.4653490374414, "dt": 0.014594543370143907, "pairs": [[26, 28]], "conservation": 1.7763568394002505e-15, "conservation_max": 1.887379141862766e-15}, {"cause": "named_hill", "t": 306.4880485138498, "dt": 0.03125, "pairs": [[26, 28]], "conservation": 7.87148124459236e-14, "conservation_max": 7.87148124459236e-14}]}
+{"seed": 1921179, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921180, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921181, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921182, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 584.4043709239492, "dt": 0.014389397953774705, "pairs": [[28, 30]], "conservation": 1.7763568394002505e-15, "conservation_max": 1.7763568394002505e-15}, {"cause": "named_hill", "t": 584.4238772818699, "dt": 0.03125, "pairs": [[28, 30]], "conservation": 3.270451732971116e-14, "conservation_max": 3.270451732971116e-14}]}
+{"seed": 1921183, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921184, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921185, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1284.761985220865, "dt": 0.014444187634616659, "pairs": [[31, 32]], "conservation": 3.1086244689504383e-15, "conservation_max": 3.3306690738754696e-15}, {"cause": "named_hill", "t": 1284.7693494377756, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 9.43689570931383e-15, "conservation_max": 9.43689570931383e-15}]}
+{"seed": 1921186, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 3396.4077150872404, "dt": 0.01440432754261846, "pairs": [[23, 24]], "conservation": 2.220446049250313e-16, "conservation_max": 2.220446049250313e-16}, {"cause": "named_hill", "t": 3317.1405196628034, "dt": 0.03125, "pairs": [[27, 28]], "conservation": 1.1295409052536343e-12, "conservation_max": 1.1295409052536343e-12}]}
+{"seed": 1921187, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 296.92523291123763, "dt": 0.014377443458155741, "pairs": [[10, 11]], "conservation": 1.5543122344752192e-15, "conservation_max": 1.5543122344752192e-15}, {"cause": "named_hill", "t": 296.93388210696753, "dt": 0.03125, "pairs": [[10, 11]], "conservation": 3.1608049511078207e-13, "conservation_max": 3.1608049511078207e-13}]}
+{"seed": 1921188, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921189, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1499.534696885849, "dt": 0.014381372696293474, "pairs": [[31, 32]], "conservation": 5.773159728050814e-15, "conservation_max": 5.773159728050814e-15}, {"cause": "named_hill", "t": 1499.550326290126, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 7.274181257344026e-13, "conservation_max": 7.274181257344026e-13}]}
+{"seed": 1921190, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921191, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921192, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921193, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.014144916792824933, "pairs": [], "conservation": 2.3005449541080517e-16, "conservation_max": 2.3005449541080517e-16}, {"cause": null, "t": 4096.0, "dt": 0.0029589601527893216, "pairs": [], "conservation": 1.1459722060180866e-12, "conservation_max": 1.1459722060180866e-12}]}
+{"seed": 1921194, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1256.7419532534284, "dt": 0.014295298237026095, "pairs": [[5, 6]], "conservation": 1.1102230246251565e-15, "conservation_max": 1.1102230246251565e-15}, {"cause": "named_hill", "t": 2007.0794211784155, "dt": 0.03125, "pairs": [[5, 6]], "conservation": 2.9813619369922533e-13, "conservation_max": 2.9813619369922533e-13}]}
+{"seed": 1921195, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 567.5527466080509, "dt": 0.014812301217520217, "pairs": [[31, 32]], "conservation": 2.7755575615628914e-15, "conservation_max": 3.219646771412954e-15}, {"cause": "named_hill", "t": 567.5475622907321, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 2.7267077484793845e-13, "conservation_max": 2.7267077484793845e-13}]}
+{"seed": 1921196, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921197, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.003371860033582634, "pairs": [], "conservation": 1.1102230246251565e-15, "conservation_max": 1.1102230246251565e-15}, {"cause": null, "t": 4096.0, "dt": 0.014931582187959983, "pairs": [], "conservation": 1.2512213487525514e-13, "conservation_max": 1.2512213487525514e-13}]}
+{"seed": 1921198, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921199, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921200, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921201, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921202, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 637.7121493149635, "dt": 0.014429650128588474, "pairs": [[21, 22]], "conservation": 3.1086244689504383e-15, "conservation_max": 3.1086244689504383e-15}, {"cause": "named_hill", "t": 637.7176837011052, "dt": 0.03125, "pairs": [[21, 22]], "conservation": 8.11906097908377e-13, "conservation_max": 8.161249454019526e-13}]}
+{"seed": 1921203, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921204, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921205, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921206, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 481.4172211044843, "dt": 0.013841147868003351, "pairs": [[27, 28]], "conservation": 6.661338147750939e-16, "conservation_max": 6.661338147750939e-16}, {"cause": "named_hill", "t": 481.42335693059016, "dt": 0.03125, "pairs": [[27, 28]], "conservation": 4.0023540037736893e-13, "conservation_max": 4.0023540037736893e-13}]}
+{"seed": 1921207, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921208, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921209, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.0068851819981854915, "pairs": [], "conservation": 2.220446049250313e-15, "conservation_max": 2.220446049250313e-15}, {"cause": null, "t": 4096.0, "dt": 0.013482636789253028, "pairs": [], "conservation": 4.1588954502458364e-13, "conservation_max": 4.1588954502458364e-13}]}
+{"seed": 1921210, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921211, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921212, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921213, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.008292447950160339, "pairs": [], "conservation": 2.220446049250313e-16, "conservation_max": 2.220446049250313e-16}, {"cause": null, "t": 4096.0, "dt": 0.01368133700269176, "pairs": [], "conservation": 6.991074386064611e-13, "conservation_max": 6.991074386064611e-13}]}
+{"seed": 1921214, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921215, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921216, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921217, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921218, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921219, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921220, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921221, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.008515555690604953, "pairs": [], "conservation": 7.771561172376096e-16, "conservation_max": 7.771561172376096e-16}, {"cause": null, "t": 4096.0, "dt": 0.011926356443919766, "pairs": [], "conservation": 2.856825886965453e-12, "conservation_max": 2.856825886965453e-12}]}
+{"seed": 1921222, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921223, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921224, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921225, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921226, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921227, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921228, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921229, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.005953408949691668, "pairs": [], "conservation": 6.661338147750939e-15, "conservation_max": 6.661338147750939e-15}, {"cause": null, "t": 4096.0, "dt": 0.015440360180075854, "pairs": [], "conservation": 1.4706014184184824e-12, "conservation_max": 1.4706014184184824e-12}]}
+{"seed": 1921230, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 287.5780838924608, "dt": 0.014433965876582007, "pairs": [[2, 3]], "conservation": 2.220446049250313e-15, "conservation_max": 2.220446049250313e-15}, {"cause": "named_hill", "t": 335.9236811980252, "dt": 0.03125, "pairs": [[13, 14]], "conservation": 1.2734258092450546e-13, "conservation_max": 1.2734258092450546e-13}]}
+{"seed": 1921231, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921232, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921233, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.013447735223122698, "pairs": [], "conservation": 6.994405055138486e-15, "conservation_max": 6.994405055138486e-15}, {"cause": null, "t": 4096.0, "dt": 0.015211638610700174, "pairs": [], "conservation": 7.114309141798003e-13, "conservation_max": 7.114309141798003e-13}]}
+{"seed": 1921234, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921235, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921236, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921237, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.003478889519432342, "pairs": [], "conservation": 3.3306690738754696e-15, "conservation_max": 3.3306690738754696e-15}, {"cause": null, "t": 4096.0, "dt": 0.016410386112248453, "pairs": [], "conservation": 1.8618440122963875e-13, "conservation_max": 1.8618440122963875e-13}]}
+{"seed": 1921238, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921239, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1396.8898764777603, "dt": 0.014196689541072045, "pairs": [[29, 31]], "conservation": 1.1102230246251565e-15, "conservation_max": 1.5543122344752192e-15}, {"cause": "named_hill", "t": 1351.702548832785, "dt": 0.03125, "pairs": [[8, 9]], "conservation": 2.8488322811881517e-13, "conservation_max": 2.914335439641036e-13}]}
+{"seed": 1921240, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921241, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1258.6557941254694, "dt": 0.014437115603347907, "pairs": [[29, 30]], "conservation": 1.8534907419400143e-16, "conservation_max": 3.3306690738754696e-16}, {"cause": "named_hill", "t": 1258.6542444637914, "dt": 0.03125, "pairs": [[29, 30]], "conservation": 1.7252865802674933e-13, "conservation_max": 1.7252865802674933e-13}]}
+{"seed": 1921242, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.008652947555164527, "pairs": [], "conservation": 6.661338147750939e-16, "conservation_max": 6.661338147750939e-16}, {"cause": null, "t": 4096.0, "dt": 0.0014205354287301904, "pairs": [], "conservation": 1.87960758069039e-13, "conservation_max": 1.87960758069039e-13}]}
+{"seed": 1921243, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921244, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921245, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 1214.7564799612808, "dt": 0.014423935450411011, "pairs": [[31, 32]], "conservation": 2.4424906541753444e-15, "conservation_max": 2.4424906541753444e-15}, {"cause": "named_hill", "t": 1214.7696726824151, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 9.14379683081279e-13, "conservation_max": 9.14379683081279e-13}]}
+{"seed": 1921246, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921247, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921248, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921249, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 2087.786129808618, "dt": 0.01441530543045602, "pairs": [[31, 32]], "conservation": 1.7763568394002505e-15, "conservation_max": 1.7763568394002505e-15}, {"cause": "named_hill", "t": 2087.810235393302, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 1.48947520983711e-12, "conservation_max": 1.48947520983711e-12}]}
+{"seed": 1921250, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 328.61598381210104, "dt": 0.014407680528402037, "pairs": [[4, 5]], "conservation": 2.4424906541753444e-15, "conservation_max": 2.4424906541753444e-15}, {"cause": "named_hill", "t": 328.6119061977754, "dt": 0.03125, "pairs": [[4, 5]], "conservation": 2.324807013565078e-13, "conservation_max": 2.324807013565078e-13}]}
+{"seed": 1921251, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921252, "status": "measured_earlier_event", "late": [1, 1]}
+{"seed": 1921253, "status": "direct_repeated_long", "late": [0, 1], "tracks": [{"cause": "named_hill", "t": 4036.959200094496, "dt": 0.013995819553602462, "pairs": [[31, 32]], "conservation": 3.4416913763379853e-15, "conservation_max": 3.4416913763379853e-15}, {"cause": "named_hill", "t": 4036.9591104910633, "dt": 0.03125, "pairs": [[31, 32]], "conservation": 3.552713678800501e-13, "conservation_max": 3.5571545708990016e-13}]}
+{"seed": 1921254, "status": "direct_repeated_long", "late": [0, 0], "tracks": [{"cause": null, "t": 4096.0, "dt": 0.005039039672185516, "pairs": [], "conservation": 6.661338147750939e-16, "conservation_max": 6.661338147750939e-16}, {"cause": null, "t": 4096.0, "dt": 0.011822868988650191, "pairs": [], "conservation": 2.8965718712470334e-13, "conservation_max": 2.8965718712470334e-13}]}
+{"seed": 1921255, "status": "direct_repeated_long", "late": [1, 1], "tracks": [{"cause": "named_hill", "t": 273.05826947616185, "dt": 0.014400084939795861, "pairs": [[1, 2]], "conservation": 2.886579864025407e-15, "conservation_max": 3.552713678800501e-15}, {"cause": "named_hill", "t": 273.0782036711278, "dt": 0.03125, "pairs": [[1, 2]], "conservation": 1.5165646516379638e-13, "conservation_max": 1.574296248918472e-13}]}

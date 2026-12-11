@@ -1,0 +1,80 @@
+{
+  "rule_sha256": "18ec32d4d235210df77adfc6419d6020fc80c942e289b61718da9ad6971c574a",
+  "reference_sha256": "cf6aa7ca42398abfcc1d67a54e92030a0f79a221737779a49069a39aae3e2806",
+  "scores": {
+    "random_spacings_1024": {
+      "passed": true,
+      "after_context": 251,
+      "known": 248,
+      "served": 247,
+      "events": 204,
+      "risk": 0.786347266829337,
+      "observed": 0.8259109311740891,
+      "bias_interval": [
+        -0.07891550618478047,
+        -0.0012293267340802874
+      ],
+      "brier": 0.05186591115854929,
+      "brier_difference_interval": [
+        -0.13628075796054465,
+        -0.05364433653442085
+      ]
+    },
+    "random_spacings_4096": {
+      "passed": true,
+      "after_context": 251,
+      "known": 251,
+      "served": 250,
+      "events": 220,
+      "risk": 0.863986258370035,
+      "observed": 0.88,
+      "bias_interval": [
+        -0.053732804573660004,
+        0.02021222692299637
+      ],
+      "brier": 0.04648720840830071,
+      "brier_difference_interval": [
+        -0.09760842698055065,
+        -0.02392659015610913
+      ]
+    },
+    "smooth_challenge_1024": {
+      "passed": false,
+      "after_context": 256,
+      "known": 256,
+      "served": 254,
+      "events": 173,
+      "risk": 0.5478119371077745,
+      "observed": 0.6811023622047244,
+      "bias_interval": [
+        -0.19980460644905995,
+        -0.06985971900925583
+      ],
+      "brier": 0.15604538205581503,
+      "brier_difference_interval": [
+        -0.13310594394112074,
+        -0.005776409234856246
+      ]
+    },
+    "smooth_challenge_4096": {
+      "passed": false,
+      "after_context": 256,
+      "known": 254,
+      "served": 252,
+      "events": 207,
+      "risk": 0.6978488386284637,
+      "observed": 0.8214285714285714,
+      "bias_interval": [
+        -0.17825195833414142,
+        -0.06786886558775426
+      ],
+      "brier": 0.11444308171428746,
+      "brier_difference_interval": [
+        -0.08647815493492361,
+        0.014909315084389257
+      ]
+    }
+  },
+  "forecast_sha256": "2aa87927c0ba3f25fe53f449151ee5baf3a3742cf822d43563f62426c678679e",
+  "tested_seeds": 256
+}

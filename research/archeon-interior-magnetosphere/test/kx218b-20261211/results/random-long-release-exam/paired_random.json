@@ -1,0 +1,69 @@
+{
+  "cohort": "paired_random",
+  "score": {
+    "1024": {
+      "passed": true,
+      "issues": [],
+      "n": 247,
+      "events": 204,
+      "brier": 0.051865910520007365,
+      "bias_interval": [
+        -0.07819950147885864,
+        -0.0006724742334631199
+      ],
+      "vs_prevalence_interval": [
+        -0.13934102427288456,
+        -0.05105335136768628
+      ],
+      "vs_256P_plateau_interval": [
+        -0.04637439329607648,
+        -0.010940578412845606
+      ],
+      "known": 248,
+      "after_context": 251
+    },
+    "4096": {
+      "passed": true,
+      "issues": [],
+      "n": 250,
+      "events": 220,
+      "brier": 0.046487208693473545,
+      "bias_interval": [
+        -0.05386390564067593,
+        0.0223727819275889
+      ],
+      "vs_prevalence_interval": [
+        -0.1000653832240683,
+        -0.021375033995350443
+      ],
+      "vs_256P_plateau_interval": [
+        -0.10517400442012531,
+        -0.03540015524424181
+      ],
+      "known": 251,
+      "after_context": 251
+    }
+  },
+  "draws": 256,
+  "parent_sha256": "f4306cbb629555ae5bb2a18d1de42935852ee5e0a51a4b0ea16608e12880239a",
+  "late_sha256": "2aa87927c0ba3f25fe53f449151ee5baf3a3742cf822d43563f62426c678679e",
+  "design_sha256": "9e288af5fb16db9ec034069a19f9ded41efe949c3fd62f5a0686ad4fcc8fa050",
+  "outside_real_system": {
+    "status": "outside_registered_random_spacing_ensemble"
+  },
+  "first_example": {
+    "status": "conditional_long_random_spacing_clock",
+    "seed": 2041000,
+    "conditioning_P": 1,
+    "horizons_P": [
+      1024,
+      4096
+    ],
+    "cumulative_risk": [
+      0.9999837854282682,
+      0.999999022367017
+    ],
+    "parent_256P_diagnostic": 0.999108952184096,
+    "scope": "Distribution-specific first Hill encounter or earlier physical contact in a generated gas-free 34-body architecture."
+  }
+}

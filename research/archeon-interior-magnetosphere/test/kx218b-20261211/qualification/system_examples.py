@@ -18,8 +18,11 @@ def sha(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
 
 
-def prepare(path,target,parent):
-    model=from_parent(parent).eval()
+def prepare(path,target,parent,whole_parent=False):
+    if whole_parent:
+        from system_forecast import load_system_model
+        model,_=load_system_model(parent)
+    else:model=from_parent(parent).eval()
     series=[];local=[];pairs=[];systems=[];meta=[];trio_offset=[0];pair_offset=[0]
     skipped={}
     for line in path.read_text().splitlines():
@@ -67,6 +70,6 @@ def prepare(path,target,parent):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("input",type=Path)
-    p.add_argument("output",type=Path);p.add_argument("parent",type=Path);a=p.parse_args()
+    p.add_argument("output",type=Path);p.add_argument("parent",type=Path);p.add_argument("--whole-parent",action="store_true");a=p.parse_args()
     torch.set_num_threads(1)
-    prepare(a.input,a.output,a.parent)
+    prepare(a.input,a.output,a.parent,a.whole_parent)

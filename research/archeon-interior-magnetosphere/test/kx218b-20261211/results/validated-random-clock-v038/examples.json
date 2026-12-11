@@ -1,0 +1,47 @@
+[
+  {
+    "status": "conditional_long_random_spacing_clock",
+    "seed": 1941000,
+    "conditioning_P": 1,
+    "horizons_P": [
+      1024,
+      4096
+    ],
+    "cumulative_risk": [
+      0.9999297952997944,
+      0.9999915590491696
+    ],
+    "parent_256P_diagnostic": 0.9975207069220685,
+    "scope": "Distribution-specific first Hill encounter or earlier physical contact in a generated gas-free 34-body architecture."
+  },
+  {
+    "status": "conditional_long_random_spacing_clock",
+    "seed": 2041000,
+    "conditioning_P": 1,
+    "horizons_P": [
+      1024,
+      4096
+    ],
+    "cumulative_risk": [
+      0.9999837854282682,
+      0.999999022367017
+    ],
+    "parent_256P_diagnostic": 0.999108952184096,
+    "scope": "Distribution-specific first Hill encounter or earlier physical contact in a generated gas-free 34-body architecture."
+  },
+  {
+    "status": "conditional_long_random_spacing_clock",
+    "seed": 3371000,
+    "conditioning_P": 1,
+    "horizons_P": [
+      1024,
+      4096
+    ],
+    "cumulative_risk": [
+      0.9998538131805149,
+      0.9999793822769851
+    ],
+    "parent_256P_diagnostic": 0.9956120554758288,
+    "scope": "Distribution-specific first Hill encounter or earlier physical contact in a generated gas-free 34-body architecture."
+  }
+]

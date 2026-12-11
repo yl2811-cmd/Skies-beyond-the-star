@@ -1,0 +1,9 @@
+{
+  "original_scope": "compact-whole-long.json sampled the independent-spacing 32-embryo + two giant Newtonian generator. This still excludes the smooth-chain experiment and registered Archeon, even when masses and adjacent ratios happen to fit.",
+  "prospective": {"first_seed":3371000,"count":512,"horizons":[1024,4096]},
+  "checkpoint": "Freeze the existing conditional late coefficients and the 256-period 34-body prior. No parameter refit. Reject this stage unless ALL of the original test, the paired random law test, and the new 512 independent draws meet both horizons through the same public algorithm.",
+  "gate": {"minimum_after_context":128,"minimum_events_and_survivors":20,"min_known_fraction":0.90,"min_served_fraction":0.90,"max_abs_bias":0.08,"max_brier_regression":0.01,"multiple_comparisons":12,"resamples":5000},
+  "baselines": "Compare by whole seed with the TRAINING-set prevalence at the horizon and retaining the frozen 256-period risk without new hazard. Do not select only cases known to experience an event.",
+  "interface": "Accept only the registered statistical birth generator and a seed. Explicit user-supplied systems, unresolved disks, and correlated spacings cannot receive this distribution-specific certificate. A future custom-system clock needs a broader confirmation.",
+  "negative_control": "Always display the separately measured failures for smooth spacing at 1024 and 4096 periods. A passing narrow component does not promote the global model."
+}

@@ -1,0 +1,13 @@
+{
+  "scope":"Newtonian 32 embryos plus two exterior giant planets; no gas, continuum, or extra disk members. The registered root is never read by the generator.",
+  "reference":"Both first named Hill passage and earlier finite-radius contact tracked by independent IAS15/BS runs.",
+  "epochs_P":[1,4,16,64,256],
+  "stellar_mass_solar":[0.72,1.18],"inner_axis_au":[0.40,1.1],"rock_q":[2e-8,9e-7],
+  "adjacent_rock_axis_ratio":[1.015,1.085],"rock_to_giant_axis_ratio":[1.08,1.45],"giant_to_giant_axis_ratio":[1.65,3.3],
+  "inner_giant_q":[1.2e-4,1.4e-3],"outer_giant_q":[2e-5,3.5e-4],
+  "spacing_mixture":"Every fourth seed (index mod 4 equals 1) uses the wider half of the inner spacing interval to include quiet controls; other seeds sample the full interval.",
+  "quiet_e":[0.00005,0.022],"excited_e":[0.003,0.07],"i_rad":[0.00003,0.015],
+  "train":{"first_seed":1921000,"count":512},"validation":{"first_seed":1931000,"count":128},"test":{"first_seed":1941000,"count":256},
+  "gate":{"max_abs_bias":0.08,"max_brier_regression":0.01,"min_positive_families":20,"min_after_context":64,"min_known_fraction":0.9},
+  "application":"The named-only Archeon subsystem is an explicitly counterfactual application. Restoring its statistical disk and native force inventory still requires separate validation."
+}
