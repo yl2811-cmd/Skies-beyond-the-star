@@ -1,0 +1,6 @@
+{
+  "schema": "kx218b-conditional-survival-1",
+  "composition": "conditional_survival_after_16P",
+  "formula": "S_new(t)=S_geometry(16)*S_parent(t)/S_parent(16) for t>=16",
+  "calibrated_parameters": 0
+}

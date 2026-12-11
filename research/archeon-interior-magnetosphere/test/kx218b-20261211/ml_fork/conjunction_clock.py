@@ -64,16 +64,34 @@ class ConjunctionClock(nn.Module):
 
 
 def load_model(weight):
-    ck=torch.load(weight,map_location="cpu",weights_only=True);net=ConjunctionClock()
-    if ck["schema"]!=SCHEMA:raise ValueError("incompatible conjunction clock")
+    ck=torch.load(weight,map_location="cpu",weights_only=True)
+    if ck["schema"]==SCHEMA:net=ConjunctionClock()
+    elif ck["schema"]=="kx218b-variational-conjunction-1":
+        from perturbed_conjunction import ProjectedClock
+        net=ProjectedClock()
+    else:raise ValueError("incompatible conjunction clock")
     net.load_state_dict(ck["model"]);return net.eval()
 
 
 @torch.no_grad()
-def refine(net,row,pred):
+def refine(net,row,pred,composition="cap_at_64P"):
     if not eligible(row) or pred.get("status")!="whole_system_research_prediction":return pred
-    early=net(torch.tensor(encounter_inputs(row)[None,:]))[0].numpy()
+    method=encounter_inputs
+    if getattr(net,"variational",False):
+        from perturbed_conjunction import features
+        method=features
+    early=net(torch.tensor(method(row)[None,:]))[0].numpy()
     prob=np.array(pred["cumulative_first_event_probability"])
-    prob[:2]=np.minimum(early,prob[2])
+    if composition=="cap_at_64P":
+        prob[:2]=np.minimum(early,prob[2])
+    elif composition=="conditional_survival_after_16P":
+        conditioning_survival=1.-prob[1]
+        if conditioning_survival<=1e-12:
+            return dict(pred,early_method="original clock; post-16P conditional survival numerically unresolved")
+        conditional=(1-prob[2:])/conditioning_survival
+        prob[2:]=1-(1-early[1])*np.clip(conditional,0.,1.)
+        prob[:2]=early
+    else:raise ValueError("unknown clock composition")
     return dict(pred,cumulative_first_event_probability=prob.tolist(),
-                early_method="learned osculating-conjunction geometry, 1–16 inner periods")
+                early_method=("learned perturbed-Kepler conjunction, 1–16 inner periods" if getattr(net,"variational",False)
+                              else "learned osculating-conjunction geometry, 1–16 inner periods"),composition=composition)

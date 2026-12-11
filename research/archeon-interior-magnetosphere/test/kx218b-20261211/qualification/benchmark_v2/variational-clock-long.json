@@ -1,0 +1,10 @@
+{
+  "role":"variational_long_confirmation",
+  "start_seed":9080000,
+  "families":1024,
+  "horizon_inner_periods":1024,
+  "variants":["wide_control","near_resonance","crossing"],
+  "note":"Fresh complete-horizon families after fixing the variational conjunction weights. Joint confirmation of 16, 256 and 1024P under the original absolute, bias, coverage and paired regression thresholds.",
+  "conjunction_weight_sha256":"0329df5065ac6bc1a7c586b161e717dcaec8a15358986182593883c452875e08",
+  "training_allowed":false
+}

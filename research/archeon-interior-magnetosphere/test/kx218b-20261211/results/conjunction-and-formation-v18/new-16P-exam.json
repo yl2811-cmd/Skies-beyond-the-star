@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "status": "scored",
+  "role": "perturbation_replication",
+  "rows": 6144,
+  "birth_families": 2048,
+  "after_context": 6127,
+  "statuses": {
+    "whole_system_research_prediction": 6021,
+    "outside_whole_system_support": 106
+  },
+  "scores": {
+    "16": {
+      "known": 6106,
+      "served": 6001,
+      "positive_families": 114,
+      "negative_families": 2013,
+      "fraction": 0.9828037995414347,
+      "reference_type_disagreement": 0.0,
+      "predicted": 0.019007926324152425,
+      "observed": 0.018996833861023164,
+      "brier": 0.00330982757579326,
+      "brier_ci": [
+        0.0016932578216725656,
+        0.005240817715180523
+      ],
+      "signed_bias_ci": [
+        -0.0021031116160200813,
+        0.0020708737890757067
+      ],
+      "paired_regression_ci": [
+        -0.006199236121107057,
+        -0.0020939572791287605
+      ],
+      "vs_constant_ci": [
+        -0.019964212045074058,
+        -0.01105427661142585
+      ],
+      "issues": [],
+      "variant_coverage": {
+        "wide_control": 0.98291015625,
+        "near_resonance": 0.98291015625,
+        "crossing": 0.9825870646766169
+      }
+    }
+  },
+  "failures": []
+}

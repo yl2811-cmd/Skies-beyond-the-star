@@ -1,0 +1,11 @@
+{
+  "role":"perturbation_replication",
+  "first_seed":9021000,
+  "families":2048,
+  "variants":["wide_control","near_resonance","crossing"],
+  "horizon_P":16,
+  "source":"Original registered birth law, independent new phases, IAS15 and BS. Reuse the frozen sibling gate including the absolute gain over constant of 0.005.",
+  "candidate":"variational Kepler conjunction plus a supervised residual selected only on train and validation",
+  "conditioning":"one physical orbit at the birth; the remaining trajectory used for features is a linearized perturbation of independent Kepler ellipses",
+  "test_split_training_allowed":false
+}

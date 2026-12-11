@@ -1,0 +1,20 @@
+{
+  "source_seed": 9080000,
+  "layout": "crossing",
+  "edges": [
+    4,
+    16,
+    64,
+    256,
+    1024
+  ],
+  "probabilities": [
+    1.1682510375976562e-05,
+    8.153915405273438e-05,
+    0.21003965432607863,
+    0.4374067620452794,
+    0.6264128566162936
+  ],
+  "early_method": "learned perturbed-Kepler conjunction, 1\u201316 inner periods",
+  "composition": "conditional_survival_after_16P"
+}

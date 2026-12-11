@@ -1,0 +1,160 @@
+{
+  "component": "8-body sibling whole-system first-event clock",
+  "release_sha256": "ee7a582b8b0b26fac031baf9e0629e3e85c314d37d3b87105a780c23d277202a",
+  "exam_specs": {
+    "benchmark_v1/gates.json": "2be976eabc7885a790881c10129addecb807a06153e71cc22357ebb51a13222d",
+    "benchmark_v2/conjunction-replication.json": "5d655c885ca2ea4d451b3ac3d6c145104384d4e4eff6cd518b86de8e0ef07fb6",
+    "benchmark_v2/variational-clock-long.json": "003fda3b2e8663126bbc12935927ba814cdd48099923fe69bc141230236290c4",
+    "benchmark_v1/siblings.json": "5cb5705e5e6c9fe48ba330fba144f18a1d4983c1125e3f81535f42100eb67eab"
+  },
+  "evaluations": {
+    "16P": {
+      "file": "../conjunction-and-formation-v18/new-16P-exam.json",
+      "sha256": "c532882e325c3f67986c4a749a33238227712128ad244c93c22ac79a345a73c6",
+      "independent_birth_families": 2048,
+      "scores": {
+        "16": {
+          "known": 6106,
+          "served": 6001,
+          "positive_families": 114,
+          "negative_families": 2013,
+          "fraction": 0.9828037995414347,
+          "reference_type_disagreement": 0.0,
+          "predicted": 0.019007926324152425,
+          "observed": 0.018996833861023164,
+          "brier": 0.00330982757579326,
+          "brier_ci": [
+            0.0016932578216725656,
+            0.005240817715180523
+          ],
+          "signed_bias_ci": [
+            -0.0021031116160200813,
+            0.0020708737890757067
+          ],
+          "paired_regression_ci": [
+            -0.006199236121107057,
+            -0.0020939572791287605
+          ],
+          "vs_constant_ci": [
+            -0.019964212045074058,
+            -0.01105427661142585
+          ],
+          "issues": [],
+          "variant_coverage": {
+            "wide_control": 0.98291015625,
+            "near_resonance": 0.98291015625,
+            "crossing": 0.9825870646766169
+          }
+        }
+      }
+    },
+    "all": {
+      "file": "../conjunction-and-formation-v18/all-horizon-confirmation.json",
+      "sha256": "72d2b0552462029fc65511901bb9c67b80d4e0faad8347f141f8bf3d1bb3720e",
+      "independent_birth_families": 1024,
+      "scores": {
+        "16": {
+          "known": 3062,
+          "served": 3008,
+          "positive_families": 46,
+          "negative_families": 1006,
+          "fraction": 0.9823644676681907,
+          "reference_type_disagreement": 0.0,
+          "predicted": 0.017455486382575745,
+          "observed": 0.015292553191489361,
+          "brier": 0.0034220723301140008,
+          "brier_ci": [
+            0.0012418375780251978,
+            0.006306279438280276
+          ],
+          "signed_bias_ci": [
+            -0.0009239331323612774,
+            0.00503664583839211
+          ],
+          "paired_regression_ci": [
+            -0.005002968487002077,
+            0.000569494004168711
+          ],
+          "vs_constant_ci": [
+            -0.017580091556842658,
+            -0.005736895349803787
+          ],
+          "issues": [],
+          "variant_coverage": {
+            "wide_control": 0.982421875,
+            "near_resonance": 0.982421875,
+            "crossing": 0.9822485207100592
+          }
+        },
+        "256": {
+          "known": 3040,
+          "served": 2987,
+          "positive_families": 456,
+          "negative_families": 1006,
+          "fraction": 0.9825657894736842,
+          "reference_type_disagreement": 0.0,
+          "predicted": 0.18942377661534612,
+          "observed": 0.1526615333110144,
+          "brier": 0.08032782175373497,
+          "brier_ci": [
+            0.07626191559559863,
+            0.08458605409183642
+          ],
+          "signed_bias_ci": [
+            0.022033300026126683,
+            0.050924564815977694
+          ],
+          "paired_regression_ci": [
+            -0.002820308641991258,
+            0.00010676939543006911
+          ],
+          "vs_constant_ci": [
+            -0.05967940564228326,
+            -0.03886296680949955
+          ],
+          "issues": [],
+          "variant_coverage": {
+            "wide_control": 0.982421875,
+            "near_resonance": 0.982421875,
+            "crossing": 0.9828629032258065
+          }
+        },
+        "1024": {
+          "known": 3054,
+          "served": 3001,
+          "positive_families": 730,
+          "negative_families": 1006,
+          "fraction": 0.9826457105435494,
+          "reference_type_disagreement": 0.0,
+          "predicted": 0.2523998056111001,
+          "observed": 0.2432522492502499,
+          "brier": 0.06644788740514028,
+          "brier_ci": [
+            0.06056655847322284,
+            0.07232672619019605
+          ],
+          "signed_bias_ci": [
+            -0.0036308267626695492,
+            0.022325464185731402
+          ],
+          "paired_regression_ci": [
+            2.5721405302358268e-05,
+            0.0010537402543307683
+          ],
+          "vs_constant_ci": [
+            -0.1288493637881513,
+            -0.10637296026916307
+          ],
+          "issues": [],
+          "variant_coverage": {
+            "wide_control": 0.982421875,
+            "near_resonance": 0.982421875,
+            "crossing": 0.9831013916500994
+          }
+        }
+      }
+    }
+  },
+  "full_system_formation_release": false,
+  "scope": "Unforced, eight named bodies (four interior rocky, four exterior giant), no statistical field in these external cohorts; thresholds apply only at examined horizons."
+}

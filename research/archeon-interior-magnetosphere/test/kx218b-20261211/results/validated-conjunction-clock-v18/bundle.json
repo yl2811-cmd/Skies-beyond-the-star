@@ -1,0 +1,19 @@
+{
+  "version": "0.18.0-clock",
+  "qualification": "passed for the scoped sibling instability clock only",
+  "components": {
+    "system_clock": {
+      "file": "../system-clock-v7/system-clock.pt",
+      "sha256": "17fa2adf916666f2d71b71f32600521c7b67fe65098d13aef576fc6ec52933be"
+    },
+    "conjunction": {
+      "file": "../perturbed-conjunction-candidate/conjunction.pt",
+      "sha256": "0329df5065ac6bc1a7c586b161e717dcaec8a15358986182593883c452875e08"
+    },
+    "clock_coupling": {
+      "file": "../clock-coupling-v10/clock-coupling.json",
+      "sha256": "8c41ce9a4ec0f0aad58569efbc365f127627a8acf8483aa7cf2e72cf5054775d"
+    }
+  },
+  "release_scope": "undamped_solar_sibling_clock"
+}
