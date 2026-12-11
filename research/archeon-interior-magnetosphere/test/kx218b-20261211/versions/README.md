@@ -1,0 +1,8 @@
+# KX218B model versions
+
+| Git tag | Artifact and validation |
+| --- | --- |
+| `kx218b-v0.0.0` | [Unmodified upstream SPOCK 2.1.1 sdist, weights, license and baseline checks](v0.0.0/README.md) |
+| `kx218b-v0.1.0` | [First Hill-encounter fine-tune, checkpoint and evaluation](v0.1.0/README.md) |
+
+Each tag identifies a fixed Git snapshot in the KX218B backup history. Download the linked artifact from its tagged snapshot, or recover it with `git show TAG:REPOSITORY_PATH > LOCAL_FILE` from a clone. Verify the archive or checkpoint SHA-256 against its version notes before use.
