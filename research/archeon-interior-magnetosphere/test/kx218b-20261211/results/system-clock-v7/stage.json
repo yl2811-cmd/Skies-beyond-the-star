@@ -1,0 +1,9 @@
+{
+  "version": "0.7.0",
+  "bundle_sha256": "8d232ded257e4de1f63f2da43c47dac72c7998f28ccfaf991e0c3cb3d52908ba",
+  "sha256": "17fa2adf916666f2d71b71f32600521c7b67fe65098d13aef576fc6ec52933be",
+  "verified_finite_disk_examples": 3,
+  "maximum_probability_replay_error": 5.960464477539063e-08,
+  "scope": "first event after one inner orbit, finite disk members and Newtonian stars; no validated long orbital propagation",
+  "released_for_production": false
+}

@@ -1,5 +1,6 @@
 """Restore the whole-system clock through the common request entry and verify its independent holdout."""
 import hashlib
+import argparse
 import json
 import os
 from pathlib import Path
@@ -23,12 +24,12 @@ def assemble(parent,root,version,components):
     path=root/"bundle.json";path.write_text(json.dumps(bundle,indent=2)+"\n");return path
 
 
-def verify(root):
+def verify(root,parent=None,version="0.5.0"):
     report=json.loads((root/"system-training.json").read_text());model=root/"system-clock.pt"
     assert hashlib.sha256(model.read_bytes()).hexdigest()==report["sha256"]
     assert (root/"weight-archive"/(report["sha256"]+".pt")).read_bytes()==model.read_bytes()
     if report["encoder_final_layer_l2_delta"]<=0:raise ValueError("parent SPOCK feature layer stayed fixed")
-    bundle=assemble(root.parent/"relative-flyby-v4/bundle.json",root,"0.5.0",dict(system_clock=model))
+    bundle=assemble(parent or root.parent/"relative-flyby-v4/bundle.json",root,version,dict(system_clock=model))
     with np.load(root/"system-holdout.npz") as hold:
         p=hold["system_probability"];y=hold["labels"]
         if np.any(np.diff(p,axis=1)<-1e-7):raise ValueError("cumulative risk decreases")
@@ -53,7 +54,7 @@ def verify(root):
                 if len(successes)>=3:break
             if len(successes)>=3:break
     if len(successes)<3:raise ValueError("too few restored physical inputs")
-    rec=dict(version="0.5.0",bundle_sha256=hashlib.sha256(bundle.read_bytes()).hexdigest(),
+    rec=dict(version=version,bundle_sha256=hashlib.sha256(bundle.read_bytes()).hexdigest(),
         sha256=report["sha256"],verified_finite_disk_examples=len(successes),maximum_probability_replay_error=max(successes),
         scope="first event after one inner orbit, finite disk members and Newtonian stars; no validated long orbital propagation",
         released_for_production=False)
@@ -61,4 +62,6 @@ def verify(root):
 
 
 if __name__=="__main__":
-    torch.set_num_threads(1);verify(ROOT/"results/system-clock-v5")
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("--root",type=Path,default=ROOT/"results/system-clock-v5")
+    p.add_argument("--parent",type=Path);p.add_argument("--version",default="0.5.0")
+    a=p.parse_args();torch.set_num_threads(1);verify(a.root,a.parent,a.version)

@@ -16,7 +16,7 @@ from orbit_pilot import state
 from system_reference import track
 
 
-def decode_system(cfg):
+def decode_system(cfg,named_q_bounds=None):
     star=cfg["star"];unit=float(star["mass_msun"])
     bodies=sorted(cfg["bodies"],key=lambda b:b["a_au"]);members=cfg.get("disk_members",[])
     ids=[r["id"] for r in bodies+members]
@@ -45,7 +45,7 @@ def decode_system(cfg):
             raise ValueError("invalid mass, radius or bound orbit")
         if index>=len(bodies) and b.get("multiplicity",1)!=1:return None,"requires_individual_member_mass"
         if index<len(bodies):
-            ranges=[(10**-7.7,10**-4.8),(10**-4.4,10**-2.3)]
+            ranges=named_q_bounds or [(10**-7.7,10**-4.8),(10**-4.4,10**-2.3)]
             low,high=ranges[0 if index<nrock else 1]
             if not low<=q/unit<=high:return None,"named_mass_outside_training"
         axes.append(a/scale)
@@ -81,10 +81,10 @@ def load_system_model(path):
 
 @torch.no_grad()
 def forecast_loaded(model,ck,cfg):
-    row,reason=decode_system(cfg)
+    row,reason=decode_system(cfg,ck.get("named_q_bounds"))
     if reason:return dict(status="outside_whole_system_support",reason=reason)
     ratio=row["outer_giant_ratio"]
-    lo,hi=1.35,2.7
+    lo,hi=ck.get("rock_to_giant_ratio_bounds",[1.35,2.7])
     if ratio is not None and not lo<=ratio<=hi:
         return dict(status="outside_whole_system_support",reason="outer_giant_gap",ratio=ratio,trained_bounds=[lo,hi])
     feedback=cfg.get("disk_feedback",True)

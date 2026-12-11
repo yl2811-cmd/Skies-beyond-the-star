@@ -114,6 +114,12 @@ def train(args):
     sets={k:[r for r in rows if (r.get("role") or split(r["seed"]))==k] for k in ("train","validation","test")}
     torch.manual_seed(21805);rng=np.random.default_rng(21805);torch.set_num_threads(1)
     model=from_parent(args.parent)
+    warm_sha=None
+    if args.warm_start:
+        warm=torch.load(args.warm_start,map_location="cpu",weights_only=True)
+        if warm["schema"]!=SCHEMA or warm["parent_sha256"]!=parent_sha:raise ValueError("incompatible warm start")
+        model.load_state_dict(warm["model"])
+        warm_sha=hashlib.sha256(args.warm_start.read_bytes()).hexdigest()
     for group,key in (("trio","local"),("pair","pairs"),("system","system")):
         data=np.vstack([r[key] for r in sets["train"]])
         getattr(model,group+"_mean").copy_(torch.tensor(data.mean(0)))
@@ -144,13 +150,21 @@ def train(args):
     # Per-family bounds describe physical input distributions, not performance guarantees.
     train_context=np.stack([r["system"] for r in sets["train"]])
     path=root/"system-clock.pt";tmp=path.with_suffix(".pending")
+    giants=[r["outer_giant_ratio"] for r in sets["train"] if r.get("outer_giant_ratio") is not None]
+    ratio_bounds=[min([1.35]+giants),max([2.7]+giants)]
+    rock_masses=[];giant_masses=[]
+    for row in sets["train"]:
+        masses=10.**np.r_[row["local"][:,0],row["local"][-1,1:3]].astype(np.float64)
+        rock_masses.extend(masses[:row["nrock"]]);giant_masses.extend(masses[row["nrock"]:])
+    mass_bounds=[[float(min(group)),float(max(group))] for group in (rock_masses,giant_masses)]
     torch.save(dict(schema=SCHEMA,parent_sha256=parent_sha,model=best["model"],optimizer=best["optimizer"],
+               rock_to_giant_ratio_bounds=ratio_bounds,named_q_bounds=mass_bounds,warm_start_sha256=warm_sha,
                epoch=best["epoch"],numpy_state=best["numpy_state"],domain_min=torch.tensor(train_context.min(0)),
                domain_max=torch.tensor(train_context.max(0)),sources=receipts),tmp)
     digest=archive(tmp).stem;tmp.replace(path)
     details=metrics(test,probs,quick,pairs)
     delta=float((model.encoder[4].weight.detach()-old).norm())
-    report=dict(schema=SCHEMA,device=args.device,parent_sha256=parent_sha,source=receipts,sha256=digest,
+    report=dict(schema=SCHEMA,device=args.device,parent_sha256=parent_sha,warm_start_sha256=warm_sha,source=receipts,sha256=digest,
         samples={k:len(v) for k,v in sets.items()},independent_seeds={k:len({r["seed"] for r in v}) for k,v in sets.items()},
         best_epoch=best["epoch"],seconds=time.monotonic()-start,encoder_final_layer_l2_delta=delta,metrics=details)
     (root/"system-training.json").write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
@@ -164,4 +178,5 @@ def train(args):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__);p.add_argument("parent",type=Path);p.add_argument("output",type=Path)
     p.add_argument("inputs",nargs="+",type=Path);p.add_argument("--device",choices=("mps","cpu"),default="cpu")
+    p.add_argument("--warm-start",type=Path)
     p.add_argument("--epochs",type=int,default=100);train(p.parse_args())

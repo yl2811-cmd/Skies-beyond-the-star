@@ -1,0 +1,463 @@
+{
+  "schema": "kx218b-whole-system-first-event-v0.5",
+  "device": "mps",
+  "parent_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+  "warm_start_sha256": "6c2c0d1f6e532aa2e4098fa2a35ee0977d64d6ed6c89aab84283c75b8bbdf881",
+  "source": [
+    {
+      "source": "multi-64-a.jsonl",
+      "sha256": "225473ea2e481aed5964350c0e34ab24311927fc0c1b8db92fde7e098de64896",
+      "parent_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+      "skipped": {
+        "before_context_or_unknown": 6
+      },
+      "schema": "whole-system causal features 1P + interval event masks v1"
+    },
+    {
+      "source": "multi-1024-a.jsonl",
+      "sha256": "3da9179ad09faa54618f4dd641c3f073a9382694c7d769e167d21b4211c3d8b9",
+      "parent_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+      "skipped": {
+        "before_context_or_unknown": 12
+      },
+      "schema": "whole-system causal features 1P + interval event masks v1"
+    },
+    {
+      "source": "dense-256-a.jsonl",
+      "sha256": "1db55df10330f7301bfad893cb462ce6c4056045334005ad6d70d1bf587cebf0",
+      "parent_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+      "skipped": {
+        "before_context_or_unknown": 3
+      },
+      "schema": "whole-system causal features 1P + interval event masks v1"
+    },
+    {
+      "source": "wide-mixed-256-a.jsonl",
+      "sha256": "8188e7204119337dd0171717bc0d0fb339aa9a0bd802b37ace8943800d4ef713",
+      "parent_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+      "skipped": {
+        "before_context_or_unknown": 3
+      },
+      "schema": "whole-system causal features 1P + interval event masks v1"
+    },
+    {
+      "source": "wide-mixed-1024-b.jsonl",
+      "sha256": "c90a728007f6c202e9550e2e6a0fd7bc6b5788ac19daccf15981a62758149a98",
+      "parent_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+      "skipped": {},
+      "schema": "whole-system causal features 1P + interval event masks v1"
+    },
+    {
+      "source": "train.jsonl",
+      "sha256": "c8973ffe936322b5aa26bd5268a2ad55c282bd39f931732657fb320d11d713b2",
+      "parent_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+      "skipped": {},
+      "schema": "whole-system causal features 1P + interval event masks v1"
+    },
+    {
+      "source": "validation.jsonl",
+      "sha256": "d8ea5b1fd0c4ecb6f7d4edc89a4554e008b2f57a501c1b2a0dd94540d6901fc3",
+      "parent_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+      "skipped": {},
+      "schema": "whole-system causal features 1P + interval event masks v1"
+    }
+  ],
+  "sha256": "17fa2adf916666f2d71b71f32600521c7b67fe65098d13aef576fc6ec52933be",
+  "samples": {
+    "train": 3273,
+    "validation": 489,
+    "test": 720
+  },
+  "independent_seeds": {
+    "train": 715,
+    "validation": 119,
+    "test": 129
+  },
+  "best_epoch": 3,
+  "seconds": 20.53007350000553,
+  "encoder_final_layer_l2_delta": 0.1164674386382103,
+  "metrics": {
+    "all-4": {
+      "known": 720,
+      "unresolved": 0,
+      "families": 129,
+      "events": 10,
+      "mean_probability": 0.010647697374224663,
+      "brier": 0.01337214944552213,
+      "simple_brier": 0.013848430400812517,
+      "paired_difference_95": [
+        -0.0014685856071919334,
+        9.443630463670227e-05
+      ]
+    },
+    "dense-4": {
+      "known": 54,
+      "unresolved": 0,
+      "families": 18,
+      "events": 3,
+      "mean_probability": 0.05130159109830856,
+      "brier": 0.05060037877528095,
+      "simple_brier": 0.05601168079610192,
+      "paired_difference_95": [
+        -0.016873968166403717,
+        0.00182496025229007
+      ]
+    },
+    "excited-4": {
+      "known": 171,
+      "unresolved": 0,
+      "families": 57,
+      "events": 3,
+      "mean_probability": 0.00035102618858218193,
+      "brier": 0.01754213923734777,
+      "simple_brier": 0.017534800326479635,
+      "paired_difference_95": [
+        -1.036431995823214e-05,
+        3.315705228278979e-05
+      ]
+    },
+    "outer_giants-4": {
+      "known": 162,
+      "unresolved": 0,
+      "families": 54,
+      "events": 3,
+      "mean_probability": 0.01157949399203062,
+      "brier": 0.017889526801675444,
+      "simple_brier": 0.018033344294776005,
+      "paired_difference_95": [
+        -0.0004011204129808929,
+        5.982975901884155e-05
+      ]
+    },
+    "rocky-4": {
+      "known": 162,
+      "unresolved": 0,
+      "families": 54,
+      "events": 1,
+      "mean_probability": 0.018047379329800606,
+      "brier": 0.0061582303638558576,
+      "simple_brier": 0.006335618653159262,
+      "paired_difference_95": [
+        -0.000885217308613895,
+        0.00027331977534285514
+      ]
+    },
+    "spaced-4": {
+      "known": 171,
+      "unresolved": 0,
+      "families": 57,
+      "events": 0,
+      "mean_probability": 0.00021331552125047892,
+      "brier": 4.951842586003104e-07,
+      "simple_brier": 9.515907589415909e-08,
+      "paired_difference_95": [
+        -6.968238809068047e-08,
+        1.0903593798646344e-06
+      ]
+    },
+    "all-16": {
+      "known": 718,
+      "unresolved": 2,
+      "families": 129,
+      "events": 45,
+      "mean_probability": 0.10357940942049026,
+      "brier": 0.05753645261030311,
+      "simple_brier": 0.05561656361001877,
+      "paired_difference_95": [
+        -0.004573966277903657,
+        0.007599687326159715
+      ]
+    },
+    "dense-16": {
+      "known": 53,
+      "unresolved": 1,
+      "families": 18,
+      "events": 8,
+      "mean_probability": 0.39575713872909546,
+      "brier": 0.19569076455933473,
+      "simple_brier": 0.15484927547944885,
+      "paired_difference_95": [
+        0.0031433290419718837,
+        0.07449858154635822
+      ]
+    },
+    "excited-16": {
+      "known": 171,
+      "unresolved": 0,
+      "families": 57,
+      "events": 3,
+      "mean_probability": 0.012602046132087708,
+      "brier": 0.018339381951788112,
+      "simple_brier": 0.018606035374566728,
+      "paired_difference_95": [
+        -0.003316477623613946,
+        0.002130369416189162
+      ]
+    },
+    "outer_giants-16": {
+      "known": 161,
+      "unresolved": 1,
+      "families": 54,
+      "events": 20,
+      "mean_probability": 0.16960786283016205,
+      "brier": 0.09759944285986827,
+      "simple_brier": 0.10220420560516298,
+      "paired_difference_95": [
+        -0.02608646259711158,
+        0.012755768454687256
+      ]
+    },
+    "rocky-16": {
+      "known": 162,
+      "unresolved": 0,
+      "families": 54,
+      "events": 14,
+      "mean_probability": 0.14568530023097992,
+      "brier": 0.07458558607603803,
+      "simple_brier": 0.07461150134407955,
+      "paired_difference_95": [
+        -0.00917411812868281,
+        0.00820112198865091
+      ]
+    },
+    "spaced-16": {
+      "known": 171,
+      "unresolved": 0,
+      "families": 57,
+      "events": 0,
+      "mean_probability": 0.0019418433075770736,
+      "brier": 4.182978970859264e-05,
+      "simple_brier": 1.2331592746485183e-05,
+      "paired_difference_95": [
+        -1.1258494916899548e-05,
+        9.936830615271155e-05
+      ]
+    },
+    "all-64": {
+      "known": 708,
+      "unresolved": 12,
+      "families": 129,
+      "events": 169,
+      "mean_probability": 0.2549421787261963,
+      "brier": 0.12748932558672907,
+      "simple_brier": 0.12742832482901778,
+      "paired_difference_95": [
+        -0.00878226872931004,
+        0.008755257972729498
+      ]
+    },
+    "dense-64": {
+      "known": 52,
+      "unresolved": 2,
+      "families": 18,
+      "events": 37,
+      "mean_probability": 0.8149640560150146,
+      "brier": 0.22057646480297066,
+      "simple_brier": 0.20842459500875615,
+      "paired_difference_95": [
+        -0.00614716441763045,
+        0.03421683027690634
+      ]
+    },
+    "excited-64": {
+      "known": 170,
+      "unresolved": 1,
+      "families": 57,
+      "events": 11,
+      "mean_probability": 0.0424409918487072,
+      "brier": 0.0686019968050095,
+      "simple_brier": 0.062036553779358,
+      "paired_difference_95": [
+        -0.0001565726778236766,
+        0.014421317587140587
+      ]
+    },
+    "outer_giants-64": {
+      "known": 155,
+      "unresolved": 7,
+      "families": 54,
+      "events": 59,
+      "mean_probability": 0.465232789516449,
+      "brier": 0.23468749071579625,
+      "simple_brier": 0.23376171907175303,
+      "paired_difference_95": [
+        -0.03010706496454293,
+        0.02914625821944003
+      ]
+    },
+    "rocky-64": {
+      "known": 160,
+      "unresolved": 2,
+      "families": 54,
+      "events": 62,
+      "mean_probability": 0.3606788218021393,
+      "brier": 0.19196882842215698,
+      "simple_brier": 0.20369384014755204,
+      "paired_difference_95": [
+        -0.026973063477780636,
+        0.003075444332276228
+      ]
+    },
+    "spaced-64": {
+      "known": 171,
+      "unresolved": 0,
+      "families": 57,
+      "events": 0,
+      "mean_probability": 0.0063524735160171986,
+      "brier": 0.000225457779558844,
+      "simple_brier": 6.36258261307971e-05,
+      "paired_difference_95": [
+        -2.4672373645482214e-05,
+        0.000493522874484003
+      ]
+    },
+    "all-256": {
+      "known": 521,
+      "unresolved": 13,
+      "families": 98,
+      "events": 178,
+      "mean_probability": 0.32069841027259827,
+      "brier": 0.0875357960031032,
+      "simple_brier": 0.08512613266733329,
+      "paired_difference_95": [
+        -0.006369961364210024,
+        0.011543655141509963
+      ]
+    },
+    "dense-256": {
+      "known": 54,
+      "unresolved": 0,
+      "families": 18,
+      "events": 54,
+      "mean_probability": 0.9931995272636414,
+      "brier": 6.817618635574158e-05,
+      "simple_brier": 0.00034477315942314503,
+      "paired_difference_95": [
+        -0.0004984394809823523,
+        -0.00010283022218319795
+      ]
+    },
+    "excited-256": {
+      "known": 169,
+      "unresolved": 2,
+      "families": 57,
+      "events": 24,
+      "mean_probability": 0.08277572691440582,
+      "brier": 0.12735371777418755,
+      "simple_brier": 0.12150707059556372,
+      "paired_difference_95": [
+        -0.009832288215850778,
+        0.02251496437503552
+      ]
+    },
+    "outer_giants-256": {
+      "known": 63,
+      "unresolved": 6,
+      "families": 23,
+      "events": 47,
+      "mean_probability": 0.801089882850647,
+      "brier": 0.1973581530432306,
+      "simple_brier": 0.1934605168054696,
+      "paired_difference_95": [
+        -0.04296991552229861,
+        0.050497625440355715
+      ]
+    },
+    "rocky-256": {
+      "known": 65,
+      "unresolved": 4,
+      "families": 23,
+      "events": 51,
+      "mean_probability": 0.7284550666809082,
+      "brier": 0.14732452089144846,
+      "simple_brier": 0.14868561619948784,
+      "paired_difference_95": [
+        -0.025438774258322947,
+        0.023284400505090307
+      ]
+    },
+    "spaced-256": {
+      "known": 170,
+      "unresolved": 1,
+      "families": 57,
+      "events": 2,
+      "mean_probability": 0.009669190272688866,
+      "brier": 0.012176661176753997,
+      "simple_brier": 0.011440146039471931,
+      "paired_difference_95": [
+        1.609918729584996e-05,
+        0.0017750635667397794
+      ]
+    },
+    "all-1024": {
+      "known": 270,
+      "unresolved": 12,
+      "families": 47,
+      "events": 139,
+      "mean_probability": 0.5212703347206116,
+      "brier": 0.06293641539458229,
+      "simple_brier": 0.08567847557954947,
+      "paired_difference_95": [
+        -0.05086622239194889,
+        0.005156333068915808
+      ]
+    },
+    "excited-1024": {
+      "known": 69,
+      "unresolved": 3,
+      "families": 24,
+      "events": 12,
+      "mean_probability": 0.19222266972064972,
+      "brier": 0.20591966651441543,
+      "simple_brier": 0.2854749769705205,
+      "paired_difference_95": [
+        -0.1951424535432177,
+        0.0335146404485005
+      ]
+    },
+    "outer_giants-1024": {
+      "known": 64,
+      "unresolved": 5,
+      "families": 22,
+      "events": 63,
+      "mean_probability": 0.9850368499755859,
+      "brier": 0.01584840245351682,
+      "simple_brier": 0.01817984844227455,
+      "paired_difference_95": [
+        -0.006598604996356121,
+        0.0006720200064438334
+      ]
+    },
+    "rocky-1024": {
+      "known": 66,
+      "unresolved": 3,
+      "families": 23,
+      "events": 64,
+      "mean_probability": 0.9622132182121277,
+      "brier": 0.02628419705505073,
+      "simple_brier": 0.02985187501979797,
+      "paired_difference_95": [
+        -0.011085843215191873,
+        0.0006057852863209894
+      ]
+    },
+    "spaced-1024": {
+      "known": 71,
+      "unresolved": 1,
+      "families": 24,
+      "events": 0,
+      "mean_probability": 0.013115471228957176,
+      "brier": 0.0004974704842835548,
+      "simple_brier": 0.004249027378876094,
+      "paired_difference_95": [
+        -0.008393709201073385,
+        -8.664936780747498e-05
+      ]
+    },
+    "named_pair": {
+      "known": 254,
+      "top1": 0.23228346456692914,
+      "smallest_apsidal_gap": 0.18503937007874016
+    }
+  }
+}
