@@ -1,0 +1,9 @@
+# KX218B v0.2.0 · DeepRegressor conditional encounter clock
+
+This is the second fine-tune. It initializes from the mean weights of the first SPOCK 2.1.1 DeepRegressor SWAG member and fine-tunes the shared encoder and original-domain late regressor. The extended-domain head predicts first entry into the sum of the pair's birth Hill radii, given one inner orbit of context, at horizons from 4 to 16,384 inner periods. The original-domain replay uses about 10,000 periods of context and follows risk to one billion periods.
+
+On the wider-mass synthetic holdout, the fine-tuned model has lower Brier error than the frozen encoder at some horizons. The frozen model scores slightly better on the cited original-domain external evaluation. See [the scientific summary](../../LONG-CLOCK.md) for censoring, independent numerical checks and the bounds of the result. The reported evaluation covers the listed three-body distributions.
+
+[Download the checkpoint](../../results/long-clock-v2/deep-clock.pt). Its SHA-256 is `776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d`. The [stage receipt](../../results/long-clock-v2/stage.json) binds the checkpoint to [training and validation metrics](../../results/long-clock-v2/deep-training.json). The command to reproduce the example prediction is in the scientific summary.
+
+Original-domain replay and validation use data from Miles Cranmer and collaborators, *Dataset for “A Bayesian neural network predicts the dissolution of compact planetary systems”*, distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Zenodo dataset and DOI](https://doi.org/10.5281/zenodo.5501473) · [Article](https://doi.org/10.1073/pnas.2026053118) · [Resonant-file receipt](../../results/long-clock-v2/author-resonant.receipt.json) · [Random-file receipt](../../results/long-clock-v2/author-random.receipt.json)

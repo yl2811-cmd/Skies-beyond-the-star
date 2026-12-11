@@ -1,6 +1,6 @@
 # KX218B source backup
 
-This backup contains the source, reproduction plan, synthetic example and aggregate validation records for the 2026-12-11 stage. The original SPOCK package and the first fine-tuned checkpoint are included in the tagged snapshots. Full raw run and training data are stored with the local SKBS project. See the [version index](versions/README.md). Relative references to those artifacts are retained in [ORBIT-PILOT.md](ORBIT-PILOT.md).
+This backup contains the source, reproduction plan, synthetic example and aggregate validation records for the 2026-12-11 stage. The original SPOCK package and the versioned fine-tuned checkpoints are included in the tagged snapshots. Full raw run and training data are stored with the local SKBS project. See the [version index](versions/README.md). Relative references to those artifacts are retained in [ORBIT-PILOT.md](ORBIT-PILOT.md).
 
 The v0.1.0 checkpoint at `results/orbit-pilot-v1/hill.pt` has SHA-256 `5b3c79d14e3e1cbaa6b229dd9c63b1f32eaab5e446a93246794123e126ec2ad4`.
 

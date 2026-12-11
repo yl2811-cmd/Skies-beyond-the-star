@@ -49,4 +49,6 @@ N 体参照 `scripts/nbody_ref.py`：REBOUND TRACE（head-09 的 r_crit_hill 3�
 
 独立三体积分、Mac 微调权重、未见初态的结果与运行入口见 [第一阶段结果](ORBIT-PILOT.md)。本页开头的原版试验保留作历史记录。
 
-按作者约定，每次得到阶段性成果后由一个 Sol agent 将该阶段 KX218B 源码与复现摘要提交到 Skies Beyond the Star 的 GitHub 备份分支，核对远端提交 SHA 后再交付。每版训练权重在本地按 SHA-256 单独保存，提交中的 [阶段清单](results/orbit-pilot-v1/stage.json) 对应源码、数据和权重版本。恢复时从指定提交另开检出目录，用清单指定的本地归档权重运行预测；原工作目录可继续保留。
+按作者约定，每次得到阶段性成果后由一个 Sol agent 将源码、复现摘要及对应模型权重上传到 Skies Beyond the Star 的 GitHub 备份分支，发布递增的版本标签，重新下载核对 SHA-256。v0.0.0 保存实际使用的 SPOCK 2.1.1 原版及其作者署名与许可，v0.1.0 保存第一次微调。原始训练数据按来源在本地管理。每版权重也按内容散列在本地独立归档，[阶段清单](results/orbit-pilot-v1/stage.json) 指向可恢复的权重版本。[GitHub 版本索引](https://github.com/yl2811-cmd/Skies-beyond-the-star/blob/backup/kx218b/research/archeon-interior-magnetosphere/test/kx218b-20261211/versions/README.md)
+
+第二次微调的扩域时钟、作者数据重放、独立外测与恢复入口见 [v0.2.0 长期近遇时钟](LONG-CLOCK.md)。

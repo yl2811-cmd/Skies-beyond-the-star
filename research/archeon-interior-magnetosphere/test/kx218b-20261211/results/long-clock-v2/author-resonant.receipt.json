@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.5501473",
+  "license": "CC BY 4.0",
+  "distribution": "resonant",
+  "author_file": "resonant_dataset.pkl",
+  "published_md5": "bc6c8e19a023dcb3a7f7dbe575bf5429",
+  "source_rows": 97112,
+  "sampled": 12288,
+  "shadow_columns": 2,
+  "first_context_periods": 10000,
+  "last_sample_periods_range": [
+    9909.91015625,
+    9909.9599609375
+  ],
+  "sha256": "3a1c15ecf10ec998723de2787727280bbcff2a30149361596b2747ce7a1aa323"
+}

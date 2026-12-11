@@ -1,0 +1,16 @@
+{
+  "doi": "10.5281/zenodo.5501473",
+  "license": "CC BY 4.0",
+  "distribution": "random",
+  "author_file": "random_dataset.pkl",
+  "published_md5": "45fc0a10d04f2697dc20917d27835950",
+  "source_rows": 17082,
+  "sampled": 4096,
+  "shadow_columns": 2,
+  "first_context_periods": 10000,
+  "last_sample_periods_range": [
+    9909.91015625,
+    9909.9599609375
+  ],
+  "sha256": "8dae28d522fb70b0391f56be53d6f32fa934f755a4c68d919c8bddc29cd19524"
+}

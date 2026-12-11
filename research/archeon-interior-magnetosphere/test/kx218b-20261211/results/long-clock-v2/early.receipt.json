@@ -1,0 +1,15 @@
+{
+  "files": {
+    "extension.jsonl": "bf33c6206bcd5d22304a885b6f49e962f3106a696ba6265a3d6276f10565e63b",
+    "natural-1024-a.jsonl": "a09a82303965ba2c863be9af95821eba6f0af6bf12a11d75aae962e6ede5fa46",
+    "compact-wide-1024.jsonl": "f126a2fb573f2d8bff86e2148d38c345a4d6683d3ff504e9f33d9d84c2cc7df4",
+    "compact-wide-16384.jsonl": "a3a6836c797d6ca32a716f5ed9ecbbc5e06324991f0f47f92cfce8b692b0892b"
+  },
+  "considered": 3936,
+  "eligible": 3695,
+  "excluded": {
+    "in_context_or_initial": 155,
+    "unresolved_context": 86
+  },
+  "sha256": "df1d92d7b1ee37ba6ca67dd787295995e39d5d3a8aa8d0cb9d6305a093831490"
+}

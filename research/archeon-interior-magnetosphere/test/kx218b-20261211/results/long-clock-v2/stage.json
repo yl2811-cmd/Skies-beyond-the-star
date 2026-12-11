@@ -1,0 +1,108 @@
+{
+  "stage": "kx218b-v0.2.0",
+  "weights_sha256": "776445f5f0ada89d68381c94656e3f416589ee2925a80b6b9306b01bf9e4d28d",
+  "parent": "kx218b-v0.1.0",
+  "transfer_source": "SPOCK 2.1.1 DeepRegressor SWAG member 0 mean, encoder and late regressor",
+  "doi": "10.5281/zenodo.5501473",
+  "local_context": 1,
+  "local_max": 16384,
+  "published_context": 10000,
+  "published_max": 1000000000,
+  "dop_audit_1024": {
+    "comparisons": 324,
+    "disagreements": 0
+  },
+  "dop_audit_16384": {
+    "births": 10,
+    "strict_state_certified": 4,
+    "raw_boundary_comparisons": 80,
+    "raw_disagreements": 1
+  },
+  "restore_max_delta": 8.940696716308594e-07,
+  "censoring_unit_test": true,
+  "paired_brier_difference_95pct": {
+    "4": {
+      "frozen": [
+        -0.0022459113385696794,
+        0.01968681485095484
+      ],
+      "scratch": [
+        -0.0005516429213080203,
+        0.016390573480922856
+      ]
+    },
+    "16": {
+      "frozen": [
+        -0.021696156596382955,
+        0.002875203004168221
+      ],
+      "scratch": [
+        -0.0018215044173495148,
+        0.00962221335315911
+      ]
+    },
+    "64": {
+      "frozen": [
+        -0.025338223408518802,
+        -0.0024620548095858554
+      ],
+      "scratch": [
+        -0.011298690804819985,
+        0.005965299733371462
+      ]
+    },
+    "256": {
+      "frozen": [
+        -0.025885527461707664,
+        -0.006251203096912421
+      ],
+      "scratch": [
+        -0.010395536799113102,
+        0.006626334265656984
+      ]
+    },
+    "1024": {
+      "frozen": [
+        -0.01970214713930845,
+        0.0024992689215963403
+      ],
+      "scratch": [
+        -0.012720518858968752,
+        0.007241411621669552
+      ]
+    },
+    "4096": {
+      "frozen": [
+        -0.06818713276180606,
+        -0.004043869507186531
+      ],
+      "scratch": [
+        -0.0417624348295624,
+        0.00250033616217279
+      ]
+    },
+    "16384": {
+      "frozen": [
+        -0.05342377918338108,
+        0.0016897633053741716
+      ],
+      "scratch": [
+        -0.02558221174045378,
+        0.026073053080191488
+      ]
+    }
+  },
+  "inputs": [
+    "df1d92d7b1ee37ba6ca67dd787295995e39d5d3a8aa8d0cb9d6305a093831490",
+    "3a1c15ecf10ec998723de2787727280bbcff2a30149361596b2747ce7a1aa323",
+    "8dae28d522fb70b0391f56be53d6f32fa934f755a4c68d919c8bddc29cd19524"
+  ],
+  "references": {
+    "compact-wide-1024.jsonl": "f126a2fb573f2d8bff86e2148d38c345a4d6683d3ff504e9f33d9d84c2cc7df4",
+    "compact-wide-16384.jsonl": "a3a6836c797d6ca32a716f5ed9ecbbc5e06324991f0f47f92cfce8b692b0892b",
+    "crosscheck-64.jsonl": "18988972cd2ca078a92d2f1b367f1ab0832471d28ad726219edbc2a2259c3709",
+    "natural-1024-a.jsonl": "a09a82303965ba2c863be9af95821eba6f0af6bf12a11d75aae962e6ede5fa46",
+    "precision-16384.jsonl": "827b426166484889f6b50f0cbec4235e6cb457a200210f359eb53d81522c4757"
+  },
+  "scientific_status": "research candidate"
+}
